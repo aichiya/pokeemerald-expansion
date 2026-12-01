@@ -3558,5 +3558,9 @@ extern const u32 gBattleAnimSpriteGfx_ClockBig[];
 extern const u16 gBattleAnimSpritePal_ClockBig[];
 extern const u32 gBattleAnimSpriteGfx_ClockVerySmall[];
 extern const u16 gBattleAnimSpritePal_ClockVerySmall[];
+extern const u32 gBattleAnimSpriteGfx_BigPunch[];
+extern const u16 gBattleAnimSpritePal_BigPunch[];
+extern const u32 gBattleAnimSpriteGfx_HeartCatch[];
+extern const u16 gBattleAnimSpritePal_HeartCatch[];
 
 #endif //GUARD_GRAPHICS_H

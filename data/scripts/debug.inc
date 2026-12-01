@@ -206,7 +206,7 @@ Debug_EventScript_Text_DefensiveIVs:
 
 Debug_EventScript_Script_1::
 	lock
-	seteventmon SPECIES_PC_CURE_ECHO_NORMAL, 100
+	seteventmon SPECIES_ETC_ARCEUS_TH, 100
 	special BattleSetup_StartLegendaryBattle
 	release
 	end

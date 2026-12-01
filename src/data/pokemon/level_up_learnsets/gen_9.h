@@ -29488,7 +29488,10 @@ static const struct LevelUpMove sEtcGiratinaThLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sEtcArceusThLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 1, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE( 1, MOVE_EXTREMESPEED),
+    LEVEL_UP_MOVE( 1, MOVE_CHAOS_JUDGMENT),
+    LEVEL_UP_MOVE( 1, MOVE_GRIMOIRE_CALL),
+    LEVEL_UP_MOVE( 1, MOVE_SHADOW_FORCE),
     LEVEL_UP_END
 };
 

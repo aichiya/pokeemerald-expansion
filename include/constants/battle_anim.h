@@ -464,8 +464,10 @@
 #define ANIM_TAG_MOON_TIARA                 (LAST_ANIM_TAG_EXPANSION + 35)
 #define ANIM_TAG_CLOCK_BIG                  (LAST_ANIM_TAG_EXPANSION + 36)
 #define ANIM_TAG_CLOCK_VERY_SMALL           (LAST_ANIM_TAG_EXPANSION + 37)
+#define ANIM_TAG_BIG_PUNCH                  (LAST_ANIM_TAG_EXPANSION + 38)
+#define ANIM_TAG_HEART_CATCH                (LAST_ANIM_TAG_EXPANSION + 39)
 
-#define ANIM_TAG_COUNT                      GET_TRUE_SPRITE_INDEX(ANIM_TAG_CLOCK_VERY_SMALL + 1)
+#define ANIM_TAG_COUNT                      GET_TRUE_SPRITE_INDEX(ANIM_TAG_HEART_CATCH + 1)
 
 // battlers
 enum AnimBattler

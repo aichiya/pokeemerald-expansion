@@ -1470,6 +1470,8 @@ const struct BattleAnimation gBattleAnimTable[ANIM_TAG_COUNT] =
     BATTLE_ANIMATION(ANIM_TAG_MOON_TIARA, gBattleAnimSpriteGfx_MoonTiara, 0x0200, gBattleAnimSpritePal_MoonTiara),
     BATTLE_ANIMATION(ANIM_TAG_CLOCK_BIG, gBattleAnimSpriteGfx_ClockBig, 0x0800, gBattleAnimSpritePal_ClockBig),
     BATTLE_ANIMATION(ANIM_TAG_CLOCK_VERY_SMALL, gBattleAnimSpriteGfx_ClockVerySmall, 0x0C00, gBattleAnimSpritePal_ClockVerySmall),
+    BATTLE_ANIMATION(ANIM_TAG_BIG_PUNCH, gBattleAnimSpriteGfx_BigPunch, 0x0800, gBattleAnimSpritePal_BigPunch),
+    BATTLE_ANIMATION(ANIM_TAG_HEART_CATCH, gBattleAnimSpriteGfx_HeartCatch, 0x0800, gBattleAnimSpritePal_HeartCatch),
 };
 
 const struct BattleAnimBackground gBattleAnimBackgroundTable[] =

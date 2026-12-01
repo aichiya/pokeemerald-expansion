@@ -915,6 +915,7 @@ extern const u8 gBattleAnimMove_SeleneArrow[];
 extern const u8 gBattleAnimMove_MoonTiara[];
 extern const u8 gBattleAnimMove_SpiralHeart[];
 extern const u8 gBattleAnimMove_LunaDial[];
+extern const u8 gBattleAnimMove_MugenImpact[];
 extern const u8 gBattleAnimMove_ClassicIceBeam[];
 extern const u8 gBattleAnimMove_ClassicWaterfall[];
 extern const u8 gBattleAnimMove_ClassicGigaDrain[];

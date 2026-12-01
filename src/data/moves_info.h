@@ -12684,6 +12684,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             .chance = 20,
         }),
         .cantUseTwice = TRUE,
+        .breaksTimeStoppedOnUser = TRUE,
         .contestEffect = CONTEST_EFFECT_JAMS_OTHERS_BUT_MISS_ONE_TURN,
         .contestCategory = C_UPDATED_MOVE_CATEGORIES >= GEN_6 ? CONTEST_CATEGORY_BEAUTY : CONTEST_CATEGORY_COOL,
         .contestComboStarterId = 0,
@@ -30627,7 +30628,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("G-Max Heart Catch"),
         .description = COMPOUND_STRING(
             "G-Max I.S. attack.\n"
-            "Infatuates opponents."),    //ANIM TODO
+            "Infatuates opponents."),
         .effect = EFFECT_MAX_MOVE,
         .power = 10,
         .type = TYPE_NEW_HEART,
@@ -30635,8 +30636,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .pp = 10,
         .target = TARGET_SELECTED,
         .priority = 0,
+        .punchingMove = TRUE,
         .category = DAMAGE_CATEGORY_PHYSICAL,
-        .battleAnimScript = gBattleAnimMove_GMaxFinale,
+        .battleAnimScript = gBattleAnimMove_MugenImpact,
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_ATTRACT,
             .onSide = TRUE,

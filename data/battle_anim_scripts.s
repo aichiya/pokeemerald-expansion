@@ -22189,6 +22189,38 @@ gBattleAnimMove_SeleneArrow::
 	waitbgfadein
 	end
 
+gBattleAnimMove_MugenImpact::
+	createvisualtask AnimTask_DynamaxGrowth, 5, 1, 1
+	waitforvisualfinish
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, (F_PAL_BG | F_PAL_BATTLERS_2), 1, 0, 6, RGB_MAGENTA
+	delay 30
+	createsprite gGradualBigPunchTemplate, ANIM_TARGET, 2, 0, 0, 0, 20, 0x60, 0x0
+	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_TARGET
+	delay 0x60 @ waitforvisualfinish
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 3, 50, 1
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, (F_PAL_BG | F_PAL_BATTLERS_2), 1, 6, 0, RGB_MAGENTA
+	createvisualtask AnimTask_BlendBattleAnimPalExclude, 5, 5, 2, 0, 16, RGB_WHITEALPHA
+	createvisualtask AnimTask_BlendBattleAnimPal, 3, F_PAL_TARGET, 3, 0x0, 0x10, RGB_RED
+	createsprite gHeartCatchSpriteTemplate, ANIM_ATTACKER, 2
+	playsewithpan SE_M_REVERSAL, SOUND_PAN_TARGET
+	delay 15
+	createvisualtask AnimTask_BlendBattleAnimPal, 3, F_PAL_TARGET, 3, 0x10, 0x0, RGB_RED
+	createvisualtask AnimTask_BlendBattleAnimPalExclude, 5, 5, 2, 16, 0, RGB_WHITEALPHA
+	waitforvisualfinish
+	waitplaysewithpan SE_M_ATTRACT2, SOUND_PAN_MIDDLE, 15
+	createvisualtask AnimTask_HeartsBackground, 5
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 16, 256, 0
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 224, 240, 15
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 126, 272, 30
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 80, 224, 45
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 170, 272, 60
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 40, 256, 75
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 112, 256, 90
+	createsprite gRedHeartRisingSpriteTemplate, ANIM_ATTACKER, 40, 200, 272, 90
+	delay 75
+	blend_color_cycle selector=F_PAL_TARGET, delay=4, num_blends=4, initial_blend_y=0, target_blend_y=10, color=RGB(31, 25, 27)
+	end
+
 gBattleAnimMove_ClassicIceBeam::
 	playsewithpan SE_M_BUBBLE_BEAM, SOUND_PAN_ATTACKER
 	createsoundtask SoundTask_LoopSEAdjustPanning, SE_M_BUBBLE_BEAM2, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, 3, 6, 0, 10

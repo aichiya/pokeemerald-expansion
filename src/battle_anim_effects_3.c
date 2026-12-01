@@ -223,6 +223,36 @@ const struct SpriteTemplate gMeanLookEyeSpriteTemplate =
     .callback = AnimMeanLookEye,
 };
 
+const union AffineAnimCmd gHeartCatchAffineAnimCmds1[] =
+{
+    AFFINEANIMCMD_FRAME(0x180, 0x180, 0, 0),
+    AFFINEANIMCMD_FRAME(-0x20, 0x18, 0, 5),
+    AFFINEANIMCMD_FRAME(0x18, -0x20, 0, 5),
+    AFFINEANIMCMD_JUMP(1),
+};
+
+const union AffineAnimCmd gHeartCatchAffineAnimCmds2[] =
+{
+    AFFINEANIMCMD_FRAME(0x30, 0x30, 0, 0),
+    AFFINEANIMCMD_FRAME(0x20, 0x20, 0, 6),
+    AFFINEANIMCMD_END,
+};
+
+const union AffineAnimCmd *const gHeartCatchAffineAnimTable[] =
+{
+    gHeartCatchAffineAnimCmds1,
+    gHeartCatchAffineAnimCmds2,
+};
+
+const struct SpriteTemplate gHeartCatchSpriteTemplate =
+{
+    .tileTag = ANIM_TAG_HEART_CATCH,
+    .paletteTag = ANIM_TAG_HEART_CATCH,
+    .oam = &gOamData_AffineDouble_ObjBlend_64x64,
+    .affineAnims = gHeartCatchAffineAnimTable,
+    .callback = AnimMeanLookEye,
+};
+
 const struct SpriteTemplate gSpikesSpriteTemplate =
 {
     .tileTag = ANIM_TAG_SPIKES,

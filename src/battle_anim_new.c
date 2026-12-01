@@ -1702,6 +1702,32 @@ const struct SpriteTemplate gOmegaBlasterTemplate =
     .callback = TranslateAnimSpriteToTargetMonLocation
 };
 
+static const union AffineAnimCmd sSpriteAffineAnim_GradualBigPunch[] =
+{
+    AFFINEANIMCMD_FRAME( 1,  1, 0,  2),
+    AFFINEANIMCMD_FRAME( 2,  2, 0,  4),
+    AFFINEANIMCMD_FRAME( 3,  3, 0,  6),
+    AFFINEANIMCMD_FRAME( 4,  4, 0,  8),
+    AFFINEANIMCMD_FRAME( 5,  5, 0, 10),
+    AFFINEANIMCMD_FRAME( 6,  6, 0, 12),
+    AFFINEANIMCMD_FRAME( 6,  6, 0, 13),
+    AFFINEANIMCMD_END,
+};
+static const union AffineAnimCmd* const sSpriteAffineAnimTable_GradualBigPunch[] =
+{
+    sSpriteAffineAnim_GradualBigPunch,
+};
+const struct SpriteTemplate gGradualBigPunchTemplate =
+{
+    .tileTag = ANIM_TAG_BIG_PUNCH,
+    .paletteTag = ANIM_TAG_BIG_PUNCH,
+    .oam = &gOamData_AffineDouble_ObjNormal_64x64,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = sSpriteAffineAnimTable_GradualBigPunch,
+    .callback = TranslateAnimSpriteToTargetMonLocation
+};
+
 // Thousand Arrows
 const struct SpriteTemplate gThousandArrowsGreenChargeTemplate =
 {

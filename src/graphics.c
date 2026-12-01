@@ -1343,6 +1343,12 @@ const u16 gBattleAnimSpritePal_ClockBig[] = INCGFX_U16("graphics/battle_anims/sp
 const u32 gBattleAnimSpriteGfx_ClockVerySmall[] = INCGFX_U32("graphics/battle_anims/sprites/clock_very_small.png", ".4bpp.smol");
 const u16 gBattleAnimSpritePal_ClockVerySmall[] = INCGFX_U16("graphics/battle_anims/sprites/clock_very_small.png", ".gbapal");
 
+const u32 gBattleAnimSpriteGfx_BigPunch[] = INCGFX_U32("graphics/battle_anims/sprites/big_punch.png", ".4bpp.smol");
+const u16 gBattleAnimSpritePal_BigPunch[] = INCGFX_U16("graphics/battle_anims/sprites/big_punch.png", ".gbapal");
+
+const u32 gBattleAnimSpriteGfx_HeartCatch[] = INCGFX_U32("graphics/battle_anims/sprites/heart_catch.png", ".4bpp.smol");
+const u16 gBattleAnimSpritePal_HeartCatch[] = INCGFX_U16("graphics/battle_anims/sprites/heart_catch.png", ".gbapal");
+
 #include "data/graphics/trainers.h"
 
 const u32 gBattleVSFrame_Gfx[] = INCGFX_U32("graphics/battle_transitions/vs_frame.png", ".4bpp.smol", "-num_tiles 16 -Wnum_tiles");

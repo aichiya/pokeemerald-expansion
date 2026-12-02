@@ -7531,7 +7531,6 @@ static enum Move GetRideTransformMove(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else
@@ -8100,7 +8099,6 @@ static enum Move GetGrimoireCallMove(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else
@@ -8190,7 +8188,6 @@ static enum Move GetCardIncludeMove(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else

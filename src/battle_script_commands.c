@@ -10252,7 +10252,6 @@ void BS_TryGrimoireCall(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else
@@ -10377,7 +10376,6 @@ void BS_TransformDataExecutionMemoryRecall(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else
@@ -10867,7 +10865,6 @@ void BS_TransformDataExecutionDecade(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else
@@ -11438,7 +11435,6 @@ void BS_TryCardIncludeAttack(void)
 
     if (GetActiveGimmick(gBattlerAttacker) == GIMMICK_Z_MOVE)
     {
-        gBattleStruct->zmove.baseMoves[gBattlerAttacker] = moveUsed;
         gCalledMove = GetTypeBasedZMove(moveUsed);
     }
     else

@@ -13820,36 +13820,74 @@ Class: TRAINER_CLASS_0XFB
 Pic: TRAINER_PIC_114
 Gender: Female
 Music: Female
-Double Battle: No
-AI: Check Bad Move
+Double Battle: Yes
+AI: Basic Trainer
 
-Altaria
+SPECIES_ETC_BIJOU @ ITEM_GROUNDIUM_Z
 Level: 100
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Chilling Water
-- Nasty Plot
-- Flatter
-- Swagger
+Nature: Modest
+Ability: ABILITY_DAZZLING
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 SpA / 252 Spe
+- MOVE_DIAMOND_STORM
+- MOVE_PROTECT
+- MOVE_ROCK_POLISH
+- MOVE_DRACO_METEOR
 
-Jirachi
+SPECIES_KEY_USHIO_NORMAL @ ITEM_LIFE_ORB
 Level: 100
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Modest
+Ability: ABILITY_CUTE_CHARM
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 SpA / 252 Spe
+- MOVE_ICE_BEAM
+- MOVE_HEAT_WAVE
+- MOVE_PROTECT
+- MOVE_EXTRASENSORY
 
-Bulbasaur
+SPECIES_ETC_NEPTUNE_NORMAL @ ITEM_PIXIE_PLATE
 Level: 100
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Adamant
+Ability: ABILITY_MISTY_SURGE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 Atk / 252 Spe
+- MOVE_PLASMA_BLADE
+- MOVE_HI_JUMP_KICK
+- MOVE_PROTECT
+- MOVE_PLAY_ROUGH
 
-Mewtwo
+SPECIES_ETC_MIKU_RACING @ ITEM_FOCUS_SASH
 Level: 100
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Adamant
+Ability: ABILITY_SPEED_BOOST
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 Atk / 252 Spe
+- MOVE_COLLISION_COURSE
+- MOVE_SHIFT_GEAR
+- MOVE_PROTECT
+- MOVE_HYPER_DRILL
 
-Celebi
+SPECIES_TH_SUIKA_NORMAL @ ITEM_SITRUS_BERRY
 Level: 100
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Adamant
+Ability: ABILITY_TABLETS_OF_RUIN
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 Atk / 252 Spe
+- MOVE_NEW_IMPACT_RUSH
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
+- MOVE_CLOSE_COMBAT
 
-Latios
+SPECIES_PC_CURE_FLORA_HCPC @ ITEM_WHITE_HERB
 Level: 100
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nature: Modest
+Ability: ABILITY_GREAT_BLOOMING
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 SpA / 252 Spe
+- MOVE_AURA_SPHERE
+- MOVE_GEOMANCY
+- MOVE_MOONBLAST
+- MOVE_POLLEN_PUFF
 
 === TRAINER_KYRA ===
 Name: KYRA

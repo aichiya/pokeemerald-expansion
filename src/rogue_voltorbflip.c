@@ -730,7 +730,7 @@ void CB2_ShowVoltorbFlip(void)
 	LoadSpritePalette(&sCoinPalette);
 	CreateCoins();
 	
-    LoadPalette(sVoltorbFlipPalettes, 0, ARRAY_COUNT(sVoltorbFlipPalettes) * 32);
+    LoadPalette(sVoltorbFlipPalettes[0], 0, ARRAY_COUNT(sVoltorbFlipPalettes) * 32);
     sVoltorbFlipTilemapPtr = Alloc(0x1000);
     sVoltorbFlipState = AllocZeroed(sizeof(struct VoltorbFlipState));
 

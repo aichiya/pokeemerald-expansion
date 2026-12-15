@@ -4,6 +4,7 @@
 #include "battle_controllers.h"
 #include "battle_interface.h"
 #include "battle_gimmick.h"
+#include "battle_partner.h"
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "event_data.h"
@@ -794,8 +795,23 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_FLASH_FIRE] =
     {
-        COMPOUND_STRING("Flash Fire"),
+        COMPOUND_STRING("Fire Boost"),
         COMPOUND_STRING("Boosts the power of the D{STAR}FRAG's Fire-type moves by 50%.")
+    },
+    [INFO_COMMANDER_TATSUGIRI] =
+    {
+        COMPOUND_STRING("Commander"),
+        COMPOUND_STRING("The D{STAR}FRAG is inside a Dondozo’s mouth and cannot be hit by moves or take any actions.")
+    },
+    [INFO_COMMANDER_DONDOZO] =
+    {
+        COMPOUND_STRING("Commander"),
+        COMPOUND_STRING("The D{STAR}FRAG has a Tatsugiri inside its mouth and cannot be switched out of battle.")
+    },
+    [INFO_JAW_LOCKED] =
+    {
+        COMPOUND_STRING("Jaw Locked"),
+        COMPOUND_STRING("Neither the D{STAR}FRAG that caused the Jaw Locked status nor the D{STAR}FRAG on the receiving end can be switched out of battle.")
     },
     [INFO_MICLE_BERRY] =
     {
@@ -1887,7 +1903,7 @@ static void Detail_PrintMonName(struct PrintText text, struct Pokemon *mon, s32 
 
 static void Detail_DisplayMonGender(struct PrintText text, struct Pokemon *mon, s32 genderX)
 {
-    enum Gender gender = GetMonGender(mon);
+    u32 gender = GetMonGender(mon);
 
     if (gender == MON_MALE || gender == MON_FEMALE)
     {
@@ -2256,6 +2272,9 @@ static void Detail_BuildActiveEffectsForBattler(void)
     TryAddActiveStatus(INFO_RECHARGING, vol->rechargeTimer, side);
     TryAddActiveStatus(INFO_FLASH_FIRE, vol->flashFireBoosted, side);
     TryAddActiveStatus(INFO_CHARGING, gBattleMons[battler].volatiles.chargeTurn, side);
+    TryAddActiveStatus(INFO_COMMANDER_TATSUGIRI, gBattleStruct->battlerState[battler].commandingDondozo, side);
+    TryAddActiveStatus(INFO_COMMANDER_DONDOZO, gBattleStruct->battlerState[battler].commanderSpecies, side);
+    TryAddActiveStatus(INFO_JAW_LOCKED, gBattleMons[battler].volatiles.jawLock, side);
     TryAddActiveStatus(INFO_MICLE_BERRY, gBattleStruct->battlerState[battler].usedMicleBerry, side);
     TryAddActiveStatusTimer(INFO_DROWSY, vol->yawn, 2, side);
     TryAddActiveStatusTimer(INFO_HEALING_PREVENTED, vol->healBlockTimer, B_HEAL_BLOCK_TIMER, side);
@@ -3334,7 +3353,7 @@ static const u8 *GetTrainerNameForBattler(enum BattlerId battler)
         if (GetBattlerPosition(battler) == B_POSITION_PLAYER_RIGHT && (HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER)))
         {
             static u8 trainerName[TRAINER_NAME_LENGTH + 1];
-            GetFrontierTrainerName(trainerName, gPartnerTrainerId);
+            GetInGamePartnerName(trainerName, gPartnerTrainerId);
             return trainerName;
         }
 

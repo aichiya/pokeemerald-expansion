@@ -601,7 +601,7 @@ BattleScript_MoveEffectSkillSwapAfterAbilityPopUp::
 	waitmessage B_WAIT_TIME_LONG
 .if B_SKILL_SWAP >= GEN_4
 	switchinabilities BS_ATTACKER
-	switchinabilities BS_EFFECT_BATTLER
+	switchinabilities BS_TARGET
 .endif
 	return
 
@@ -3948,7 +3948,7 @@ BattleScript_FriskActivates::
 BattleScript_ImposterActivates::
 	call BattleScript_AbilityPopUp
 	transformdataexecution
-	playmoveanimation MOVE_TRANSFORM
+	playmoveanimation MOVE_TRANSFORM, BS_EFFECT_BATTLER, BS_SCRIPTING
 	waitanimation
 	printstring STRINGID_IMPOSTERTRANSFORM
 	waitmessage B_WAIT_TIME_LONG
@@ -4980,6 +4980,16 @@ BattleScript_PokemonCantUseTheMove::
 	goto BattleScript_MoveEnd
 
 
+BattleScript_BattlerAvoidedAttack_ItemPopup::
+	call BattleScript_ItemPopUpScriptingNoFlush
+	pause B_WAIT_TIME_SHORT
+	printstring STRINGID_BATTLERAVOIDEDATTACK
+	waitmessage B_WAIT_TIME_LONG
+	destroyitempopup
+	return
+
+BattleScript_BattlerAvoidedAttack_AbilityPopUp::
+	call BattleScript_AbilityPopUp
 BattleScript_BattlerAvoidedAttack::
 	pause B_WAIT_TIME_SHORT
 	printstring STRINGID_BATTLERAVOIDEDATTACK

@@ -190,6 +190,7 @@ static const u8 sText_TerrainReturnedToNormal[] = _("The terrain returned to nor
 
 const u8 *const gBattleStringsTable[STRINGID_COUNT] =
 {
+    [STRINGID_NONE]                                 = COMPOUND_STRING(""),
     [STRINGID_TRAINER1LOSETEXT]                     = COMPOUND_STRING("{B_TRAINER1_LOSE_TEXT}"),
     [STRINGID_PKMNGAINEDEXP]                        = COMPOUND_STRING("{B_BUFF1} gained{B_BUFF2} {B_BUFF3} Exp. Points!\p"),
     [STRINGID_PKMNGREWTOLV]                         = COMPOUND_STRING("{B_BUFF1} grew to Lv. {B_BUFF2}!{WAIT_SE}\p"),
@@ -906,6 +907,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_S]                                    = COMPOUND_STRING("s"),
     [STRINGID_LOSTSOMEOFITSHP]                      = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} lost some of its HP!"),
     [STRINGID_BELCHCANTUSE]                         = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} hasn't eaten any held Berries, so it can't possibly belch!\p"),
+    [STRINGID_ITEMHADNOEFFECT]                      = COMPOUND_STRING("But it had no effect!"),
     [STRINGID_FANTASYBREAKERENTERS]                 = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} is ready to destroy fantasies!"),
     [STRINGID_YORIGAMICURSE]                        = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} laid a curse on {B_DEF_NAME_WITH_PREFIX}!"),
     [STRINGID_PKMNRAISEDEVASION]                    = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} raised its evasion!"),

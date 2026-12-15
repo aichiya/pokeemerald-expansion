@@ -2153,9 +2153,9 @@ void PlayerHandleChooseMove(enum BattlerId battler)
     }
     else
     {
+        gBattleStruct->gimmick.playerSelect = FALSE;
         TryHideLastUsedBallAndBattleInfoMenu();
         InitMoveSelectionsVarsAndStrings(battler);
-        gBattleStruct->gimmick.playerSelect = FALSE;
         TryToAddMoveInfoWindow();
         gBattleStruct->zMoveViable = IsViableZMove(battler, gBattleMons[battler].moves[gMoveSelectionCursor[battler]]);
 

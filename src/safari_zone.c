@@ -89,11 +89,11 @@ void EnterSafariMode(enum SafariEvents safariId)
     assertf(sNumSafariBalls < 100, "\nStarting Safari Ball count set to %d\n"
                                     "UI was not designed to support 3 digit values for safari ball count",
                                     sNumSafariBalls);
-    sSafariZoneStepCounter = sSafariZones[safariId].startingSteps;
     if (!FlagGet(FLAG_FIRST_SAFARI_ZONE_EVENT_DONE))
     {
         sSafariZoneStepCounter = 5000;
     }
+    else
     {
         sSafariZoneStepCounter = sSafariZones[safariId].startingSteps;
     }
@@ -308,8 +308,8 @@ u32 GetPokeblockFeederNature(void)
 
 void PrepareStartMenuSafariString()
 {
-    ConvertIntToDecimalStringN(gStringVar1, sSafariZoneStepCounter, STR_CONV_MODE_RIGHT_ALIGN, 3);
-    ConvertIntToDecimalStringN(gStringVar2, sSafariZones[sActiveSafari].startingSteps, STR_CONV_MODE_RIGHT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar1, sSafariZoneStepCounter, STR_CONV_MODE_RIGHT_ALIGN, 4);
+    ConvertIntToDecimalStringN(gStringVar2, sSafariZones[sActiveSafari].startingSteps, STR_CONV_MODE_RIGHT_ALIGN, 4);
     ConvertIntToDecimalStringN(gStringVar3, sNumSafariBalls, STR_CONV_MODE_RIGHT_ALIGN, 2);
     StringExpandPlaceholders(gStringVar4, gText_MenuSafariStats);
 }

@@ -109,8 +109,8 @@ Stream_HallOfFame_FirstEvent_EventScript_YouAreTheChampion::
 	setvar VAR_TEMP_1, 1
 	call Stream_HallOfFame_FirstEvent_EventScript_SetGameClearFlags
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Stream_HallOfFame_FirstEvent_EventScript_GameClearMale
-	goto_if_eq VAR_RESULT, FEMALE, Stream_HallOfFame_FirstEvent_EventScript_GameClearFemale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Stream_HallOfFame_FirstEvent_EventScript_GameClearMale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Stream_HallOfFame_FirstEvent_EventScript_GameClearFemale
 	end
 
 Stream_HallOfFame_FirstEvent_EventScript_GameClearMale::

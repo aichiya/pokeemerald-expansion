@@ -1044,7 +1044,7 @@ static const struct InGameTrade sIngameTrades[] =
         .heldItem = ITEM_ABILITY_PATCH,
         .mailNum = 0,
         .otName = _("Aichiya"),
-        .otGender = MALE,
+        .otGender = TRAINER_GENDER_MALE,
         .sheen = 255,
         .requestedSpecies = SPECIES_EEVEE
     },

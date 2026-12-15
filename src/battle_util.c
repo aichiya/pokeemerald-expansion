@@ -10490,9 +10490,9 @@ static inline void MulByTypeEffectiveness(struct DamageContext *ctx, uq4_12_t *m
         mod = UQ_4_12(1.0);
     }
 
-    if (ctx->moveType == TYPE_NEW_GROUND)
+    if (ctx->moveType == TYPE_NEW_EARTH)
     {
-        bool32 isNotGrounded = defType == TYPE_FLYING
+        bool32 isNotGrounded = defType == TYPE_NEW_FLYING
                             && IsBattlerGroundedInternal(ctx->battlerDef, ctx->abilities[ctx->battlerDef], ctx->holdEffects[ctx->battlerDef], ctx->isAnticipation)
                             && mod == UQ_4_12(0.0);
 

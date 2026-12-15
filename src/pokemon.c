@@ -1147,7 +1147,7 @@ static const struct SpriteTemplate sTrainerBackSpriteTemplate =
     .callback = SpriteCB_BattleSpriteStartSlideLeft,
 };
 
-#define NUM_SECRET_BASE_CLASSES 5
+#define NUM_SECRET_BASE_CLASSES 25
 static const u8 sSecretBaseFacilityClasses[TRAINER_GENDER_COUNT][NUM_SECRET_BASE_CLASSES] =
 {
     [TRAINER_GENDER_MALE] = {

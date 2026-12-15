@@ -5562,7 +5562,8 @@ BattleScript_WallMasterActivatesCalledMist::
 	pause B_WAIT_TIME_SHORT
 	call BattleScript_AbilityPopUpScripting
 	waitanimation
-	setmist
+	setmist BattleScript_WallMasterActivatesCalledMist_Continue
+BattleScript_WallMasterActivatesCalledMist_Continue:
 	printstring STRINGID_WALLMASTERALSOCALLEDMIST
 	waitmessage B_WAIT_TIME_LONG
 	playmoveanimation MOVE_MIST

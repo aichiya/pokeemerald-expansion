@@ -22,8 +22,8 @@ InsideOfTruck_EventScript_TeleportToFirstDream::
 	lockall
 	setflag FLAG_HIDE_MAP_NAME_POPUP
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, InsideOfTruck_EventScript_TeleportToFirstDreamMale
-	goto_if_eq VAR_RESULT, FEMALE, InsideOfTruck_EventScript_TeleportToFirstDreamFemale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, InsideOfTruck_EventScript_TeleportToFirstDreamMale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, InsideOfTruck_EventScript_TeleportToFirstDreamFemale
 	end
 
 InsideOfTruck_EventScript_TeleportToFirstDreamMale::

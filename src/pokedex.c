@@ -692,15 +692,15 @@ static const u8 sText_HTHeight[] = _("[HT]");
 static const u8 sText_WTWeight[] = _("[Cost]");
 static const u8 sText_SearchingPleaseWait[] = _("Searching…\nPlease wait.");
 static const u8 sText_SearchCompleted[] = _("Search completed.");
-static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching [D{STAR}FRAG] were found.");
-static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for [D{STAR}FRAG] based on\nselected parameters.");
+static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching D{STAR}FRAG were found.");
+static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for D{STAR}FRAG based on\nselected parameters.");
 static const u8 sText_SwitchPokedexListings[] = _("Switch NC{EMOJI_IRRITATED}PDA listings.");
 static const u8 sText_ReturnToPokedex[] = _("Return to the NC{EMOJI_IRRITATED}PDA.");
 static const u8 sText_SelectPokedexMode[] = _("Select the NC{EMOJI_IRRITATED}PDA mode.");
 static const u8 sText_SelectPokedexListingMode[] = _("Select the NC{EMOJI_IRRITATED}PDA listing mode.");
-static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted [D{STAR}FRAG] only.");
+static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted D{STAR}FRAG only.");
 static const u8 sText_ListByBodyColor[] = _("List by the franchise of origin.\nSpotted D{STAR}FRAG only.");
-static const u8 sText_ListByType[] = _("List by type.\nOwned [D{STAR}FRAG] only.");
+static const u8 sText_ListByType[] = _("List by type.\nOwned D{STAR}FRAG only.");
 static const u8 sText_ExecuteSearchSwitch[] = _("Execute search/switch.");
 static const u8 sText_DexEmptyString[] = _("");
 static const u8 sText_DexSearchDontSpecify[] = _("[Don't Specify].");
@@ -1189,12 +1189,12 @@ static const struct SearchOptionText sDexModeOptions[] =
 
 static const struct SearchOptionText sDexOrderOptions[] =
 {
-    [ORDER_NUMERICAL]    = {COMPOUND_STRING("[D{STAR}FRAG] are listed according to their\nnumber."),               COMPOUND_STRING("[Numerical Mode]")},
-    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned [D{STAR}FRAG are] listed\nalphabetically."),        COMPOUND_STRING("[A to Z Mode]")},
-    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\nhighest cost to the lowest."), COMPOUND_STRING("[Cost {DOWN_ARROW} Mode")},
-    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\nlowest cost to the highest."), COMPOUND_STRING("[Cost {UP_ARROW} Mode]")},
-    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\ntallest to the smallest."),  COMPOUND_STRING("[Height {DOWN_ARROW} Mode]")},
-    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("[Height {UP_ARROW} Mode]")},
+    [ORDER_NUMERICAL]    = {COMPOUND_STRING("D{STAR}FRAG are listed according to their\nnumber."),               COMPOUND_STRING("Numerical Mode")},
+    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned D{STAR}FRAG are listed\nalphabetically."),        COMPOUND_STRING("A to Z Mode")},
+    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\nhighest cost to the lowest."), COMPOUND_STRING("Cost {DOWN_ARROW} Mode")},
+    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\nlowest cost to the highest."), COMPOUND_STRING("Cost {UP_ARROW} Mode")},
+    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\ntallest to the smallest."),  COMPOUND_STRING("Height {DOWN_ARROW} Mode")},
+    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("Height {UP_ARROW} Mode")},
     {},
 };
 

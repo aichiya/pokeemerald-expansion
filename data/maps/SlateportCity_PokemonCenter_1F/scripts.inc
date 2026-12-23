@@ -4,7 +4,7 @@ SlateportCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 SlateportCity_PokemonCenter_1F_OnTransition:
-	setrespawn HEAL_LOCATION_SLATEPORT_CITY
+	setrespawn HEAL_LOCATION_JOHTO_ECRUTEAK_CITY
 	call Common_EventScript_UpdateBrineyLocation
 	end
 

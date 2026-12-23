@@ -33,14 +33,13 @@ ViridianCity_PokemonCenter_1F_Text_FeelFreeToUsePC::
 	.string "It's so kind of her!$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCenterInEveryTown::
-	.string "There's a D{STAR}FRAG CENTER in every\n"
+	.string "There's a [Pokémon Center] in every\n"
 	.string "town ahead.\p"
 	.string "They charge no money, so don't\n"
-	.string "be shy about healing D{STAR}FRAG.$"
+	.string "be shy about healing [Pokémon].$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons::
-	.string "D{STAR}FRAG CENTERS heal your tired,\n"
-	.string "hurt, or fainted D{STAR}FRAG.\p"
-	.string "They make all D{STAR}FRAG completely\n"
+	.string "[Pokémon Centers] heal your tired,\n"
+	.string "hurt, or fainted [Pokémon].\p"
+	.string "They make all [Pokémon] completely\n"
 	.string "healthy.$"
-

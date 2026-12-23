@@ -38,7 +38,7 @@ gText_Birch_YourePlayer::
 gText_Birch_AreYouReady::
 	.string "Anyway, do not forget to\n"
 	.string "take the egg.\p"
-	.string "Please drop by to the Mr. Pokemon's\n"
+	.string "Please drop by to the Mr. [Pokémon]'s\n"
 	.string "house at Route 30, and\l"
 	.string "I will be there.\p"
 	.string "See you later, {PLAYER}{KUN}!"

@@ -4,7 +4,7 @@ MossdeepCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 MossdeepCity_PokemonCenter_1F_OnTransition:
-	setrespawn HEAL_LOCATION_JOHTO_INDIGO_PLATEAU
+	setrespawn HEAL_LOCATION_MOSSDEEP_CITY
 	end
 
 MossdeepCity_PokemonCenter_1F_EventScript_Nurse::
@@ -24,13 +24,12 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
-	.string "The GYM LEADERS in this town are\n"
+	.string "The [Gym Leaders] in this town are\n"
 	.string "a formidable duo.\p"
 	.string "Their combination attacks are, like,\n"
 	.string "excellent and wow!$"
 
 MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves:
 	.string "Depending on the special abilities of\n"
-	.string "D{STAR}FRAG, some moves might change\l"
+	.string "[Pokémon], some moves might change\l"
 	.string "or not work at all.$"
-

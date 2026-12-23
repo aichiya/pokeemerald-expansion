@@ -1,14 +1,14 @@
 Text_PictureBookShelf:
-	.string "There's a set of D{STAR}FRAG picture books.$"
+	.string "There's a set of [Pokémon] picture books.$"
 
 Text_BookShelf:
 	.string "It's filled with all sorts of books.$"
 
 Text_PokemonCenterBookShelf:
-	.string "D{STAR}FRAG magazines!\n"
-	.string "D{STAR}FRAG PAL…\p"
-	.string "D{STAR}FRAG HANDBOOK…\n"
-	.string "ADORABLE D{STAR}FRAG…$"
+	.string "[Pokémon] magazines!\n"
+	.string "[Pokémon Pal]…\p"
+	.string "[Pokémon Handbook]…\n"
+	.string "[Adorable Pokémon]…$"
 
 Text_Vase:
 	.string "This vase looks expensive…\n"
@@ -20,7 +20,7 @@ Text_EmptyTrashCan:
 
 Text_ShopShelf:
 	.string "The shelves brim with all sorts of\n"
-	.string "D{STAR}FRAG merchandise.$"
+	.string "[Pokémon] merchandise.$"
 
 Text_Blueprint:
 	.string "A blueprint of some sort?\n"

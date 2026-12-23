@@ -120,30 +120,29 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "People and D{STAR}FRAG, they are but\n"
+	.string "People and [Pokémon], they are but\n"
 	.string "the same…\p"
 	.string "Their individual nature makes them\n"
 	.string "good at certain things, and not good\l"
 	.string "at others.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Rather than trying to make a D{STAR}FRAG\n"
+	.string "Rather than trying to make a [Pokémon]\n"
 	.string "do what it dislikes, try to let it do\l"
 	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the D{STAR}FRAG's position\n"
+	.string "Put yourself in the [Pokémon]'s position\n"
 	.string "and consider what moves it would like.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A D{STAR}FRAG's nature is a remarkable\n"
+	.string "A [Pokémon]'s nature is a remarkable\n"
 	.string "thing…\p"
-	.string "Some D{STAR}FRAG behave in a completely\n"
+	.string "Some [Pokémon] behave in a completely\n"
 	.string "different way when they are cornered.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
 	.string "Are you beginning to understand how\n"
-	.string "a D{STAR}FRAG's nature makes it behave?$"
+	.string "a [Pokémon]'s nature makes it behave?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
 	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your D{STAR}FRAG…$"
-
+	.string "between you and your [Pokémon]…$"

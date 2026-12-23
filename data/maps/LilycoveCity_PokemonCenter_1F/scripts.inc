@@ -4,7 +4,7 @@ LilycoveCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 LilycoveCity_PokemonCenter_1F_OnTransition:
-	setrespawn HEAL_LOCATION_JOHTO_MT_SILVER
+	setrespawn HEAL_LOCATION_LILYCOVE_CITY
 	goto LilycoveCity_PokemonCenter_1F_EventScript_SetLilycoveLadyGfx
 	end
 
@@ -49,18 +49,17 @@ LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
-	.string "I wonder how many kinds of D{STAR}FRAG\n"
+	.string "I wonder how many kinds of [Pokémon]\n"
 	.string "there are in the world.\p"
 	.string "It'd be great to cross seas and\n"
-	.string "trade D{STAR}FRAG with people far away.$"
+	.string "trade [Pokémon] with people far away.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
 	.string "I've been hearing about some rotten\n"
-	.string "scoundrels who steal D{STAR}FRAG and rip\l"
-	.string "off METEORITES.$"
+	.string "scoundrels who steal [Pokémon] and rip\l"
+	.string "off [Meteorites].$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
 	.string "Those rotten scoundrels who steal\n"
-	.string "D{STAR}FRAG and rip off METEORITES…\p"
+	.string "[Pokémon] and rip off [Meteorites]…\p"
 	.string "I haven't seen them around recently.$"
-

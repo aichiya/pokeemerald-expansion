@@ -44,14 +44,14 @@ Route12_NorthEntrance_2F_EventScript_ExplainTM27::
 
 @ Male and female text identical, differ (presumably) in JP
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale::
-	.string "My D{STAR}FRAG's ashes are stored in\n"
-	.string "D{STAR}FRAG TOWER.\p"
+	.string "My [Pokémon]'s ashes are stored in\n"
+	.string "[Pokémon Tower].\p"
 	.string "You can have this TM.\n"
 	.string "I don't need it anymore…$"
 
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreFemale::
-	.string "My D{STAR}FRAG's ashes are stored in\n"
-	.string "D{STAR}FRAG TOWER.\p"
+	.string "My [Pokémon]'s ashes are stored in\n"
+	.string "[Pokémon Tower].\p"
 	.string "You can have this TM.\n"
 	.string "I don't need it anymore…$"
 
@@ -60,8 +60,8 @@ Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl::
 	.string "from the little girl.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27::
-	.string "TM27 is a move called RETURN…\p"
-	.string "If you treat your D{STAR}FRAG good,\n"
+	.string "TM27 is a move called [Return]…\p"
+	.string "If you treat your [Pokémon] good,\n"
 	.string "it will return your love by working\l"
 	.string "its hardest in battle.$"
 
@@ -76,5 +76,4 @@ Route12_NorthEntrance_2F_Text_TheresManFishing::
 Route12_NorthEntrance_2F_Text_ItsPokemonTower::
 	.string "Let's see what the binoculars have\n"
 	.string "to show…\p"
-	.string "It's D{STAR}FRAG TOWER!$"
-
+	.string "It's [Pokémon Tower]!$"

@@ -4,7 +4,7 @@ SlateportCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 SlateportCity_PokemonCenter_1F_OnTransition:
-	setrespawn HEAL_LOCATION_JOHTO_ECRUTEAK_CITY
+	setrespawn HEAL_LOCATION_SLATEPORT_CITY
 	call Common_EventScript_UpdateBrineyLocation
 	end
 
@@ -27,14 +27,13 @@ SlateportCity_PokemonCenter_1F_EventScript_Woman::
 SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon:
 	.string "Want a tip for battling?\p"
 	.string "I'd say it's raising different kinds\n"
-	.string "of D{STAR}FRAG in a balanced manner.\p"
+	.string "of [Pokémon] in a balanced manner.\p"
 	.string "It's no good to make just one\n"
-	.string "D{STAR}FRAG strong.\p"
+	.string "[Pokémon] strong.\p"
 	.string "If it has a type disadvantage,\n"
 	.string "it might not stand a chance.$"
 
 SlateportCity_PokemonCenter_1F_Text_TradedMonWithFriend:
-	.string "I trade D{STAR}FRAG with my friends.\p"
-	.string "If a traded D{STAR}FRAG is holding an\n"
+	.string "I trade [Pokémon] with my friends.\p"
+	.string "If a traded [Pokémon] is holding an\n"
 	.string "item, it makes me twice as happy!$"
-

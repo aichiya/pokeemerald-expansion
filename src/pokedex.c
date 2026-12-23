@@ -688,23 +688,23 @@ static const u8 sText_UnkHeightMetric[] = _("???.? m");
 static const u8 sText_UnkWeight[] = _("????.? lbs.");
 static const u8 sText_UnkWeightMetric[] = _("???.? kg.");
 static const u8 sText_PokedexRegistration[] = _("NC{EMOJI_IRRITATED}PDA registration completed.");
-static const u8 sText_HTHeight[] = _("HT");
-static const u8 sText_WTWeight[] = _("Cost");
+static const u8 sText_HTHeight[] = _("[HT]");
+static const u8 sText_WTWeight[] = _("[Cost]");
 static const u8 sText_SearchingPleaseWait[] = _("Searching…\nPlease wait.");
 static const u8 sText_SearchCompleted[] = _("Search completed.");
-static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching D{STAR}FRAG were found.");
-static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for D{STAR}FRAG based on\nselected parameters.");
+static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching [D{STAR}FRAG] were found.");
+static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for [D{STAR}FRAG] based on\nselected parameters.");
 static const u8 sText_SwitchPokedexListings[] = _("Switch NC{EMOJI_IRRITATED}PDA listings.");
 static const u8 sText_ReturnToPokedex[] = _("Return to the NC{EMOJI_IRRITATED}PDA.");
 static const u8 sText_SelectPokedexMode[] = _("Select the NC{EMOJI_IRRITATED}PDA mode.");
 static const u8 sText_SelectPokedexListingMode[] = _("Select the NC{EMOJI_IRRITATED}PDA listing mode.");
-static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted D{STAR}FRAG only.");
+static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted [D{STAR}FRAG] only.");
 static const u8 sText_ListByBodyColor[] = _("List by the franchise of origin.\nSpotted D{STAR}FRAG only.");
-static const u8 sText_ListByType[] = _("List by type.\nOwned D{STAR}FRAG only.");
+static const u8 sText_ListByType[] = _("List by type.\nOwned [D{STAR}FRAG] only.");
 static const u8 sText_ExecuteSearchSwitch[] = _("Execute search/switch.");
 static const u8 sText_DexEmptyString[] = _("");
-static const u8 sText_DexSearchDontSpecify[] = _("DON'T SPECIFY.");
-static const u8 sText_DexSearchTypeNone[] = _("NONE");
+static const u8 sText_DexSearchDontSpecify[] = _("[Don't Specify].");
+static const u8 sText_DexSearchTypeNone[] = _("[None]");
 
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
 
@@ -1182,19 +1182,19 @@ static const u8 sSearchMovementMap_ShiftHoennDex[SEARCH_COUNT][4] =
 
 static const struct SearchOptionText sDexModeOptions[] =
 {
-    [DEX_MODE_HOENN]    = {COMPOUND_STRING("Encyclopedia of POKéMON"),   COMPOUND_STRING("POKéDEX")},
-    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("Including D{STAR}FRAG from other worlds"), COMPOUND_STRING("ISEKAI DEX")},
+    [DEX_MODE_HOENN]    = {COMPOUND_STRING("Encyclopedia of [POKéMON]"),   COMPOUND_STRING("[POKéDEX]")},
+    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("Including D{STAR}FRAG from other worlds"), COMPOUND_STRING("[ISEKAI DEX]")},
     {},
 };
 
 static const struct SearchOptionText sDexOrderOptions[] =
 {
-    [ORDER_NUMERICAL]    = {COMPOUND_STRING("D{STAR}FRAG are listed according to their\nnumber."),               COMPOUND_STRING("NUMERICAL MODE")},
-    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned D{STAR}FRAG are listed\nalphabetically."),        COMPOUND_STRING("A TO Z MODE")},
-    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\nhighest cost to the lowest."), COMPOUND_STRING("COST {DOWN_ARROW} MODE")},
-    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\nlowest cost to the highest."), COMPOUND_STRING("COST {UP_ARROW} MODE")},
-    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\ntallest to the smallest."),  COMPOUND_STRING("HEIGHT {DOWN_ARROW} MODE")},
-    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned D{STAR}FRAG are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("HEIGHT {UP_ARROW} MODE")},
+    [ORDER_NUMERICAL]    = {COMPOUND_STRING("[D{STAR}FRAG] are listed according to their\nnumber."),               COMPOUND_STRING("[Numerical Mode]")},
+    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned [D{STAR}FRAG are] listed\nalphabetically."),        COMPOUND_STRING("[A to Z Mode]")},
+    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\nhighest cost to the lowest."), COMPOUND_STRING("[Cost {DOWN_ARROW} Mode")},
+    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\nlowest cost to the highest."), COMPOUND_STRING("[Cost {UP_ARROW} Mode]")},
+    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\ntallest to the smallest."),  COMPOUND_STRING("[Height {DOWN_ARROW} Mode]")},
+    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned [D{STAR}FRAG] are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("[Height {UP_ARROW} Mode]")},
     {},
 };
 
@@ -1216,16 +1216,16 @@ static const struct SearchOptionText sDexSearchNameOptions[] =
 static const struct SearchOptionText sDexSearchColorOptions[] =
 {
     {sText_DexEmptyString, sText_DexSearchDontSpecify},
-    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("POKéMON")},
-    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("MOéMON")},
-    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("YUYUYUI")},
-    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("TOUHOU")},
-    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("SEIHOU")},
-    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("KEY VISUAL")},
+    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("[Pokémon]")},
+    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("[Moémon]")},
+    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("[YuYuYui]")},
+    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("[Touhou]")},
+    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("[Seihou]")},
+    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("[Key Visual]")},
     [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("B.G.H.S.")},
-    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("PRETTY CURE")},
-    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("OTHER")},
-    [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("UNKNOWN")},
+    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("[Pretty Cure]")},
+    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("[Other]")},
+    [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("[Unknown]")},
     {},
 };
 

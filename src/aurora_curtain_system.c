@@ -2,6 +2,7 @@
 #include "agb_flash.h"
 #include "aurora_curtain_system.h"
 #include "bg.h"
+#include "decompress.h"
 #include "event_data.h"
 #include "gba/flash_internal.h"
 #include "gpu_regs.h"
@@ -9,6 +10,7 @@
 #include "m4a.h"
 #include "main.h"
 #include "main_menu.h"
+#include "malloc.h"
 #include "menu.h"
 #include "palette.h"
 #include "pokedex.h"
@@ -85,8 +87,6 @@ struct AuroraCurtainEventSpec
     const u8 *menuName;              // Label shown in the selector
     const u8 *monDisplayName;        // Name shown in delivery messages
     u16 enableFlag;                  // Flag required for this event to appear in the list (0 = always)
-    const u32 *frontSpriteGfx;       // 64x64 4bpp front sprite (0x800 bytes)
-    const u16 *frontSpritePal;       // 16-color palette (0x20 bytes)
     enum Species species;
     u8 level;
     const u8 *otName;
@@ -219,56 +219,14 @@ static const u16 ALIGNED(4) sBgTilemap[] = INCBIN_U16("graphics/aurora_curtain_s
 static const u32 sSaveIconSpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/save_icon.png", ".4bpp");
 static const u16 sSaveIconSpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/save_icon.pal", ".gbapal");
 
-static const u32 sJirachiSpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/jirachi_front.png", ".4bpp");
-static const u16 sJirachiSpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/jirachi_front.pal", ".gbapal");
-
-static const u32 sEvent01SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_01_front.png", ".4bpp");
-static const u16 sEvent01SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_01_front.pal", ".gbapal");
-static const u32 sEvent02SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_02_front.png", ".4bpp");
-static const u16 sEvent02SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_02_front.pal", ".gbapal");
-static const u32 sEvent03SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_03_front.png", ".4bpp");
-static const u16 sEvent03SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_03_front.pal", ".gbapal");
-static const u32 sEvent04SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_04_front.png", ".4bpp");
-static const u16 sEvent04SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_04_front.pal", ".gbapal");
-static const u32 sEvent05SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_05_front.png", ".4bpp");
-static const u16 sEvent05SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_05_front.pal", ".gbapal");
-static const u32 sEvent06SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_06_front.png", ".4bpp");
-static const u16 sEvent06SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_06_front.pal", ".gbapal");
-static const u32 sEvent07SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_07_front.png", ".4bpp");
-static const u16 sEvent07SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_07_front.pal", ".gbapal");
-static const u32 sEvent08SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_08_front.png", ".4bpp");
-static const u16 sEvent08SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_08_front.pal", ".gbapal");
-static const u32 sEvent09SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_09_front.png", ".4bpp");
-static const u16 sEvent09SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_09_front.pal", ".gbapal");
-static const u32 sEvent10SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_10_front.png", ".4bpp");
-static const u16 sEvent10SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_10_front.pal", ".gbapal");
-static const u32 sEvent11SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_11_front.png", ".4bpp");
-static const u16 sEvent11SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_11_front.pal", ".gbapal");
-static const u32 sEvent12SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_12_front.png", ".4bpp");
-static const u16 sEvent12SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_12_front.pal", ".gbapal");
-static const u32 sEvent13SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_13_front.png", ".4bpp");
-static const u16 sEvent13SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_13_front.pal", ".gbapal");
-static const u32 sEvent14SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_14_front.png", ".4bpp");
-static const u16 sEvent14SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_14_front.pal", ".gbapal");
-static const u32 sEvent15SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_15_front.png", ".4bpp");
-static const u16 sEvent15SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_15_front.pal", ".gbapal");
-static const u32 sEvent16SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_16_front.png", ".4bpp");
-static const u16 sEvent16SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_16_front.pal", ".gbapal");
-static const u32 sEvent17SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_17_front.png", ".4bpp");
-static const u16 sEvent17SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_17_front.pal", ".gbapal");
-static const u32 sEvent18SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_18_front.png", ".4bpp");
-static const u16 sEvent18SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_18_front.pal", ".gbapal");
-
 static const u8 sWishmkrOtName[] = _("WISHMKR");
 static const u8 sPlaceholderOtName[] = _("EVENT");
 
-#define PLACEHOLDER_EVENT_SPEC(numStr, nameStr, flag, gfx, pal) \
+#define PLACEHOLDER_EVENT_SPEC(numStr, nameStr, flag)           \
 {                                                               \
     .menuName = COMPOUND_STRING("EVENT POKéMON " numStr),       \
     .monDisplayName = COMPOUND_STRING(nameStr),                 \
     .enableFlag = flag,                                         \
-    .frontSpriteGfx = gfx,                                      \
-    .frontSpritePal = pal,                                      \
     .species = SPECIES_JIRACHI,                                 \
     .level = 5,                                                 \
     .otName = sPlaceholderOtName,                               \
@@ -291,8 +249,6 @@ static const struct AuroraCurtainEventSpec sAuroraCurtainEvents[AURORA_CURTAIN_E
         .menuName = COMPOUND_STRING("Broken Line of Forsaken Rites"),
         .monDisplayName = COMPOUND_STRING("Sanae"),
         .enableFlag = FLAG_SYS_GAME_CLEAR,
-        .frontSpriteGfx = sJirachiSpriteGfx,
-        .frontSpritePal = sJirachiSpritePal,
         .species = SPECIES_TH_SANAE_BROKEN_RITE,
         .level = 120,
         .otName = gText_Aichiya,
@@ -333,24 +289,24 @@ static const struct AuroraCurtainEventSpec sAuroraCurtainEvents[AURORA_CURTAIN_E
         .sheen = 255,
     },
     // 18 placeholder event Pokemon mapped to externalEventFlags.unknownFlag3..unknownFlag20
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_1]  = PLACEHOLDER_EVENT_SPEC("01", "EVENT 1",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_01_ENABLED, sEvent01SpriteGfx, sEvent01SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_2]  = PLACEHOLDER_EVENT_SPEC("02", "EVENT 2",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_02_ENABLED, sEvent02SpriteGfx, sEvent02SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_3]  = PLACEHOLDER_EVENT_SPEC("03", "EVENT 3",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_03_ENABLED, sEvent03SpriteGfx, sEvent03SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_4]  = PLACEHOLDER_EVENT_SPEC("04", "EVENT 4",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_04_ENABLED, sEvent04SpriteGfx, sEvent04SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_5]  = PLACEHOLDER_EVENT_SPEC("05", "EVENT 5",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_05_ENABLED, sEvent05SpriteGfx, sEvent05SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_6]  = PLACEHOLDER_EVENT_SPEC("06", "EVENT 6",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_06_ENABLED, sEvent06SpriteGfx, sEvent06SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_7]  = PLACEHOLDER_EVENT_SPEC("07", "EVENT 7",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_07_ENABLED, sEvent07SpriteGfx, sEvent07SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_8]  = PLACEHOLDER_EVENT_SPEC("08", "EVENT 8",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_08_ENABLED, sEvent08SpriteGfx, sEvent08SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_9]  = PLACEHOLDER_EVENT_SPEC("09", "EVENT 9",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_09_ENABLED, sEvent09SpriteGfx, sEvent09SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_10] = PLACEHOLDER_EVENT_SPEC("10", "EVENT 10", FLAG_GIVEWAY_EVENT_PLACEHOLDER_10_ENABLED, sEvent10SpriteGfx, sEvent10SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_11] = PLACEHOLDER_EVENT_SPEC("11", "EVENT 11", FLAG_GIVEWAY_EVENT_PLACEHOLDER_11_ENABLED, sEvent11SpriteGfx, sEvent11SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_12] = PLACEHOLDER_EVENT_SPEC("12", "EVENT 12", FLAG_GIVEWAY_EVENT_PLACEHOLDER_12_ENABLED, sEvent12SpriteGfx, sEvent12SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_13] = PLACEHOLDER_EVENT_SPEC("13", "EVENT 13", FLAG_GIVEWAY_EVENT_PLACEHOLDER_13_ENABLED, sEvent13SpriteGfx, sEvent13SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_14] = PLACEHOLDER_EVENT_SPEC("14", "EVENT 14", FLAG_GIVEWAY_EVENT_PLACEHOLDER_14_ENABLED, sEvent14SpriteGfx, sEvent14SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_15] = PLACEHOLDER_EVENT_SPEC("15", "EVENT 15", FLAG_GIVEWAY_EVENT_PLACEHOLDER_15_ENABLED, sEvent15SpriteGfx, sEvent15SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_16] = PLACEHOLDER_EVENT_SPEC("16", "EVENT 16", FLAG_GIVEWAY_EVENT_PLACEHOLDER_16_ENABLED, sEvent16SpriteGfx, sEvent16SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_17] = PLACEHOLDER_EVENT_SPEC("17", "EVENT 17", FLAG_GIVEWAY_EVENT_PLACEHOLDER_17_ENABLED, sEvent17SpriteGfx, sEvent17SpritePal),
-    [AURORA_CURTAIN_EVENT_PLACEHOLDER_18] = PLACEHOLDER_EVENT_SPEC("18", "EVENT 18", FLAG_GIVEWAY_EVENT_PLACEHOLDER_18_ENABLED, sEvent18SpriteGfx, sEvent18SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_1]  = PLACEHOLDER_EVENT_SPEC("01", "EVENT 1",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_01_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_2]  = PLACEHOLDER_EVENT_SPEC("02", "EVENT 2",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_02_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_3]  = PLACEHOLDER_EVENT_SPEC("03", "EVENT 3",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_03_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_4]  = PLACEHOLDER_EVENT_SPEC("04", "EVENT 4",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_04_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_5]  = PLACEHOLDER_EVENT_SPEC("05", "EVENT 5",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_05_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_6]  = PLACEHOLDER_EVENT_SPEC("06", "EVENT 6",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_06_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_7]  = PLACEHOLDER_EVENT_SPEC("07", "EVENT 7",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_07_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_8]  = PLACEHOLDER_EVENT_SPEC("08", "EVENT 8",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_08_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_9]  = PLACEHOLDER_EVENT_SPEC("09", "EVENT 9",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_09_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_10] = PLACEHOLDER_EVENT_SPEC("10", "EVENT 10", FLAG_GIVEWAY_EVENT_PLACEHOLDER_10_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_11] = PLACEHOLDER_EVENT_SPEC("11", "EVENT 11", FLAG_GIVEWAY_EVENT_PLACEHOLDER_11_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_12] = PLACEHOLDER_EVENT_SPEC("12", "EVENT 12", FLAG_GIVEWAY_EVENT_PLACEHOLDER_12_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_13] = PLACEHOLDER_EVENT_SPEC("13", "EVENT 13", FLAG_GIVEWAY_EVENT_PLACEHOLDER_13_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_14] = PLACEHOLDER_EVENT_SPEC("14", "EVENT 14", FLAG_GIVEWAY_EVENT_PLACEHOLDER_14_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_15] = PLACEHOLDER_EVENT_SPEC("15", "EVENT 15", FLAG_GIVEWAY_EVENT_PLACEHOLDER_15_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_16] = PLACEHOLDER_EVENT_SPEC("16", "EVENT 16", FLAG_GIVEWAY_EVENT_PLACEHOLDER_16_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_17] = PLACEHOLDER_EVENT_SPEC("17", "EVENT 17", FLAG_GIVEWAY_EVENT_PLACEHOLDER_17_ENABLED),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_18] = PLACEHOLDER_EVENT_SPEC("18", "EVENT 18", FLAG_GIVEWAY_EVENT_PLACEHOLDER_18_ENABLED),
 };
 
 static const u8 sText_SelectEventHeader[] = _("AURORA CURTAIN SYSTEM");
@@ -737,12 +693,19 @@ static void SetEventMonSpritePos(s32 step, s32 size)
     sOamBuffer[0].y = (u32)(y - size / 2) & 0xFF;
 }
 
-static void LoadEventMonSpriteGfx(u8 eventId)
+static void LoadEventMonSpriteGfx(struct Pokemon *mon)
 {
-    const struct AuroraCurtainEventSpec *spec = &sAuroraCurtainEvents[eventId];
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    u32 personality = GetMonData(mon, MON_DATA_PERSONALITY);
+    u32 *spriteBuf = AllocZeroed(0x2000);
 
-    DmaCopy32(3, spec->frontSpriteGfx, (void *)OBJ_VRAM0, 0x800);
-    LoadPalette(spec->frontSpritePal, OBJ_PLTT_ID(0), PLTT_SIZE_4BPP);
+    if (spriteBuf != NULL)
+    {
+        HandleLoadSpecialPokePic(TRUE, spriteBuf, species, personality);
+        DmaCopy32(3, spriteBuf, (void *)OBJ_VRAM0, 0x800);
+        Free(spriteBuf);
+    }
+    LoadPalette(GetMonFrontSpritePal(mon), OBJ_PLTT_ID(0), PLTT_SIZE_4BPP);
 }
 
 static void ShowEventMonSprite(void)
@@ -1079,7 +1042,7 @@ static s32 TryGiveEventMon(u8 eventId)
         return DELIVERY_ERROR_SAVE_FAILED;
     }
 
-    LoadEventMonSpriteGfx(eventId);
+    LoadEventMonSpriteGfx(destMon);
     return DELIVERY_SUCCESS;
 }
 
@@ -1228,13 +1191,11 @@ void CB2_InitAuroraCurtainSystem(void)
 
     DmaCopy32(3, sBgTiles, (void *)BG_CHAR_ADDR(2), 0x1000);
     DmaCopy32(3, sBgTilemap, (void *)BG_SCREEN_ADDR(28), 32 * 20 * sizeof(u16));
-    DmaCopy32(3, sJirachiSpriteGfx, (void *)OBJ_VRAM0, 0x800);
     DmaCopy32(3, sSaveIconSpriteGfx, (void *)(OBJ_VRAM0 + 0x800), 0x200);
 
     LoadPalette(sBgPalettes, BG_PLTT_ID(0), BG_PLTT_SIZE);
     Menu_LoadStdPalAt(BG_PLTT_ID(15));
     LoadPalette(sBgPalettes, OBJ_PLTT_ID(0), OBJ_PLTT_SIZE);
-    LoadPalette(sJirachiSpritePal, OBJ_PLTT_ID(0), PLTT_SIZE_4BPP);
     LoadPalette(sSaveIconSpritePal, OBJ_PLTT_ID(1), PLTT_SIZE_4BPP);
 
     sAnimFrame = 0;

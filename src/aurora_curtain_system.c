@@ -1,10 +1,10 @@
 #include "global.h"
 #include "agb_flash.h"
+#include "aurora_curtain_system.h"
 #include "bg.h"
 #include "event_data.h"
 #include "gba/flash_internal.h"
 #include "gpu_regs.h"
-#include "jirachi_giveaway.h"
 #include "load_save.h"
 #include "m4a.h"
 #include "main.h"
@@ -19,6 +19,7 @@
 #include "sound.h"
 #include "sprite.h"
 #include "string_util.h"
+#include "strings.h"
 #include "task.h"
 #include "text.h"
 #include "trig.h"
@@ -34,10 +35,11 @@
 #include "constants/species.h"
 #include "constants/vars.h"
 #include "constants/weather.h"
+#include "graphics.h"
 
-#define MENU_VISIBLE_ROWS  4
-#define GIVEAWAY_FONT      FONT_SMALL
-#define GIVEAWAY_LINE_H    12
+#define MENU_VISIBLE_ROWS      4
+#define AURORA_CURTAIN_FONT    FONT_SMALL
+#define AURORA_CURTAIN_LINE_H  12
 
 // SlideSaveIcon runs at the same horizontal/rotation speed as client_mgba.gba
 // (2062 frames / 10 laps -> ~206 frames per lap), shortened to 2 laps (~6.8s)
@@ -56,29 +58,29 @@ enum
 
 enum
 {
-    EVENT_GIVEAWAY_WISHMKR_JIRACHI, // externalEventFlags.receivedGCNJirachi
-    EVENT_GIVEAWAY_PLACEHOLDER_1,   // externalEventFlags.unknownFlag3
-    EVENT_GIVEAWAY_PLACEHOLDER_2,   // externalEventFlags.unknownFlag4
-    EVENT_GIVEAWAY_PLACEHOLDER_3,   // externalEventFlags.unknownFlag5
-    EVENT_GIVEAWAY_PLACEHOLDER_4,   // externalEventFlags.unknownFlag6
-    EVENT_GIVEAWAY_PLACEHOLDER_5,   // externalEventFlags.unknownFlag7
-    EVENT_GIVEAWAY_PLACEHOLDER_6,   // externalEventFlags.unknownFlag8
-    EVENT_GIVEAWAY_PLACEHOLDER_7,   // externalEventFlags.unknownFlag9
-    EVENT_GIVEAWAY_PLACEHOLDER_8,   // externalEventFlags.unknownFlag10
-    EVENT_GIVEAWAY_PLACEHOLDER_9,   // externalEventFlags.unknownFlag11
-    EVENT_GIVEAWAY_PLACEHOLDER_10,  // externalEventFlags.unknownFlag12
-    EVENT_GIVEAWAY_PLACEHOLDER_11,  // externalEventFlags.unknownFlag13
-    EVENT_GIVEAWAY_PLACEHOLDER_12,  // externalEventFlags.unknownFlag14
-    EVENT_GIVEAWAY_PLACEHOLDER_13,  // externalEventFlags.unknownFlag15
-    EVENT_GIVEAWAY_PLACEHOLDER_14,  // externalEventFlags.unknownFlag16
-    EVENT_GIVEAWAY_PLACEHOLDER_15,  // externalEventFlags.unknownFlag17
-    EVENT_GIVEAWAY_PLACEHOLDER_16,  // externalEventFlags.unknownFlag18
-    EVENT_GIVEAWAY_PLACEHOLDER_17,  // externalEventFlags.unknownFlag19
-    EVENT_GIVEAWAY_PLACEHOLDER_18,  // externalEventFlags.unknownFlag20
-    EVENT_GIVEAWAY_COUNT,
+    AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI, // externalEventFlags.receivedGCNJirachi
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_1,   // externalEventFlags.unknownFlag3
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_2,   // externalEventFlags.unknownFlag4
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_3,   // externalEventFlags.unknownFlag5
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_4,   // externalEventFlags.unknownFlag6
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_5,   // externalEventFlags.unknownFlag7
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_6,   // externalEventFlags.unknownFlag8
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_7,   // externalEventFlags.unknownFlag9
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_8,   // externalEventFlags.unknownFlag10
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_9,   // externalEventFlags.unknownFlag11
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_10,  // externalEventFlags.unknownFlag12
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_11,  // externalEventFlags.unknownFlag13
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_12,  // externalEventFlags.unknownFlag14
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_13,  // externalEventFlags.unknownFlag15
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_14,  // externalEventFlags.unknownFlag16
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_15,  // externalEventFlags.unknownFlag17
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_16,  // externalEventFlags.unknownFlag18
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_17,  // externalEventFlags.unknownFlag19
+    AURORA_CURTAIN_EVENT_PLACEHOLDER_18,  // externalEventFlags.unknownFlag20
+    AURORA_CURTAIN_EVENT_COUNT,
 };
 
-struct EventGiveawaySpec
+struct AuroraCurtainEventSpec
 {
     const u8 *menuName;              // Label shown in the selector
     const u8 *monDisplayName;        // Name shown in delivery messages
@@ -99,6 +101,30 @@ struct EventGiveawaySpec
     bool8 useWishmkrRng;             // TRUE: 5-call Bonus Disc LCG seeded by SaveBlock2 checksum
     bool8 isShiny;                   // Used when useWishmkrRng is FALSE
     u8 fixedIv;                      // USE_RANDOM_IVS for random IVs, or 0..31 for fixed IVs
+    bool8 coolRibbon;     // Stores the highest contest rank achieved in the Cool category.
+    bool8 beautyRibbon;   // Stores the highest contest rank achieved in the Beauty category.
+    bool8 cuteRibbon;     // Stores the highest contest rank achieved in the Cute category.
+    bool8 smartRibbon;    // Stores the highest contest rank achieved in the Smart category.
+    bool8 toughRibbon;    // Stores the highest contest rank achieved in the Tough category.
+    bool8 championRibbon; // Given when defeating the Champion. Because both RSE and FRLG use it, later generations don't specify from which region it comes from.
+    bool8 winningRibbon;  // Given at the Battle Tower's Level 50 challenge by winning a set of seven battles that extends the current streak to 56 or more.
+    bool8 victoryRibbon;  // Given at the Battle Tower's Level 100 challenge by winning a set of seven battles that extends the current streak to 56 or more.
+    bool8 artistRibbon;   // Given at the Contest Hall by winning a Master Rank contest with at least 800 points, and agreeing to have the Pokémon's portrait placed in the museum after being offered.
+    bool8 effortRibbon;   // Given at Slateport's market to Pokémon with maximum EVs.
+    bool8 marineRibbon;   // Never distributed.
+    bool8 landRibbon;     // Never distributed.
+    bool8 skyRibbon;      // Never distributed.
+    bool8 countryRibbon;  // Distributed during Pokémon Festa '04 and '05 to tournament winners.
+    bool8 nationalRibbon; // Given to purified Shadow Pokémon in Colosseum/XD.
+    bool8 earthRibbon;    // Given to teams that have beaten Mt. Battle's 100-battle challenge in Colosseum/XD.
+    bool8 worldRibbon;    // Distributed during Pokémon Festa '04 and '05 to tournament winners.
+    bool8 isShadow;
+    u8 cool;
+    u8 beauty;
+    u8 cute;
+    u8 smart;
+    u8 tough;
+    u8 sheen;
 };
 
 enum
@@ -118,12 +144,6 @@ enum
 
 enum
 {
-    BERRY_FIX_NOT_NEEDED = 0,
-    BERRY_FIX_NOT_RUN    = 0xFF,
-};
-
-enum
-{
     STATE_WAIT_FADE_IN,
     STATE_SELECT_EVENT,
     STATE_TRY_DELIVER,
@@ -134,14 +154,13 @@ enum
 };
 
 static EWRAM_DATA ALIGNED(4) struct OamData sOamBuffer[128] = {0};
-static EWRAM_DATA u32 sJirachiRng = 0;
+static EWRAM_DATA u32 sAuroraCurtainRng = 0;
 static EWRAM_DATA u16 sFirstSectorChecksum = 0;
 static EWRAM_DATA u16 sAnimFrame = 0;
 static EWRAM_DATA u8 sSaveIconAngle = 0;
-static EWRAM_DATA u8 sBerryFixStatus = 0;
 static EWRAM_DATA u8 sSelectedEvent = 0;
 static EWRAM_DATA u8 sMenuScroll = 0;
-static EWRAM_DATA u8 sAvailableEvents[EVENT_GIVEAWAY_COUNT] = {0};
+static EWRAM_DATA u8 sAvailableEvents[AURORA_CURTAIN_EVENT_COUNT] = {0};
 static EWRAM_DATA u8 sAvailableEventCount = 0;
 static EWRAM_DATA u8 sDeliveringEventId = 0;
 static EWRAM_DATA s32 sDeliveryResult = 0;
@@ -191,54 +210,54 @@ static const struct WindowTemplate sWindowTemplates[] =
     DUMMY_WIN_TEMPLATE
 };
 
-static const u8 sTextColor_Normal[3] = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY };
-static const u8 sTextColor_Done[3]   = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_GREEN,     TEXT_COLOR_LIGHT_GREEN };
+static const u8 sTextColor_Normal[3] = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY };
+static const u8 sTextColor_Done[3]   = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_GREEN, TEXT_COLOR_LIGHT_GREEN };
 
-static const u32 sBgTiles[] = INCGFX_U32("graphics/jirachi_giveaway/bg_tiles.png", ".4bpp");
-static const u16 sBgPalettes[] = INCGFX_U16("graphics/jirachi_giveaway/bg_palettes.pal", ".gbapal");
-static const u16 ALIGNED(4) sBgTilemap[] = INCBIN_U16("graphics/jirachi_giveaway/bg_tilemap.bin");
-static const u32 sSaveIconSpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/save_icon.png", ".4bpp");
-static const u16 sSaveIconSpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/save_icon.pal", ".gbapal");
+static const u32 sBgTiles[] = INCGFX_U32("graphics/aurora_curtain_system/bg_tiles.png", ".4bpp");
+static const u16 sBgPalettes[] = INCGFX_U16("graphics/aurora_curtain_system/bg_palettes.pal", ".gbapal");
+static const u16 ALIGNED(4) sBgTilemap[] = INCBIN_U16("graphics/aurora_curtain_system/bg_tilemap.bin");
+static const u32 sSaveIconSpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/save_icon.png", ".4bpp");
+static const u16 sSaveIconSpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/save_icon.pal", ".gbapal");
 
-static const u32 sJirachiSpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/jirachi_front.png", ".4bpp");
-static const u16 sJirachiSpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/jirachi_front.pal", ".gbapal");
+static const u32 sJirachiSpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/jirachi_front.png", ".4bpp");
+static const u16 sJirachiSpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/jirachi_front.pal", ".gbapal");
 
-static const u32 sEvent01SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_01_front.png", ".4bpp");
-static const u16 sEvent01SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_01_front.pal", ".gbapal");
-static const u32 sEvent02SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_02_front.png", ".4bpp");
-static const u16 sEvent02SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_02_front.pal", ".gbapal");
-static const u32 sEvent03SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_03_front.png", ".4bpp");
-static const u16 sEvent03SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_03_front.pal", ".gbapal");
-static const u32 sEvent04SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_04_front.png", ".4bpp");
-static const u16 sEvent04SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_04_front.pal", ".gbapal");
-static const u32 sEvent05SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_05_front.png", ".4bpp");
-static const u16 sEvent05SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_05_front.pal", ".gbapal");
-static const u32 sEvent06SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_06_front.png", ".4bpp");
-static const u16 sEvent06SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_06_front.pal", ".gbapal");
-static const u32 sEvent07SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_07_front.png", ".4bpp");
-static const u16 sEvent07SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_07_front.pal", ".gbapal");
-static const u32 sEvent08SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_08_front.png", ".4bpp");
-static const u16 sEvent08SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_08_front.pal", ".gbapal");
-static const u32 sEvent09SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_09_front.png", ".4bpp");
-static const u16 sEvent09SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_09_front.pal", ".gbapal");
-static const u32 sEvent10SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_10_front.png", ".4bpp");
-static const u16 sEvent10SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_10_front.pal", ".gbapal");
-static const u32 sEvent11SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_11_front.png", ".4bpp");
-static const u16 sEvent11SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_11_front.pal", ".gbapal");
-static const u32 sEvent12SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_12_front.png", ".4bpp");
-static const u16 sEvent12SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_12_front.pal", ".gbapal");
-static const u32 sEvent13SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_13_front.png", ".4bpp");
-static const u16 sEvent13SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_13_front.pal", ".gbapal");
-static const u32 sEvent14SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_14_front.png", ".4bpp");
-static const u16 sEvent14SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_14_front.pal", ".gbapal");
-static const u32 sEvent15SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_15_front.png", ".4bpp");
-static const u16 sEvent15SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_15_front.pal", ".gbapal");
-static const u32 sEvent16SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_16_front.png", ".4bpp");
-static const u16 sEvent16SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_16_front.pal", ".gbapal");
-static const u32 sEvent17SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_17_front.png", ".4bpp");
-static const u16 sEvent17SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_17_front.pal", ".gbapal");
-static const u32 sEvent18SpriteGfx[] = INCGFX_U32("graphics/jirachi_giveaway/event_18_front.png", ".4bpp");
-static const u16 sEvent18SpritePal[] = INCGFX_U16("graphics/jirachi_giveaway/event_18_front.pal", ".gbapal");
+static const u32 sEvent01SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_01_front.png", ".4bpp");
+static const u16 sEvent01SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_01_front.pal", ".gbapal");
+static const u32 sEvent02SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_02_front.png", ".4bpp");
+static const u16 sEvent02SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_02_front.pal", ".gbapal");
+static const u32 sEvent03SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_03_front.png", ".4bpp");
+static const u16 sEvent03SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_03_front.pal", ".gbapal");
+static const u32 sEvent04SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_04_front.png", ".4bpp");
+static const u16 sEvent04SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_04_front.pal", ".gbapal");
+static const u32 sEvent05SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_05_front.png", ".4bpp");
+static const u16 sEvent05SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_05_front.pal", ".gbapal");
+static const u32 sEvent06SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_06_front.png", ".4bpp");
+static const u16 sEvent06SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_06_front.pal", ".gbapal");
+static const u32 sEvent07SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_07_front.png", ".4bpp");
+static const u16 sEvent07SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_07_front.pal", ".gbapal");
+static const u32 sEvent08SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_08_front.png", ".4bpp");
+static const u16 sEvent08SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_08_front.pal", ".gbapal");
+static const u32 sEvent09SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_09_front.png", ".4bpp");
+static const u16 sEvent09SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_09_front.pal", ".gbapal");
+static const u32 sEvent10SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_10_front.png", ".4bpp");
+static const u16 sEvent10SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_10_front.pal", ".gbapal");
+static const u32 sEvent11SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_11_front.png", ".4bpp");
+static const u16 sEvent11SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_11_front.pal", ".gbapal");
+static const u32 sEvent12SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_12_front.png", ".4bpp");
+static const u16 sEvent12SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_12_front.pal", ".gbapal");
+static const u32 sEvent13SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_13_front.png", ".4bpp");
+static const u16 sEvent13SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_13_front.pal", ".gbapal");
+static const u32 sEvent14SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_14_front.png", ".4bpp");
+static const u16 sEvent14SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_14_front.pal", ".gbapal");
+static const u32 sEvent15SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_15_front.png", ".4bpp");
+static const u16 sEvent15SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_15_front.pal", ".gbapal");
+static const u32 sEvent16SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_16_front.png", ".4bpp");
+static const u16 sEvent16SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_16_front.pal", ".gbapal");
+static const u32 sEvent17SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_17_front.png", ".4bpp");
+static const u16 sEvent17SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_17_front.pal", ".gbapal");
+static const u32 sEvent18SpriteGfx[] = INCGFX_U32("graphics/aurora_curtain_system/event_18_front.png", ".4bpp");
+static const u16 sEvent18SpritePal[] = INCGFX_U16("graphics/aurora_curtain_system/event_18_front.pal", ".gbapal");
 
 static const u8 sWishmkrOtName[] = _("WISHMKR");
 static const u8 sPlaceholderOtName[] = _("EVENT");
@@ -266,66 +285,90 @@ static const u8 sPlaceholderOtName[] = _("EVENT");
     .fixedIv = USE_RANDOM_IVS,                                  \
 }
 
-static const struct EventGiveawaySpec sEventGiveaways[EVENT_GIVEAWAY_COUNT] =
+static const struct AuroraCurtainEventSpec sAuroraCurtainEvents[AURORA_CURTAIN_EVENT_COUNT] =
 {
-    [EVENT_GIVEAWAY_WISHMKR_JIRACHI] = {
-        .menuName = COMPOUND_STRING("WISHMKR JIRACHI"),
-        .monDisplayName = COMPOUND_STRING("JIRACHI"),
+    [AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI] = {
+        .menuName = COMPOUND_STRING("Broken Line of Forsaken Rites"),
+        .monDisplayName = COMPOUND_STRING("Sanae"),
         .enableFlag = FLAG_SYS_GAME_CLEAR,
         .frontSpriteGfx = sJirachiSpriteGfx,
         .frontSpritePal = sJirachiSpritePal,
-        .species = SPECIES_JIRACHI,
-        .level = JIRACHI_LEVEL,
-        .otName = sWishmkrOtName,
-        .otId = WISHMKR_OT_ID,
+        .species = SPECIES_TH_SANAE_BROKEN_RITE,
+        .level = 120,
+        .otName = gText_Aichiya,
+        .otId = 92538244,
         .otGender = TRAINER_GENDER_MALE,
-        .metLocation = METLOC_FATEFUL_ENCOUNTER,
-        .metGame = VERSION_RUBY,
-        .pokeball = BALL_POKE,
+        .metLocation = 254,
+        .metGame = VERSION_IDENTIFIER_SPECIAL_GIFT,
+        .pokeball = BALL_CHERISH,
         .language = LANGUAGE_ENGLISH,
-        .heldItem = ITEM_GANLON_BERRY,
-        .moves = { MOVE_NONE, MOVE_NONE, MOVE_NONE, MOVE_NONE },
-        .useWishmkrRng = TRUE,
-        .isShiny = FALSE,
-        .fixedIv = USE_RANDOM_IVS,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = { MOVE_EX_SHADOW_STORM, MOVE_DEFECTIVE_MIRACLE, MOVE_GRIMOIRE_CALL, MOVE_MORNING_SUN },
+        .useWishmkrRng = FALSE,
+        .isShiny = TRUE,
+        .fixedIv = MAX_PER_STAT_IVS,
+        .coolRibbon = TRUE,
+        .beautyRibbon = TRUE,
+        .cuteRibbon = TRUE,
+        .smartRibbon = TRUE,
+        .toughRibbon = TRUE,
+        .championRibbon = TRUE,
+        .winningRibbon = TRUE,
+        .victoryRibbon = TRUE,
+        .artistRibbon = TRUE,
+        .effortRibbon = TRUE,
+        .marineRibbon = TRUE,
+        .landRibbon = TRUE,
+        .skyRibbon = TRUE,
+        .countryRibbon = TRUE,
+        .nationalRibbon = TRUE,
+        .earthRibbon = TRUE,
+        .worldRibbon = TRUE,
+        .isShadow = TRUE,
+        .cool = 255,
+        .beauty = 255,
+        .cute = 255,
+        .smart = 255,
+        .tough = 255,
+        .sheen = 255,
     },
     // 18 placeholder event Pokemon mapped to externalEventFlags.unknownFlag3..unknownFlag20
-    [EVENT_GIVEAWAY_PLACEHOLDER_1]  = PLACEHOLDER_EVENT_SPEC("01", "EVENT 1",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_01_ENABLED, sEvent01SpriteGfx, sEvent01SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_2]  = PLACEHOLDER_EVENT_SPEC("02", "EVENT 2",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_02_ENABLED, sEvent02SpriteGfx, sEvent02SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_3]  = PLACEHOLDER_EVENT_SPEC("03", "EVENT 3",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_03_ENABLED, sEvent03SpriteGfx, sEvent03SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_4]  = PLACEHOLDER_EVENT_SPEC("04", "EVENT 4",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_04_ENABLED, sEvent04SpriteGfx, sEvent04SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_5]  = PLACEHOLDER_EVENT_SPEC("05", "EVENT 5",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_05_ENABLED, sEvent05SpriteGfx, sEvent05SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_6]  = PLACEHOLDER_EVENT_SPEC("06", "EVENT 6",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_06_ENABLED, sEvent06SpriteGfx, sEvent06SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_7]  = PLACEHOLDER_EVENT_SPEC("07", "EVENT 7",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_07_ENABLED, sEvent07SpriteGfx, sEvent07SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_8]  = PLACEHOLDER_EVENT_SPEC("08", "EVENT 8",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_08_ENABLED, sEvent08SpriteGfx, sEvent08SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_9]  = PLACEHOLDER_EVENT_SPEC("09", "EVENT 9",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_09_ENABLED, sEvent09SpriteGfx, sEvent09SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_10] = PLACEHOLDER_EVENT_SPEC("10", "EVENT 10", FLAG_GIVEWAY_EVENT_PLACEHOLDER_10_ENABLED, sEvent10SpriteGfx, sEvent10SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_11] = PLACEHOLDER_EVENT_SPEC("11", "EVENT 11", FLAG_GIVEWAY_EVENT_PLACEHOLDER_11_ENABLED, sEvent11SpriteGfx, sEvent11SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_12] = PLACEHOLDER_EVENT_SPEC("12", "EVENT 12", FLAG_GIVEWAY_EVENT_PLACEHOLDER_12_ENABLED, sEvent12SpriteGfx, sEvent12SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_13] = PLACEHOLDER_EVENT_SPEC("13", "EVENT 13", FLAG_GIVEWAY_EVENT_PLACEHOLDER_13_ENABLED, sEvent13SpriteGfx, sEvent13SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_14] = PLACEHOLDER_EVENT_SPEC("14", "EVENT 14", FLAG_GIVEWAY_EVENT_PLACEHOLDER_14_ENABLED, sEvent14SpriteGfx, sEvent14SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_15] = PLACEHOLDER_EVENT_SPEC("15", "EVENT 15", FLAG_GIVEWAY_EVENT_PLACEHOLDER_15_ENABLED, sEvent15SpriteGfx, sEvent15SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_16] = PLACEHOLDER_EVENT_SPEC("16", "EVENT 16", FLAG_GIVEWAY_EVENT_PLACEHOLDER_16_ENABLED, sEvent16SpriteGfx, sEvent16SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_17] = PLACEHOLDER_EVENT_SPEC("17", "EVENT 17", FLAG_GIVEWAY_EVENT_PLACEHOLDER_17_ENABLED, sEvent17SpriteGfx, sEvent17SpritePal),
-    [EVENT_GIVEAWAY_PLACEHOLDER_18] = PLACEHOLDER_EVENT_SPEC("18", "EVENT 18", FLAG_GIVEWAY_EVENT_PLACEHOLDER_18_ENABLED, sEvent18SpriteGfx, sEvent18SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_1]  = PLACEHOLDER_EVENT_SPEC("01", "EVENT 1",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_01_ENABLED, sEvent01SpriteGfx, sEvent01SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_2]  = PLACEHOLDER_EVENT_SPEC("02", "EVENT 2",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_02_ENABLED, sEvent02SpriteGfx, sEvent02SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_3]  = PLACEHOLDER_EVENT_SPEC("03", "EVENT 3",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_03_ENABLED, sEvent03SpriteGfx, sEvent03SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_4]  = PLACEHOLDER_EVENT_SPEC("04", "EVENT 4",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_04_ENABLED, sEvent04SpriteGfx, sEvent04SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_5]  = PLACEHOLDER_EVENT_SPEC("05", "EVENT 5",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_05_ENABLED, sEvent05SpriteGfx, sEvent05SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_6]  = PLACEHOLDER_EVENT_SPEC("06", "EVENT 6",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_06_ENABLED, sEvent06SpriteGfx, sEvent06SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_7]  = PLACEHOLDER_EVENT_SPEC("07", "EVENT 7",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_07_ENABLED, sEvent07SpriteGfx, sEvent07SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_8]  = PLACEHOLDER_EVENT_SPEC("08", "EVENT 8",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_08_ENABLED, sEvent08SpriteGfx, sEvent08SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_9]  = PLACEHOLDER_EVENT_SPEC("09", "EVENT 9",  FLAG_GIVEWAY_EVENT_PLACEHOLDER_09_ENABLED, sEvent09SpriteGfx, sEvent09SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_10] = PLACEHOLDER_EVENT_SPEC("10", "EVENT 10", FLAG_GIVEWAY_EVENT_PLACEHOLDER_10_ENABLED, sEvent10SpriteGfx, sEvent10SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_11] = PLACEHOLDER_EVENT_SPEC("11", "EVENT 11", FLAG_GIVEWAY_EVENT_PLACEHOLDER_11_ENABLED, sEvent11SpriteGfx, sEvent11SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_12] = PLACEHOLDER_EVENT_SPEC("12", "EVENT 12", FLAG_GIVEWAY_EVENT_PLACEHOLDER_12_ENABLED, sEvent12SpriteGfx, sEvent12SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_13] = PLACEHOLDER_EVENT_SPEC("13", "EVENT 13", FLAG_GIVEWAY_EVENT_PLACEHOLDER_13_ENABLED, sEvent13SpriteGfx, sEvent13SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_14] = PLACEHOLDER_EVENT_SPEC("14", "EVENT 14", FLAG_GIVEWAY_EVENT_PLACEHOLDER_14_ENABLED, sEvent14SpriteGfx, sEvent14SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_15] = PLACEHOLDER_EVENT_SPEC("15", "EVENT 15", FLAG_GIVEWAY_EVENT_PLACEHOLDER_15_ENABLED, sEvent15SpriteGfx, sEvent15SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_16] = PLACEHOLDER_EVENT_SPEC("16", "EVENT 16", FLAG_GIVEWAY_EVENT_PLACEHOLDER_16_ENABLED, sEvent16SpriteGfx, sEvent16SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_17] = PLACEHOLDER_EVENT_SPEC("17", "EVENT 17", FLAG_GIVEWAY_EVENT_PLACEHOLDER_17_ENABLED, sEvent17SpriteGfx, sEvent17SpritePal),
+    [AURORA_CURTAIN_EVENT_PLACEHOLDER_18] = PLACEHOLDER_EVENT_SPEC("18", "EVENT 18", FLAG_GIVEWAY_EVENT_PLACEHOLDER_18_ENABLED, sEvent18SpriteGfx, sEvent18SpritePal),
 };
 
-static const u8 sText_SelectEventHeader[] = _("SELECT EVENT");
+static const u8 sText_SelectEventHeader[] = _("AURORA CURTAIN SYSTEM");
 static const u8 sText_CursorArrow[]       = _("{RIGHT_ARROW}");
-static const u8 sText_Done[]              = _("DONE");
-static const u8 sText_NoEventsAvailable[] = _("No events available.");
+static const u8 sText_Done[]              = _("Delivered!");
+static const u8 sText_NoEventsAvailable[] = _("No connection available.");
 static const u8 sText_SelectControls[]    = _("A: SELECT   B: BACK");
 static const u8 sText_BackControl[]       = _("B: BACK");
 
 static const u8 sText_ConnectCable[] = _(
-    "The Game Boy Advance system is\n"
-    "communicating with the GameCube.\n"
+    "The system is trying to communicate\n"
+    "with someone in another world.\n"
     "Please do not turn off the power\n"
-    "or unplug the GBA cable.");
+    "Game Boy Advance system.");
 
 static const u8 sText_ReceivedJirachi[] = _(
-    "You got JIRACHI!\n"
-    "Please take good care of it.\n"
+    "You got a special D{STAR}Frag!\n"
+    "Please take good care of the D{STAR}Frag.\n"
     "Please turn off the power of your\n"
     "Game Boy Advance system.");
 
@@ -337,7 +380,7 @@ static const u8 sText_ReceivedSuffix[] = _(
     "Game Boy Advance system.");
 
 static const u8 sText_NotPokemonCartridge[] = _(
-    "Error: Unable to transfer JIRACHI\n"
+    "Error: Unable to transfer a special D{STAR}Frag\n"
     "to a Pokémon Ruby or Sapphire\n"
     "Game Pak that is not a\n"
     "North American version.");
@@ -347,18 +390,19 @@ static const u8 sText_ErrorNoSaveData[] = _(
     "There is no save file.");
 
 static const u8 sText_ErrorProceedGame[] = _(
-    "Error:\n"
-    "You don't have a POKéDEX.\n"
-    "You cannot receive JIRACHI right now.");
+    "Notification:\n"
+    "You don't have a NC{EMOJI_IRRITATED}PDA.\n"
+    "You cannot receive a special D{STAR}Frag right now.");
 
 static const u8 sText_ErrorProceedGameGeneric[] = _(
-    "Error:\n"
-    "You don't have a POKéDEX.\n"
+    "Notification:\n"
+    "You don't have a NC{EMOJI_IRRITATED}PDA.\n"
     "You cannot receive this gift right now.");
 
 static const u8 sText_Error6Pokemon[] = _(
-    "Error:\n"
-    "Your Pokémon party is full.");
+    "Notification:\n"
+    "Your party is full.\n"
+    "Please make a room in your party.");
 
 static const u8 sText_ErrorDestroyedFlashData[] = _(
     "Error:\n"
@@ -367,27 +411,23 @@ static const u8 sText_ErrorDestroyedFlashData[] = _(
 static const u8 sText_FailedToSave[] = _("Error: Save failure.");
 
 static const u8 sText_JirachiAlreadyDelivered[] = _(
-    "Error:\n"
-    "You already have been given JIRACHI\n"
+    "Notification:\n"
+    "You already have been given a special D{STAR}Frag\n"
     "as a gift. You can only receive one\n"
-    "JIRACHI per Game Pak.");
+    "a special D{STAR}Frag per Game Pak.");
 
 static const u8 sText_AlreadyReceivedPrefix[] = _(
-    "Error:\n"
+    "Notification:\n"
     "You already received ");
 static const u8 sText_AlreadyReceivedSuffix[] = _(
     "\nas a gift. You can only receive\n"
-    "one per Game Pak.");
+    "once from the same person from another world.");
 
 static const u8 sText_UnsupportedVersion[] = _(
-    "Error:\n"
+    "Notification:\n"
     "This version is not compatible.");
 
-static const u8 sText_BerryProgramUpToDate[] = _(
-    "You don't need to update\n"
-    "your Berry Program.");
-
-static void CB2_JirachiGiveaway(void);
+static void CB2_AuroraCurtainSystem(void);
 
 static void VBlankCB(void)
 {
@@ -451,60 +491,60 @@ static void PrintCenteredLines(u8 windowId, u8 fontId, const u8 *str, u8 lineHei
     CopyWindowToVram(windowId, COPYWIN_GFX);
 }
 
-static bool8 IsEventGiveawayReceived(u8 eventId)
+static bool8 IsAuroraCurtainEventReceived(u8 eventId)
 {
     const struct ExternalEventFlags *flags = &gSaveBlock1Ptr->externalEventFlags;
 
     switch (eventId)
     {
-    case EVENT_GIVEAWAY_WISHMKR_JIRACHI: return flags->receivedGCNJirachi != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_1:   return flags->unknownFlag3 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_2:   return flags->unknownFlag4 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_3:   return flags->unknownFlag5 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_4:   return flags->unknownFlag6 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_5:   return flags->unknownFlag7 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_6:   return flags->unknownFlag8 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_7:   return flags->unknownFlag9 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_8:   return flags->unknownFlag10 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_9:   return flags->unknownFlag11 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_10:  return flags->unknownFlag12 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_11:  return flags->unknownFlag13 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_12:  return flags->unknownFlag14 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_13:  return flags->unknownFlag15 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_14:  return flags->unknownFlag16 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_15:  return flags->unknownFlag17 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_16:  return flags->unknownFlag18 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_17:  return flags->unknownFlag19 != 0;
-    case EVENT_GIVEAWAY_PLACEHOLDER_18:  return flags->unknownFlag20 != 0;
-    default:                             return TRUE;
+    case AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI: return flags->receivedGCNJirachi != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_1:   return flags->unknownFlag3 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_2:   return flags->unknownFlag4 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_3:   return flags->unknownFlag5 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_4:   return flags->unknownFlag6 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_5:   return flags->unknownFlag7 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_6:   return flags->unknownFlag8 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_7:   return flags->unknownFlag9 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_8:   return flags->unknownFlag10 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_9:   return flags->unknownFlag11 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_10:  return flags->unknownFlag12 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_11:  return flags->unknownFlag13 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_12:  return flags->unknownFlag14 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_13:  return flags->unknownFlag15 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_14:  return flags->unknownFlag16 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_15:  return flags->unknownFlag17 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_16:  return flags->unknownFlag18 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_17:  return flags->unknownFlag19 != 0;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_18:  return flags->unknownFlag20 != 0;
+    default:                                   return TRUE;
     }
 }
 
-static void SetEventGiveawayReceived(u8 eventId)
+static void SetAuroraCurtainEventReceived(u8 eventId)
 {
     struct ExternalEventFlags *flags = &gSaveBlock1Ptr->externalEventFlags;
 
     switch (eventId)
     {
-    case EVENT_GIVEAWAY_WISHMKR_JIRACHI: flags->receivedGCNJirachi = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_1:   flags->unknownFlag3 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_2:   flags->unknownFlag4 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_3:   flags->unknownFlag5 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_4:   flags->unknownFlag6 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_5:   flags->unknownFlag7 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_6:   flags->unknownFlag8 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_7:   flags->unknownFlag9 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_8:   flags->unknownFlag10 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_9:   flags->unknownFlag11 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_10:  flags->unknownFlag12 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_11:  flags->unknownFlag13 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_12:  flags->unknownFlag14 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_13:  flags->unknownFlag15 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_14:  flags->unknownFlag16 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_15:  flags->unknownFlag17 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_16:  flags->unknownFlag18 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_17:  flags->unknownFlag19 = TRUE; break;
-    case EVENT_GIVEAWAY_PLACEHOLDER_18:  flags->unknownFlag20 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI: flags->receivedGCNJirachi = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_1:   flags->unknownFlag3 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_2:   flags->unknownFlag4 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_3:   flags->unknownFlag5 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_4:   flags->unknownFlag6 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_5:   flags->unknownFlag7 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_6:   flags->unknownFlag8 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_7:   flags->unknownFlag9 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_8:   flags->unknownFlag10 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_9:   flags->unknownFlag11 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_10:  flags->unknownFlag12 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_11:  flags->unknownFlag13 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_12:  flags->unknownFlag14 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_13:  flags->unknownFlag15 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_14:  flags->unknownFlag16 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_15:  flags->unknownFlag17 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_16:  flags->unknownFlag18 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_17:  flags->unknownFlag19 = TRUE; break;
+    case AURORA_CURTAIN_EVENT_PLACEHOLDER_18:  flags->unknownFlag20 = TRUE; break;
     }
 }
 
@@ -513,9 +553,9 @@ static void BuildAvailableEventsList(void)
     u32 i;
 
     sAvailableEventCount = 0;
-    for (i = 0; i < EVENT_GIVEAWAY_COUNT; i++)
+    for (i = 0; i < AURORA_CURTAIN_EVENT_COUNT; i++)
     {
-        u16 flag = sEventGiveaways[i].enableFlag;
+        u16 flag = sAuroraCurtainEvents[i].enableFlag;
 
         if (flag == 0 || FlagGet(flag))
             sAvailableEvents[sAvailableEventCount++] = i;
@@ -551,8 +591,8 @@ static void DrawEventSelectionMenu(void)
 
     if (sAvailableEventCount == 0)
     {
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_NoEventsAvailable, GIVEAWAY_LINE_H);
-        PrintCenteredLines(WIN_BOTTOM, GIVEAWAY_FONT, sText_BackControl, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_NoEventsAvailable, AURORA_CURTAIN_LINE_H);
+        PrintCenteredLines(WIN_BOTTOM, AURORA_CURTAIN_FONT, sText_BackControl, AURORA_CURTAIN_LINE_H);
         return;
     }
 
@@ -560,11 +600,11 @@ static void DrawEventSelectionMenu(void)
     *p++ = CHAR_SLASH;
     ConvertIntToDecimalStringN(p, sAvailableEventCount, STR_CONV_MODE_LEADING_ZEROS, 2);
 
-    AddTextPrinterParameterized4(WIN_MAIN, GIVEAWAY_FONT, 4, 0, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, sText_SelectEventHeader);
-    counterX = (s32)winWidthPx - 4 - GetStringWidth(GIVEAWAY_FONT, counterBuf, 0);
-    AddTextPrinterParameterized4(WIN_MAIN, GIVEAWAY_FONT, counterX, 0, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, counterBuf);
+    AddTextPrinterParameterized4(WIN_MAIN, AURORA_CURTAIN_FONT, 4, 0, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, sText_SelectEventHeader);
+    counterX = (s32)winWidthPx - 4 - GetStringWidth(AURORA_CURTAIN_FONT, counterBuf, 0);
+    AddTextPrinterParameterized4(WIN_MAIN, AURORA_CURTAIN_FONT, counterX, 0, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, counterBuf);
 
-    doneX = (s32)winWidthPx - 4 - GetStringWidth(GIVEAWAY_FONT, sText_Done, 0);
+    doneX = (s32)winWidthPx - 4 - GetStringWidth(AURORA_CURTAIN_FONT, sText_Done, 0);
 
     for (i = 0; i < MENU_VISIBLE_ROWS; i++)
     {
@@ -577,30 +617,30 @@ static void DrawEventSelectionMenu(void)
 
         eventId = sAvailableEvents[listIdx];
         if (listIdx == sSelectedEvent)
-            AddTextPrinterParameterized4(WIN_MAIN, GIVEAWAY_FONT, 2, rowY, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, sText_CursorArrow);
-        AddTextPrinterParameterized4(WIN_MAIN, GIVEAWAY_FONT, 12, rowY, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, sEventGiveaways[eventId].menuName);
-        if (IsEventGiveawayReceived(eventId))
-            AddTextPrinterParameterized4(WIN_MAIN, GIVEAWAY_FONT, doneX, rowY, 0, 0, sTextColor_Done, TEXT_SKIP_DRAW, sText_Done);
+            AddTextPrinterParameterized4(WIN_MAIN, AURORA_CURTAIN_FONT, 2, rowY, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, sText_CursorArrow);
+        AddTextPrinterParameterized4(WIN_MAIN, AURORA_CURTAIN_FONT, 12, rowY, 0, 0, sTextColor_Normal, TEXT_SKIP_DRAW, sAuroraCurtainEvents[eventId].menuName);
+        if (IsAuroraCurtainEventReceived(eventId))
+            AddTextPrinterParameterized4(WIN_MAIN, AURORA_CURTAIN_FONT, doneX, rowY, 0, 0, sTextColor_Done, TEXT_SKIP_DRAW, sText_Done);
     }
 
     CopyWindowToVram(WIN_MAIN, COPYWIN_GFX);
-    PrintCenteredLines(WIN_BOTTOM, GIVEAWAY_FONT, sText_SelectControls, GIVEAWAY_LINE_H);
+    PrintCenteredLines(WIN_BOTTOM, AURORA_CURTAIN_FONT, sText_SelectControls, AURORA_CURTAIN_LINE_H);
 }
 
 static void PrintReceivedMessage(u8 eventId)
 {
     u8 buf[200];
 
-    if (eventId == EVENT_GIVEAWAY_WISHMKR_JIRACHI)
+    if (eventId == AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI)
     {
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_ReceivedJirachi, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_ReceivedJirachi, AURORA_CURTAIN_LINE_H);
         return;
     }
 
     StringCopy(buf, sText_ReceivedPrefix);
-    StringAppend(buf, sEventGiveaways[eventId].monDisplayName);
+    StringAppend(buf, sAuroraCurtainEvents[eventId].monDisplayName);
     StringAppend(buf, sText_ReceivedSuffix);
-    PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, buf, GIVEAWAY_LINE_H);
+    PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, buf, AURORA_CURTAIN_LINE_H);
 }
 
 static void PrintErrorMessage(s32 error, u8 eventId)
@@ -610,43 +650,43 @@ static void PrintErrorMessage(s32 error, u8 eventId)
     switch (error)
     {
     case DELIVERY_ERROR_NOT_POKEMON_CARTRIDGE:
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_NotPokemonCartridge, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_NotPokemonCartridge, AURORA_CURTAIN_LINE_H);
         break;
     case DELIVERY_ERROR_NO_SAVE_DATA:
     case DELIVERY_ERROR_NO_SAVE_DATA_UNUSED:
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_ErrorNoSaveData, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_ErrorNoSaveData, AURORA_CURTAIN_LINE_H);
         break;
     case DELIVERY_ERROR_SAVE_FAILED:
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_FailedToSave, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_FailedToSave, AURORA_CURTAIN_LINE_H);
         break;
     case DELIVERY_ERROR_PROCEED_GAME:
-        if (eventId == EVENT_GIVEAWAY_WISHMKR_JIRACHI)
-            PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_ErrorProceedGame, GIVEAWAY_LINE_H);
+        if (eventId == AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI)
+            PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_ErrorProceedGame, AURORA_CURTAIN_LINE_H);
         else
-            PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_ErrorProceedGameGeneric, GIVEAWAY_LINE_H);
+            PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_ErrorProceedGameGeneric, AURORA_CURTAIN_LINE_H);
         break;
     case DELIVERY_ERROR_PARTY_FULL:
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_Error6Pokemon, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_Error6Pokemon, AURORA_CURTAIN_LINE_H);
         break;
     case DELIVERY_ERROR_SAVE_CORRUPTED:
     case DELIVERY_ERROR_NO_FLASH:
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_ErrorDestroyedFlashData, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_ErrorDestroyedFlashData, AURORA_CURTAIN_LINE_H);
         break;
     case DELIVERY_ERROR_ALREADY_DELIVERED:
-        if (eventId == EVENT_GIVEAWAY_WISHMKR_JIRACHI)
+        if (eventId == AURORA_CURTAIN_EVENT_WISHMKR_JIRACHI)
         {
-            PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_JirachiAlreadyDelivered, GIVEAWAY_LINE_H);
+            PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_JirachiAlreadyDelivered, AURORA_CURTAIN_LINE_H);
         }
         else
         {
             StringCopy(buf, sText_AlreadyReceivedPrefix);
-            StringAppend(buf, sEventGiveaways[eventId].monDisplayName);
+            StringAppend(buf, sAuroraCurtainEvents[eventId].monDisplayName);
             StringAppend(buf, sText_AlreadyReceivedSuffix);
-            PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, buf, GIVEAWAY_LINE_H);
+            PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, buf, AURORA_CURTAIN_LINE_H);
         }
         break;
     case DELIVERY_ERROR_UNSUPPORTED_VERSION:
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_UnsupportedVersion, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_UnsupportedVersion, AURORA_CURTAIN_LINE_H);
         break;
     }
 }
@@ -666,7 +706,7 @@ static s32 SaveStatusToDeliveryError(u8 status)
     }
 }
 
-static s16 Jirachi_Q_8_8_inv(s16 y)
+static s16 AuroraCurtain_Q_8_8_inv(s16 y)
 {
     s32 x = 0x10000;
 
@@ -680,7 +720,7 @@ static s16 Jirachi_Q_8_8_inv(s16 y)
 static void SetEventMonSpriteScale(s32 scale)
 {
     s16 size = (s16)(scale * 4 + 1);
-    s16 inv = Jirachi_Q_8_8_inv(size);
+    s16 inv = AuroraCurtain_Q_8_8_inv(size);
 
     sOamBuffer[0].affineParam = (u16)inv;
     sOamBuffer[1].affineParam = 0;
@@ -699,7 +739,7 @@ static void SetEventMonSpritePos(s32 step, s32 size)
 
 static void LoadEventMonSpriteGfx(u8 eventId)
 {
-    const struct EventGiveawaySpec *spec = &sEventGiveaways[eventId];
+    const struct AuroraCurtainEventSpec *spec = &sAuroraCurtainEvents[eventId];
 
     DmaCopy32(3, spec->frontSpriteGfx, (void *)OBJ_VRAM0, 0x800);
     LoadPalette(spec->frontSpritePal, OBJ_PLTT_ID(0), PLTT_SIZE_4BPP);
@@ -760,15 +800,15 @@ static void HideSaveIcon(void)
     sOamBuffer[1].affineMode = ST_OAM_AFFINE_ERASE;
 }
 
-static void JirachiSeedRng(u16 seed)
+static void AuroraCurtainSeedRng(u16 seed)
 {
-    sJirachiRng = seed;
+    sAuroraCurtainRng = seed;
 }
 
-static u16 JirachiRandom(void)
+static u16 AuroraCurtainRandom(void)
 {
-    sJirachiRng = 1103515245 * sJirachiRng + 24691;
-    return (u16)(sJirachiRng >> 16);
+    sAuroraCurtainRng = 1103515245 * sAuroraCurtainRng + 24691;
+    return (u16)(sAuroraCurtainRng >> 16);
 }
 
 static u16 CalculateSaveBlockChecksum(const void *data, u16 size)
@@ -799,7 +839,7 @@ static u16 ReadFirstSectorChecksum(void)
     return CalculateSaveBlockChecksum(gSaveBlock2Ptr, sizeof(struct SaveBlock2));
 }
 
-static void CreateEventMon(struct Pokemon *mon, const struct EventGiveawaySpec *spec, u16 seed)
+static void CreateEventMon(struct Pokemon *mon, const struct AuroraCurtainEventSpec *spec, u16 seed)
 {
     u32 personality;
     u16 ivWord1 = 0;
@@ -813,6 +853,12 @@ static void CreateEventMon(struct Pokemon *mon, const struct EventGiveawaySpec *
     u8 language = spec->language;
     bool8 hasCustomMoves = FALSE;
     u32 i;
+    u8 coolAssign = spec->cool;
+    u8 beautyAssign = spec->beauty;
+    u8 cuteAssign = spec->cute;
+    u8 smartAssign = spec->smart;
+    u8 toughAssign = spec->tough;
+    u8 sheenAssign = spec->sheen;
 
     // Preserve overworld weather and gift-mon flags/vars so CreateMon
     // cannot mutate unrelated player save data from the main menu.
@@ -829,13 +875,13 @@ static void CreateEventMon(struct Pokemon *mon, const struct EventGiveawaySpec *
         // 1-2: PID (high, low), 3-4: IVs, 5: Ganlon/Salac Berry.
         u32 pidHi, pidLo;
 
-        JirachiSeedRng(seed);
-        pidHi = JirachiRandom();
-        pidLo = JirachiRandom();
+        AuroraCurtainSeedRng(seed);
+        pidHi = AuroraCurtainRandom();
+        pidLo = AuroraCurtainRandom();
         personality = (pidHi << 16) | pidLo;
-        ivWord1 = JirachiRandom();
-        ivWord2 = JirachiRandom();
-        if (((s32)JirachiRandom() / 3) & 1)
+        ivWord1 = AuroraCurtainRandom();
+        ivWord2 = AuroraCurtainRandom();
+        if (((s32)AuroraCurtainRandom() / 3) & 1)
             heldItem = ITEM_GANLON_BERRY;
         else
             heldItem = ITEM_SALAC_BERRY;
@@ -920,6 +966,62 @@ static void CreateEventMon(struct Pokemon *mon, const struct EventGiveawaySpec *
     SetMonData(mon, MON_DATA_POKEBALL, &pokeball);
     SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
 
+    SetMonData(mon, MON_DATA_COOL, &coolAssign);
+    SetMonData(mon, MON_DATA_BEAUTY, &beautyAssign);
+    SetMonData(mon, MON_DATA_CUTE, &cuteAssign);
+    SetMonData(mon, MON_DATA_SMART, &smartAssign);
+    SetMonData(mon, MON_DATA_TOUGH, &toughAssign);
+    SetMonData(mon, MON_DATA_SHEEN, &sheenAssign);
+
+    u8 assignContestRibbon = 4;
+    u8 assignRibbon = TRUE;
+    u8 assignShadow = TRUE;
+    if (spec->coolRibbon)
+        SetMonData(mon, MON_DATA_COOL_RIBBON, &assignContestRibbon);
+    if (spec->beautyRibbon)
+        SetMonData(mon, MON_DATA_BEAUTY_RIBBON, &assignContestRibbon);
+    if (spec->cuteRibbon)
+        SetMonData(mon, MON_DATA_CUTE_RIBBON, &assignContestRibbon);
+    if (spec->smartRibbon)
+        SetMonData(mon, MON_DATA_SMART_RIBBON, &assignContestRibbon);
+    if (spec->toughRibbon)
+        SetMonData(mon, MON_DATA_TOUGH_RIBBON, &assignContestRibbon);
+    if (spec->championRibbon)
+        SetMonData(mon, MON_DATA_CHAMPION_RIBBON, &assignRibbon);
+    if (spec->winningRibbon)
+        SetMonData(mon, MON_DATA_WINNING_RIBBON, &assignRibbon);
+    if (spec->victoryRibbon)
+        SetMonData(mon, MON_DATA_VICTORY_RIBBON, &assignRibbon);
+    if (spec->artistRibbon)
+        SetMonData(mon, MON_DATA_ARTIST_RIBBON, &assignRibbon);
+    if (spec->effortRibbon)
+        SetMonData(mon, MON_DATA_EFFORT_RIBBON, &assignRibbon);
+    if (spec->marineRibbon)
+        SetMonData(mon, MON_DATA_MARINE_RIBBON, &assignRibbon);
+    if (spec->landRibbon)
+        SetMonData(mon, MON_DATA_LAND_RIBBON, &assignRibbon);
+    if (spec->skyRibbon)
+        SetMonData(mon, MON_DATA_SKY_RIBBON, &assignRibbon);
+    if (spec->countryRibbon)
+        SetMonData(mon, MON_DATA_COUNTRY_RIBBON, &assignRibbon);
+    if (spec->nationalRibbon)
+        SetMonData(mon, MON_DATA_NATIONAL_RIBBON, &assignRibbon);
+    if (spec->earthRibbon)
+        SetMonData(mon, MON_DATA_EARTH_RIBBON, &assignRibbon);
+    if (spec->worldRibbon)
+        SetMonData(mon, MON_DATA_WORLD_RIBBON, &assignRibbon);
+    if (spec->isShadow)
+        SetMonData(mon, MON_DATA_IS_SHADOW, &assignShadow);
+
+    gSaveBlock1Ptr->giftRibbons[0] = 58;
+    gSaveBlock1Ptr->giftRibbons[1] = 59;
+    gSaveBlock1Ptr->giftRibbons[2] = 60;
+    gSaveBlock1Ptr->giftRibbons[3] = 61;
+    gSaveBlock1Ptr->giftRibbons[4] = 62;
+    gSaveBlock1Ptr->giftRibbons[5] = 63;
+    gSaveBlock1Ptr->giftRibbons[6] = 64;
+    VarSet(VAR_GIFTMON1_IDENTIFIER, 254);
+    
     CalculateMonStats(mon);
 }
 
@@ -928,10 +1030,8 @@ static s32 TryGiveEventMon(u8 eventId)
     u8 saveStatus;
     u32 partyCount;
     enum NationalDexOrder dexNum;
-    const struct EventGiveawaySpec *spec = &sEventGiveaways[eventId];
+    const struct AuroraCurtainEventSpec *spec = &sAuroraCurtainEvents[eventId];
     struct Pokemon *destMon;
-
-    sBerryFixStatus = BERRY_FIX_NOT_RUN;
 
     if (gFlashMemoryPresent != TRUE)
         return DELIVERY_ERROR_NO_FLASH;
@@ -940,12 +1040,9 @@ static s32 TryGiveEventMon(u8 eventId)
     if (saveStatus != SAVE_STATUS_OK)
         return SaveStatusToDeliveryError(saveStatus);
 
-    // Emerald / tndys does not have the Ruby/Sapphire Berry Glitch.
-    sBerryFixStatus = BERRY_FIX_NOT_NEEDED;
-
     sFirstSectorChecksum = ReadFirstSectorChecksum();
 
-    if (IsEventGiveawayReceived(eventId))
+    if (IsAuroraCurtainEventReceived(eventId))
         return DELIVERY_ERROR_ALREADY_DELIVERED;
 
     if (!FlagGet(FLAG_SYS_POKEDEX_GET))
@@ -970,7 +1067,7 @@ static s32 TryGiveEventMon(u8 eventId)
         GetSetPokedexFlag(dexNum, FLAG_SET_CAUGHT);
     }
 
-    SetEventGiveawayReceived(eventId);
+    SetAuroraCurtainEventReceived(eventId);
 
     gSoftResetDisabled = TRUE;
     HandleSavingData(SAVE_NORMAL);
@@ -1070,7 +1167,7 @@ static void HandleSelectionInput(void)
         PlaySE(SE_SELECT);
         sDeliveringEventId = sAvailableEvents[sSelectedEvent];
         ClearWindow(WIN_BOTTOM);
-        PrintCenteredLines(WIN_MAIN, GIVEAWAY_FONT, sText_ConnectCable, GIVEAWAY_LINE_H);
+        PrintCenteredLines(WIN_MAIN, AURORA_CURTAIN_FONT, sText_ConnectCable, AURORA_CURTAIN_LINE_H);
         InitSaveIcon();
         gMain.state = STATE_TRY_DELIVER;
         return;
@@ -1083,7 +1180,7 @@ static void HandleSelectionInput(void)
     }
 }
 
-void CB2_InitJirachiGiveaway(void)
+void CB2_InitAuroraCurtainSystem(void)
 {
     s32 i;
 
@@ -1142,7 +1239,6 @@ void CB2_InitJirachiGiveaway(void)
 
     sAnimFrame = 0;
     sDeliveryResult = 0;
-    sBerryFixStatus = BERRY_FIX_NOT_RUN;
     sSelectedEvent = 0;
     sMenuScroll = 0;
     sDeliveringEventId = 0;
@@ -1165,26 +1261,25 @@ void CB2_InitJirachiGiveaway(void)
     ShowBg(1);
 
     SetVBlankCallback(VBlankCB);
-    SetMainCallback2(CB2_JirachiGiveaway);
+    SetMainCallback2(CB2_AuroraCurtainSystem);
 }
 
-static void CB2_JirachiGiveaway(void)
+static void CB2_AuroraCurtainSystem(void)
 {
     switch (gMain.state)
     {
     case STATE_WAIT_FADE_IN:
         if (!gPaletteFade.active)
+        {
+            m4aSongNumStart(MUS_BW_ENTRALINK);
             gMain.state = STATE_SELECT_EVENT;
+        }
         break;
-
     case STATE_SELECT_EVENT:
         HandleSelectionInput();
         break;
-
     case STATE_TRY_DELIVER:
         sDeliveryResult = TryGiveEventMon(sDeliveringEventId);
-        if (sBerryFixStatus == BERRY_FIX_NOT_NEEDED)
-            PrintCenteredLines(WIN_BOTTOM, GIVEAWAY_FONT, sText_BerryProgramUpToDate, GIVEAWAY_LINE_H);
 
         if (sDeliveryResult == DELIVERY_SUCCESS)
         {
@@ -1199,7 +1294,6 @@ static void CB2_JirachiGiveaway(void)
             gMain.state = STATE_WAIT_RESULT_ACK;
         }
         break;
-
     case STATE_SLIDE_SAVE_ICON:
         if (sAnimFrame < SLIDE_SAVE_ICON_FRAMES)
         {
@@ -1219,7 +1313,6 @@ static void CB2_JirachiGiveaway(void)
             gMain.state = STATE_ANIMATE_MON;
         }
         break;
-
     case STATE_ANIMATE_MON:
         if (sAnimFrame < 40)
         {
@@ -1234,7 +1327,6 @@ static void CB2_JirachiGiveaway(void)
             gMain.state = STATE_WAIT_RESULT_ACK;
         }
         break;
-
     case STATE_WAIT_RESULT_ACK:
         if (JOY_NEW(A_BUTTON | B_BUTTON))
         {
@@ -1246,7 +1338,6 @@ static void CB2_JirachiGiveaway(void)
             gMain.state = STATE_SELECT_EVENT;
         }
         break;
-
     case STATE_FADE_OUT_TO_MENU:
         if (!gPaletteFade.active)
         {

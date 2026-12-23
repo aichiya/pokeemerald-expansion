@@ -17,7 +17,7 @@
 #include "menu.h"
 #include "list_menu.h"
 #include "mystery_event_menu.h"
-#include "jirachi_giveaway.h"
+#include "aurora_curtain_system.h"
 #include "naming_screen.h"
 #include "oak_speech.h"
 #include "option_menu.h"
@@ -272,7 +272,7 @@ static const u8 gText_MainMenuOption[] = _("OPTION");
 static const u8 gText_MainMenuMysteryGift[] = _("MYSTERY GIFT");
 static const u8 gText_MainMenuMysteryGift2[] = _("MYSTERY GIFT");
 static const u8 gText_MainMenuMysteryEvents[] = _("MYSTERY EVENTS");
-static const u8 gText_MainMenuJirachiGiveaway[] = _("JIRACHI GIVEAWAY");
+static const u8 gText_MainMenuAuroraCurtainSystem[] = _("AURORA CURTAIN SYSTEM");
 static const u8 gText_WirelessNotConnected[] = _("The Wireless Adapter is not\nconnected.");
 static const u8 gText_MysteryGiftCantUse[] = _("MYSTERY GIFT can't be used while\nthe Wireless Adapter is attached.");
 static const u8 gText_MysteryEventsCantUse[] = _("MYSTERY EVENTS can't be used while\nthe Wireless Adapter is attached.");
@@ -396,7 +396,7 @@ static const struct WindowTemplate sWindowTemplates_MainMenu[] =
         .paletteNum = 15,
         .baseBlock = 0x16D
     },
-    // JIRACHI GIVEAWAY (below OPTION when HAS_MYSTERY_EVENTS)
+    // AURORA CURTAIN SYSTEM (below OPTION when HAS_MYSTERY_EVENTS)
     // Shares baseBlock with the error window (index 7), which is never shown at the same time,
     // staying below MAIN_MENU_BORDER_TILE (0x1D5) and BG0 charbase 3 (0x200).
     {
@@ -563,7 +563,7 @@ enum
     ACTION_MYSTERY_GIFT,
     ACTION_MYSTERY_EVENTS,
     ACTION_EREADER,
-    ACTION_JIRACHI_GIVEAWAY,
+    ACTION_AURORA_CURTAIN_SYSTEM,
     ACTION_INVALID
 };
 
@@ -656,7 +656,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
 
 #define tMenuType data[0]
 #define tCurrItem data[1]
-#define tHasJirachiGiveaway data[2]
+#define tHasAuroraCurtainSystem data[2]
 #define tMaxScroll data[3]
 #define tItemCount data[12]
 #define tScrollArrowTaskId data[13]
@@ -681,14 +681,14 @@ static void Task_MainMenuCheckSaveFile(u8 taskId)
 
         if (IsWirelessAdapterConnected())
             tWirelessAdapterConnected = TRUE;
-        tHasJirachiGiveaway = FALSE;
+        tHasAuroraCurtainSystem = FALSE;
         switch (gSaveFileStatus)
         {
         case SAVE_STATUS_OK:
             tMenuType = HAS_SAVED_GAME;
             if (IsMysteryGiftEnabled())
                 tMenuType += 2;
-            tHasJirachiGiveaway = FlagGet(FLAG_SYS_GAME_CLEAR);
+            tHasAuroraCurtainSystem = FlagGet(FLAG_SYS_GAME_CLEAR);
             gTasks[taskId].func = Task_MainMenuCheckBattery;
             break;
         case SAVE_STATUS_CORRUPT:
@@ -702,7 +702,7 @@ static void Task_MainMenuCheckSaveFile(u8 taskId)
             tMenuType = HAS_SAVED_GAME;
             if (IsMysteryGiftEnabled() == TRUE)
                 tMenuType += 2;
-            tHasJirachiGiveaway = FlagGet(FLAG_SYS_GAME_CLEAR);
+            tHasAuroraCurtainSystem = FlagGet(FLAG_SYS_GAME_CLEAR);
             break;
         case SAVE_STATUS_EMPTY:
         default:
@@ -733,7 +733,7 @@ static void Task_MainMenuCheckSaveFile(u8 taskId)
         }
         sCurrItemAndOptionMenuCheck &= ~OPTION_MENU_FLAG;  // turn off the "returning from options menu" flag
         tCurrItem = sCurrItemAndOptionMenuCheck;
-        tItemCount = tMenuType + 2 + tHasJirachiGiveaway;
+        tItemCount = tMenuType + 2 + tHasAuroraCurtainSystem;
         tMaxScroll = (tItemCount > 4) ? (tItemCount - 4) : 0;
         tIsScrolled = 0;
         sMainMenuScrollPos = 0;
@@ -860,10 +860,10 @@ static void Task_DisplayMainMenu(u8 taskId)
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[2], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[3], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[4], MAIN_MENU_BORDER_TILE);
-            if (tHasJirachiGiveaway)
+            if (tHasAuroraCurtainSystem)
             {
                 FillWindowPixelBuffer(5, PIXEL_FILL(0xA));
-                AddTextPrinterParameterized3(5, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuJirachiGiveaway);
+                AddTextPrinterParameterized3(5, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuAuroraCurtainSystem);
                 PutWindowTilemap(5);
                 CopyWindowToVram(5, COPYWIN_GFX);
                 DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[5], MAIN_MENU_BORDER_TILE);
@@ -891,10 +891,10 @@ static void Task_DisplayMainMenu(u8 taskId)
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[3], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[4], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[5], MAIN_MENU_BORDER_TILE);
-            if (tHasJirachiGiveaway)
+            if (tHasAuroraCurtainSystem)
             {
                 FillWindowPixelBuffer(6, PIXEL_FILL(0xA));
-                AddTextPrinterParameterized3(6, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuJirachiGiveaway);
+                AddTextPrinterParameterized3(6, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuAuroraCurtainSystem);
                 PutWindowTilemap(6);
                 CopyWindowToVram(6, COPYWIN_GFX);
                 DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[6], MAIN_MENU_BORDER_TILE);
@@ -927,10 +927,10 @@ static void Task_DisplayMainMenu(u8 taskId)
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[4], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[5], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[6], MAIN_MENU_BORDER_TILE);
-            if (tHasJirachiGiveaway)
+            if (tHasAuroraCurtainSystem)
             {
                 FillWindowPixelBuffer(8, PIXEL_FILL(0xA));
-                AddTextPrinterParameterized3(8, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuJirachiGiveaway);
+                AddTextPrinterParameterized3(8, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuAuroraCurtainSystem);
                 PutWindowTilemap(8);
                 CopyWindowToVram(8, COPYWIN_GFX);
                 DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[8], MAIN_MENU_BORDER_TILE);
@@ -1068,7 +1068,7 @@ static void Task_HandleMainMenuAPressed(u8 taskId)
                 action = ACTION_OPTION;
                 break;
             case 3:
-                action = ACTION_JIRACHI_GIVEAWAY;
+                action = ACTION_AURORA_CURTAIN_SYSTEM;
                 break;
             }
             break;
@@ -1094,7 +1094,7 @@ static void Task_HandleMainMenuAPressed(u8 taskId)
                 action = ACTION_OPTION;
                 break;
             case 4:
-                action = ACTION_JIRACHI_GIVEAWAY;
+                action = ACTION_AURORA_CURTAIN_SYSTEM;
                 break;
             }
             break;
@@ -1143,7 +1143,7 @@ static void Task_HandleMainMenuAPressed(u8 taskId)
                 action = ACTION_OPTION;
                 break;
             case 5:
-                action = ACTION_JIRACHI_GIVEAWAY;
+                action = ACTION_AURORA_CURTAIN_SYSTEM;
                 break;
             }
             break;
@@ -1193,8 +1193,8 @@ static void Task_HandleMainMenuAPressed(u8 taskId)
             SetMainCallback2(CB2_InitEReader);
             DestroyTask(taskId);
             break;
-        case ACTION_JIRACHI_GIVEAWAY:
-            SetMainCallback2(CB2_InitJirachiGiveaway);
+        case ACTION_AURORA_CURTAIN_SYSTEM:
+            SetMainCallback2(CB2_InitAuroraCurtainSystem);
             DestroyTask(taskId);
             break;
         case ACTION_INVALID:
@@ -1276,7 +1276,7 @@ static void Task_DisplayMainMenuInvalidActionError(u8 taskId)
 
 #undef tMenuType
 #undef tCurrItem
-#undef tHasJirachiGiveaway
+#undef tHasAuroraCurtainSystem
 #undef tMaxScroll
 #undef tItemCount
 #undef tScrollArrowTaskId

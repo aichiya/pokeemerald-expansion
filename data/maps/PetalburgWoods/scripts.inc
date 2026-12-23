@@ -320,9 +320,9 @@ PetalburgWoods_Text_NotAOneToBeFound:
 	.string "Not a one to be found…$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
-	.string "Hello, have you seen any [Pokémon]\n"
+	.string "Hello, have you seen any D★Frag\n"
 	.string "called [Shroomish] around here?\p"
-	.string "I really love that [Pokémon].$"
+	.string "I really love that D★Frag.$"
 
 PetalburgWoods_Text_IWasGoingToAmbushYou:
 	.string "I was going to ambush you, but you\n"
@@ -336,7 +336,7 @@ PetalburgWoods_Text_HandOverThosePapers:
 
 PetalburgWoods_Text_YouHaveToHelpMe:
 	.string "Aiyeeeh!\p"
-	.string "You're a [Pokémon Trainer], aren't you?\n"
+	.string "You're a D★Frag [Trainer], aren't you?\n"
 	.string "You've got to help me, please!$"
 
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
@@ -354,7 +354,7 @@ PetalburgWoods_Text_YouveGotSomeNerve:
 	.string "meddling with [Team Aqua]!\l"
 	.string "Come on and battle me again!\p"
 	.string "I wish I could say that, but I'm out of\n"
-	.string "[Pokémon]…\p"
+	.string "D★Frag…\p"
 	.string "And, hey, we of [Team Aqua] are also\n"
 	.string "after something in [Rustboro].\p"
 	.string "I'll let you go today!$"
@@ -381,41 +381,41 @@ PetalburgWoods_Text_YoureLoadedWithItems:
 	.string "I can't give you this [Great Ball].$"
 
 PetalburgWoods_Text_GoBugPokemonTeam:
-	.string "I caught a whole bunch of [Pokémon]!\p"
+	.string "I caught a whole bunch of D★Frag!\p"
 	.string "Go, go, go!\n"
-	.string "My [Bug Pokémon] team!$"
+	.string "My [Bug] D★Frag team!$"
 
 PetalburgWoods_Text_ICouldntWin:
-	.string "I have all these [Pokémon],\n"
+	.string "I have all these D★Frag,\n"
 	.string "but I couldn't win…$"
 
 PetalburgWoods_Text_ImOutOfPokeBalls:
-	.string "I caught a bunch of [Pokémon].\n"
+	.string "I caught a bunch of D★Frag.\n"
 	.string "Now I'm out of [Poké Balls].$"
 
 PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
-	.string "If you take [Bug Pokémon] to school,\n"
+	.string "If you take [Bug] D★Frag to school,\n"
 	.string "you get to be instantly popular!$"
 
 PetalburgWoods_Text_CantBePopularIfILose:
 	.string "I can't be popular if I lose.$"
 
 PetalburgWoods_Text_PeopleRespectYou:
-	.string "If you have a big [Bug Pokémon],\n"
+	.string "If you have a big [Bug] D★Frag,\n"
 	.string "people respect you for it.$"
 
 PetalburgWoods_Text_IWantRematch1:
 	.string "I want a rematch when my [Bug]\n"
-	.string "[Pokémon] grow up!\p"
+	.string "D★Frag grow up!\p"
 	.string "I'm registering you in my [PokéNav]!$"
 
 PetalburgWoods_Text_IWantRematch2:
 	.string "I want a rematch when my [Bug] \n"
-	.string "[Pokémon] grow up!\p"
+	.string "D★Frag grow up!\p"
 	.string "I'm registering you in my [PokéNav]!$"
 
 PetalburgWoods_Text_MyPokemonHaveGrown:
-	.string "My [Bug Pokémon] have grown.\n"
+	.string "My [Bug] D★Frag have grown.\n"
 	.string "I'll be popular again.$"
 
 PetalburgWoods_Text_CantBePopularIfLose:
@@ -423,13 +423,13 @@ PetalburgWoods_Text_CantBePopularIfLose:
 
 PetalburgWoods_Text_IveBeenTrainingHard:
 	.string "You get to be popular if you have\n"
-	.string "strong [Pokémon], right?\l"
+	.string "strong D★Frag, right?\l"
 	.string "So, I've been training hard.$"
 
 PetalburgWoods_Text_StayOutOfTallGrass:
 	.string "Yo, there!\n"
-	.string "Your [Pokémon] doing okay?\p"
-	.string "If your [Pokémon] are weak and you want\n"
+	.string "Your D★Frag doing okay?\p"
+	.string "If your D★Frag are weak and you want\n"
 	.string "to avoid battles, you should stay out\l"
 	.string "of tall grass.$"
 
@@ -447,17 +447,17 @@ PetalburgWoods_Text_TryUsingThisItem:
 
 PetalburgWoods_Text_MiracleSeedExplanation:
 	.string "It's a [Miracle Seed].\n"
-	.string "If a [Pokémon] holds that item, its\l"
+	.string "If a D★Frag holds that item, its\l"
 	.string "[Grass]-type moves become stronger.\p"
 	.string "Besides [Miracle Seed], I think there are\n"
-	.string "other convenient items for [Pokémon]\l"
+	.string "other convenient items for D★Frag\l"
 	.string "to hold.$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
 	.string "[Trainer Tips]\p"
-	.string "Any [Pokémon] that appears even once\n"
+	.string "Any D★Frag that appears even once\n"
 	.string "in a battle is awarded [Exp] Points.\p"
-	.string "To raise a weak [Pokémon], put it at the\n"
+	.string "To raise a weak D★Frag, put it at the\n"
 	.string "left of the team list.\p"
 	.string "As soon as a battle starts, switch it\n"
 	.string "out. It will earn [Exp] Points without\l"
@@ -465,8 +465,8 @@ PetalburgWoods_Text_TrainerTipsExperience:
 
 PetalburgWoods_Text_TrainerTipsPP:
 	.string "[Trainer Tips]\p"
-	.string "In addition to Hit Points (HP), [Pokémon]\n"
+	.string "In addition to Hit Points (HP), D★Frag\n"
 	.string "have Power Points (PP) that are used to\l"
 	.string "make moves during battle.\p"
-	.string "If a [Pokémon] runs out of PP, it must be\n"
-	.string "taken to a [Pokémon Center].$"
+	.string "If a D★Frag runs out of PP, it must be\n"
+	.string "taken to a D★Frag [Center].$"

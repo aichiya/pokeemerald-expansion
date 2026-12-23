@@ -45,7 +45,7 @@ CeladonCity_Restaurant_Text_TakingBreakRightNow::
 	.string "right now.$"
 
 CeladonCity_Restaurant_Text_OftenGoToDrugstore::
-	.string "My [Pokémon] are weak, so I often\n"
+	.string "My D★Frag are weak, so I often\n"
 	.string "have to go to the [Drugstore].$"
 
 CeladonCity_Restaurant_Text_PsstBasementUnderGameCorner::

@@ -60,14 +60,14 @@ LavenderTown_Text_JustImaginingWhiteHand::
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
 	.string "This town is known as the grave\n"
-	.string "site of [Pokémon].\p"
+	.string "site of D★Frag.\p"
 	.string "Memorial services are held in\n"
-	.string "[Pokémon Tower].$"
+	.string "D★Frag [Tower].$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-	.string "Ghosts appeared in [Pokémon Tower].\p"
+	.string "Ghosts appeared in D★Frag [Tower].\p"
 	.string "I think they're the spirits of\n"
-	.string "[Pokémon] that the [Rockets] killed.$"
+	.string "D★Frag that the [Rockets] killed.$"
 
 LavenderTown_Text_TownSign::
 	.string "[Lavender Town]\n"
@@ -80,8 +80,8 @@ LavenderTown_Text_SilphScopeNotice::
 
 LavenderTown_Text_VolunteerPokemonHouse::
 	.string "[Lavender Volunteer]\n"
-	.string "[Pokémon House]$"
+	.string "D★Frag [House]$"
 
 LavenderTown_Text_PokemonTowerSign::
-	.string "[Pokémon Tower]\n"
-	.string "Becalm the Spirits of [Pokémon]$"
+	.string "D★Frag [Tower]\n"
+	.string "Becalm the Spirits of D★Frag$"

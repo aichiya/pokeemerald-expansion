@@ -100,7 +100,7 @@ FuchsiaCity_Gym_Text_KogaIntro::
 	.string "Poison brings steady doom.\n"
 	.string "Sleep renders foes helpless.\p"
 	.string "Despair to the creeping horror of\n"
-	.string "[Poison]-type [Pokémon]!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "[Poison]-type D★Frag!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
 	.string "Humph!\n"
@@ -109,7 +109,7 @@ FuchsiaCity_Gym_Text_KogaDefeat::
 	.string "Take the [Soul Badge]!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-	.string "When afflicted by [Toxic], a [Pokémon]\n"
+	.string "When afflicted by [Toxic], a D★Frag\n"
 	.string "suffers more and more.\p"
 	.string "It suffers worsening damage as the\n"
 	.string "battle wears on!\p"
@@ -117,7 +117,7 @@ FuchsiaCity_Gym_Text_KogaPostBattle::
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
 	.string "Now that you have the [Soul Badge],\n"
-	.string "the [Defense] of your [Pokémon] rises.\p"
+	.string "the [Defense] of your D★Frag rises.\p"
 	.string "It also lets you [Surf] outside of\n"
 	.string "battle.\p"
 	.string "Ah!\n"
@@ -137,9 +137,9 @@ FuchsiaCity_Gym_Text_MakeSpaceForThis::
 	.string "Make space for this, child!$"
 
 FuchsiaCity_Gym_Text_KaydenIntro::
-	.string "Strength isn't the key for [Pokémon].\n"
+	.string "Strength isn't the key for D★Frag.\n"
 	.string "Do you understand this?\p"
-	.string "[Pokémon] is about strategy!\p"
+	.string "D★Frag is about strategy!\p"
 	.string "I'll show you how strategy can\n"
 	.string "beat brute strength.$"
 

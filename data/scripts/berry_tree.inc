@@ -461,5 +461,5 @@ BerryTree_EventScript_EncounterPests::
 	return
 
 BerryTree_Text_APokemonAppeared:
-	.string "A D{STAR}FRAG appeared!$"
+	.string "A D★Frag appeared!$"
 .endif

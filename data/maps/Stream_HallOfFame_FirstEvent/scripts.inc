@@ -216,25 +216,25 @@ Stream_HallOfFame_FirstEvent_Movement_Common2:
 	step_end
 
 Stream_HallOfFame_FirstEvent_Text_Lance1:
-	.string "LANCE: Hey, {PLAYER}!$"
+	.string "[Lance]: Hey, {PLAYER}!$"
 
 Stream_HallOfFame_FirstEvent_Text_Lance2:
-	.string "LANCE: Are you daydreaming or\n"
+	.string "[Lance]: Are you daydreaming or\n"
 	.string "something?\p"
 	.string "As if you are looking at something\n"
 	.string "terrible.\p"
 	.string "Let's go.$"
 
 Stream_HallOfFame_FirstEvent_Text_Lance3:
-	.string "LANCE: This room…\p"
+	.string "[Lance]: This room…\p"
 	.string "This is where we keep records of\n"
-	.string "D{STAR}FRAG that prevailed through\l"
+	.string "D★Frag that prevailed through\l"
 	.string "harsh battles.\p"
-	.string "It is here that the LEAGUE CHAMPIONS\n"
+	.string "It is here that the [League Champions]\n"
 	.string "are honored.$"
 
 Stream_HallOfFame_FirstEvent_Text_Lance4:
-	.string "LANCE: Come on, let's record your\n"
+	.string "[Lance]: Come on, let's record your\n"
 	.string "name as a TRAINER who triumphed over\l"
-	.string "the D{STAR}FRAG LEAGUE, and the names of\l"
+	.string "the D★Frag [League], and the names of\l"
 	.string "the partners who battled with you.$"

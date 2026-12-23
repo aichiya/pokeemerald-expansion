@@ -24,7 +24,7 @@ sText_MysteryGiftVisitingTrainerInstructions:
 	.string "[Gift] System.\p"
 	.string "By holding this [Wonder Card], you\n"
 	.string "may take part in a survey at a\l"
-	.string "[Pokémon Mart].\p"
+	.string "D★Frag [Mart].\p"
 	.string "Use these surveys to invite\n"
 	.string "[Trainers] to [Sootopolis City].\p"
 	.string "…Let me give you a secret\n"

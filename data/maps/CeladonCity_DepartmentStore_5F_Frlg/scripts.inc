@@ -59,19 +59,19 @@ CeladonCity_DepartmentStore_5F_Vitamins::
 	end
 
 CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers::
-	.string "[Pokémon] stat enhancers can be\n"
+	.string "D★Frag stat enhancers can be\n"
 	.string "bought only here.\p"
 	.string "[HP Up] increases the base HP of a\n"
-	.string "[Pokémon].\p"
+	.string "D★Frag.\p"
 	.string "[Calcium] raises the base [Sp. Atk]\n"
-	.string "stat of one [Pokémon].\p"
+	.string "stat of one D★Frag.\p"
 	.string "[Zinc] boosts the base [Sp. Def] stat\n"
-	.string "of one [Pokémon].\p"
+	.string "of one D★Frag.\p"
 	.string "[Carbos] enhances the base [Speed]\n"
 	.string "stat.$"
 
 CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers::
-	.string "I'm here for [Pokémon] stat\n"
+	.string "I'm here for D★Frag stat\n"
 	.string "enhancers.\p"
 	.string "[Protein] increases the base [Attack]\n"
 	.string "power.\p"

@@ -41,8 +41,8 @@ gText_PlayerObtainedTheMon::
 	.string "the {STR_VAR_1}!$"
 
 gText_NoMoreRoomForPokemon::
-	.string "There's no more room for [Pokémon]!\p"
-	.string "The [Pokémon Boxes] are full and\n"
+	.string "There's no more room for D★Frag!\p"
+	.string "The D★Frag [Boxes] are full and\n"
 	.string "can't accept any more!$"
 
 gText_NicknameThisPokemon::

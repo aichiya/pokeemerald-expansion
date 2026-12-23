@@ -3133,7 +3133,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_MEMORY_RECALL] =
     {
         .name = _("Memory Recall"),
-        .description = COMPOUND_STRING("Turns into D{STAR}FRAG that foes weak to."),
+        .description = COMPOUND_STRING("Turns into D★Frag that foes weak to."),
         .aiRating = 9,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE,

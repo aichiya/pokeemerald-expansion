@@ -59,11 +59,11 @@ SilphCo_4F_Text_Grunt1PostBattle::
 	.string "My [Boss] has been after this place!$"
 
 SilphCo_4F_Text_RodneyIntro::
-	.string "My [Pokémon] is my loyal servant.$"
+	.string "My D★Frag is my loyal servant.$"
 
 SilphCo_4F_Text_RodneyDefeat::
 	.string "Darn!\n"
-	.string "You weak [Pokémon]!$"
+	.string "You weak D★Frag!$"
 
 SilphCo_4F_Text_RodneyPostBattle::
 	.string "The doors are electronically\n"

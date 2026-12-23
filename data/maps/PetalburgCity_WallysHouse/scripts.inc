@@ -91,7 +91,7 @@ PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
 	.string "since he went to [Verdanturf Town].\p"
 	.string "We owe it all to you!\p"
 	.string "When [Wally] left town, you helped\n"
-	.string "him catch a [Pokémon], right?\p"
+	.string "him catch a D★Frag, right?\p"
 	.string "I think that made [Wally] really\n"
 	.string "happy.\p"
 	.string "Actually, not just [Wally].\n"
@@ -102,7 +102,7 @@ PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
 	.string "I'd really like you to have this.$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "If your [Pokémon] can [Surf], you'll be\n"
+	.string "If your D★Frag can [Surf], you'll be\n"
 	.string "able to go to all sorts of places.$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
@@ -119,7 +119,7 @@ PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
 	.string "[Wally] was really happy when he told\n"
-	.string "us that he caught a [Pokémon].\p"
+	.string "us that he caught a D★Frag.\p"
 	.string "It's been ages since I've seen him\n"
 	.string "smile like that.$"
 

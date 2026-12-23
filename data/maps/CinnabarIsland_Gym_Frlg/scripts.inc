@@ -713,7 +713,7 @@ CinnabarIsland_Gym_Text_BlaineIntro::
 	.string "Hah!\p"
 	.string "I am [Blaine], the red-hot [Leader]\n"
 	.string "of [Cinnabar Gym]!\p"
-	.string "My fiery [Pokémon] are all rough\n"
+	.string "My fiery D★Frag are all rough\n"
 	.string "and ready with intense heat!\p"
 	.string "They incinerate all challengers!\p"
 	.string "Hah!\n"
@@ -727,12 +727,12 @@ CinnabarIsland_Gym_Text_BlaineDefeat::
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
 	.string "[Fire Blast] is the ultimate fire\n"
 	.string "technique.\p"
-	.string "Don't waste it on [Water Pokémon].$"
+	.string "Don't waste it on [Water] D★Frag.$"
 
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
 	.string "Hah!\p"
 	.string "The [Volcano Badge] heightens the\n"
-	.string "[Special] stats of your [Pokémon].\p"
+	.string "[Special] stats of your D★Frag.\p"
 	.string "Here, you can have this, too!$"
 
 CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
@@ -741,7 +741,7 @@ CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
 
 CinnabarIsland_Gym_Text_BlainePostBattle::
 	.string "TM38 contains [Fire Blast].\n"
-	.string "Teach it to [Fire]-type [Pokémon].\p"
+	.string "Teach it to [Fire]-type D★Frag.\p"
 	.string "[Vulpix] or [Charmeleon] would be\n"
 	.string "ideal for that move.$"
 
@@ -749,7 +749,7 @@ CinnabarIsland_Gym_Text_MakeSpaceForThis::
 	.string "Make space for this, child!$"
 
 CinnabarIsland_Gym_Text_ErikIntro::
-	.string "Do you know how hot [Pokémon] fire\n"
+	.string "Do you know how hot D★Frag fire\n"
 	.string "breath can get?$"
 
 CinnabarIsland_Gym_Text_ErikDefeat::
@@ -771,10 +771,10 @@ CinnabarIsland_Gym_Text_QuinnDefeat::
 
 CinnabarIsland_Gym_Text_QuinnPostBattle::
 	.string "I get this uncontrollable urge to\n"
-	.string "steal other people's [Pokémon].$"
+	.string "steal other people's D★Frag.$"
 
 CinnabarIsland_Gym_Text_AveryIntro::
-	.string "I've studied [Pokémon] thoroughly.\n"
+	.string "I've studied D★Frag thoroughly.\n"
 	.string "You can't win!$"
 
 CinnabarIsland_Gym_Text_AveryDefeat::
@@ -786,14 +786,14 @@ CinnabarIsland_Gym_Text_AveryPostBattle::
 	.string "for you to understand.$"
 
 CinnabarIsland_Gym_Text_RamonIntro::
-	.string "I like using [Fire]-type [Pokémon].\n"
+	.string "I like using [Fire]-type D★Frag.\n"
 	.string "I just do.$"
 
 CinnabarIsland_Gym_Text_RamonDefeat::
 	.string "Too hot to handle!$"
 
 CinnabarIsland_Gym_Text_RamonPostBattle::
-	.string "I wish there were a thief [Pokémon].\n"
+	.string "I wish there were a thief D★Frag.\n"
 	.string "I'd use that!$"
 
 CinnabarIsland_Gym_Text_DerekIntro::
@@ -807,7 +807,7 @@ CinnabarIsland_Gym_Text_DerekPostBattle::
 	.string "Our [Leader], [Blaine], became lost\n"
 	.string "in the mountains but good.\p"
 	.string "Night fell when a fiery bird\n"
-	.string "[Pokémon] appeared.\p"
+	.string "D★Frag appeared.\p"
 	.string "Its light allowed [Blaine] to find\n"
 	.string "his way down safely.$"
 
@@ -821,7 +821,7 @@ CinnabarIsland_Gym_Text_DustyDefeat::
 
 CinnabarIsland_Gym_Text_DustyPostBattle::
 	.string "[Ponyta], [Ninetales]…\n"
-	.string "Those are popular [Fire Pokémon].$"
+	.string "Those are popular [Fire] D★Frag.$"
 
 CinnabarIsland_Gym_Text_ZacIntro::
 	.string "Fire is weak against H2O.$"
@@ -833,13 +833,13 @@ CinnabarIsland_Gym_Text_ZacDefeat::
 CinnabarIsland_Gym_Text_ZacPostBattle::
 	.string "Water beats fire, of course.\p"
 	.string "But fire melts ice, so the [Fire]\n"
-	.string "type beats [Ice]-type [Pokémon].$"
+	.string "type beats [Ice]-type D★Frag.$"
 
 CinnabarIsland_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Champ in the making!\p"
 	.string "The hotheaded [Blaine] is a [Fire]\n"
-	.string "[Pokémon] pro.\p"
+	.string "D★Frag pro.\p"
 	.string "Douse his spirits with water!\p"
 	.string "You'd better take some\n"
 	.string "[Burn Heals], too.$"
@@ -861,12 +861,12 @@ CinnabarIsland_Gym_Text_GymStatuePlayerWon::
 	.string "{RIVAL}, {PLAYER}$"
 
 CinnabarIsland_Gym_Text_PokemonQuizRules::
-	.string "[Pokémon] Quiz!\p"
+	.string "D★Frag Quiz!\p"
 	.string "Get it right, and the door opens to\n"
 	.string "the next room.\p"
 	.string "Get it wrong, and face a [Trainer]!\p"
 	.string "If you want to conserve your\n"
-	.string "[Pokémon] for the [Gym Leader]…\p"
+	.string "D★Frag for the [Gym Leader]…\p"
 	.string "Then get it right!\n"
 	.string "Here we go!$"
 
@@ -874,7 +874,7 @@ CinnabarIsland_Gym_Text_QuizQuestion1::
 	.string "[Caterpie] evolves into [Metapod]?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion2::
-	.string "There are nine certified [Pokémon]\n"
+	.string "There are nine certified D★Frag\n"
 	.string "[League Badges]?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
@@ -882,10 +882,10 @@ CinnabarIsland_Gym_Text_QuizQuestion3::
 
 CinnabarIsland_Gym_Text_QuizQuestion4::
 	.string "Are electric moves effective\n"
-	.string "against [Ground]-type [Pokémon]?$"
+	.string "against [Ground]-type D★Frag?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion5::
-	.string "[Pokémon] of the same kind and level\n"
+	.string "D★Frag of the same kind and level\n"
 	.string "are not identical?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion6::

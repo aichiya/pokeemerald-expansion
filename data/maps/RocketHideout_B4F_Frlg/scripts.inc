@@ -123,7 +123,7 @@ RocketHideout_B4F_EventScript_RemoveBarrier::
 RocketHideout_B4F_Text_GiovanniIntro::
 	.string "So! I must say, I am impressed you\n"
 	.string "got here.\p"
-	.string "[Team Rocket] captures [Pokémon] from\n"
+	.string "[Team Rocket] captures D★Frag from\n"
 	.string "around the world.\p"
 	.string "They're important tools for keeping\n"
 	.string "our criminal enterprise going.\p"
@@ -136,7 +136,7 @@ RocketHideout_B4F_Text_GiovanniDefeat::
 	.string "This can't be!$"
 
 RocketHideout_B4F_Text_GiovanniPostBattle::
-	.string "I see that you raise [Pokémon] with\n"
+	.string "I see that you raise D★Frag with\n"
 	.string "utmost care.\p"
 	.string "A child like you would never\n"
 	.string "understand what I hope to achieve.\p"

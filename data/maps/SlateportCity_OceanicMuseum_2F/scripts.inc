@@ -328,7 +328,7 @@ SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "You're not dressed for the part.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "[Pokémon], people… All life depends on\n"
+	.string "D★Frag, people… All life depends on\n"
 	.string "the sea.\p"
 	.string "So, [Team Aqua] is dedicated to\n"
 	.string "the expansion of the sea.\p"

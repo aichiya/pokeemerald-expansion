@@ -91,12 +91,12 @@ static const u8 sText_CoinCase[] = _("Your [Coins]:\n{STR_VAR_1}{PAUSE_UNTIL_PRE
 static const u8 sText_PowderQty[] = _("[Powder Quantity]:\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}");
 static const u8 sText_BootedUpTM[] = _("Booted up a TM.");
 static const u8 sText_BootedUpHM[] = _("Booted up an HM.");
-static const u8 sText_TMHMContainedVar1[] = _("It contained\n{STR_VAR_1}.\pTeach {STR_VAR_1}\nto a [Pokémon]?");
-static const u8 sText_UsedVar2WildLured[] = _("{PLAYER} used the\n{STR_VAR_2}.\pWild [Pokémon] will be lured.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_UsedVar2WildRepelled[] = _("{PLAYER} used the\n{STR_VAR_2}.\pWild [Pokémon] will be repelled.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_TMHMContainedVar1[] = _("It contained\n{STR_VAR_1}.\pTeach {STR_VAR_1}\nto a D★Frag?");
+static const u8 sText_UsedVar2WildLured[] = _("{PLAYER} used the\n{STR_VAR_2}.\pWild D★Frag will be lured.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_UsedVar2WildRepelled[] = _("{PLAYER} used the\n{STR_VAR_2}.\pWild D★Frag will be repelled.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_PlayedPokeFluteCatchy[] = _("Played the [Poké Flute].\pNow, that's a catchy tune!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_PlayedPokeFlute[] = _("Played the [Poké Flute].");
-static const u8 sText_PokeFluteAwakenedMon[] = _("The [Poké Flute] awakened sleeping\n[Pokémon].{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PokeFluteAwakenedMon[] = _("The [Poké Flute] awakened sleeping\nD★Frag.{PAUSE_UNTIL_PRESS}");
 
 // EWRAM variables
 EWRAM_DATA static TaskFunc sItemUseOnFieldCB = NULL;
@@ -1145,8 +1145,8 @@ bool32 CanThrowBall(void)
     return (GetBallThrowableState() == BALL_THROW_ABLE);
 }
 
-static const u8 sText_CantThrowPokeBall_TwoMons[] = _("Cannot throw a [Ball]!\nThere are two [Pokémon] out there!\p");
-static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("Cannot throw a [Ball]!\nThere's no [Pokémon] in sight!\p");
+static const u8 sText_CantThrowPokeBall_TwoMons[] = _("Cannot throw a [Ball]!\nThere are two D★Frag out there!\p");
+static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("Cannot throw a [Ball]!\nThere's no D★Frag in sight!\p");
 static const u8 sText_CantThrowPokeBall_Disabled[] = _("[Poké Balls] cannot be used\nright now!\p");
 
 static void ItemUseInBattle_ShowPartyMenu(u8 taskId)

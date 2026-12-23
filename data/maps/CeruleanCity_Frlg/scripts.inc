@@ -362,7 +362,7 @@ CeruleanCity_Text_RivalIntro::
 	.string "You're still struggling along back\n"
 	.string "here?\p"
 	.string "I'm doing great! I caught a bunch\n"
-	.string "of strong and smart [Pokémon]!\p"
+	.string "of strong and smart D★Frag!\p"
 	.string "Here, let me see what you caught,\n"
 	.string "{PLAYER}!$"
 
@@ -374,12 +374,12 @@ CeruleanCity_Text_RivalDefeat::
 CeruleanCity_Text_RivalPostBattle::
 	.string "{RIVAL}: Hey, guess what?\p"
 	.string "I went to [Bill]'s and got him to\n"
-	.string "show me his rare [Pokémon].\p"
+	.string "show me his rare D★Frag.\p"
 	.string "That added a lot of pages to my\n"
-	.string "[Pokédex]!\p"
+	.string "NCꕤPDA!\p"
 	.string "After all, [Bill]'s world famous as a\n"
 	.string "[Pokémaniac].\p"
-	.string "He invented the [Pokémon] Storage\n"
+	.string "He invented the D★Frag Storage\n"
 	.string "System on PC, too.\p"
 	.string "Since you're using his system,\n"
 	.string "you should go thank him.\p"
@@ -452,7 +452,7 @@ CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
 
 CeruleanCity_Text_PokemonEncyclopediaAmusing::
 	.string "You're making an encyclopedia on\n"
-	.string "[Pokémon]? That sounds amusing.$"
+	.string "D★Frag? That sounds amusing.$"
 
 CeruleanCity_Text_PeopleHereWereRobbed::
 	.string "The people here were robbed.\p"
@@ -480,8 +480,8 @@ CeruleanCity_Text_SlowbroWithdraw::
 
 CeruleanCity_Text_HardToControlMonsObedience::
 	.string "No! That's wrong!\n"
-	.string "It's so hard to control [Pokémon]!\p"
-	.string "Your [Pokémon]'s obedience depends\n"
+	.string "It's so hard to control D★Frag!\p"
+	.string "Your D★Frag's obedience depends\n"
 	.string "on your abilities as a [Trainer].$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
@@ -503,12 +503,12 @@ CeruleanCity_Text_WantBrightRedBicycle::
 
 CeruleanCity_Text_ThisIsCeruleanCave::
 	.string "This is [Cerulean Cave].\p"
-	.string "Horribly strong [Pokémon] live inside\n"
+	.string "Horribly strong D★Frag live inside\n"
 	.string "there.\p"
 	.string "It takes a very special [Trainer] to\n"
 	.string "be allowed inside there.\p"
 	.string "You'd have to be strong enough to\n"
-	.string "become the [Pokémon League]\l"
+	.string "become the D★Frag [League]\l"
 	.string "[Champion] for starters.\p"
 	.string "And, you would have to have\n"
 	.string "made a great achievement.$"
@@ -520,10 +520,10 @@ CeruleanCity_Text_CitySign::
 
 CeruleanCity_Text_TrainerTipsHeldItems::
 	.string "[Trainer Tips]\p"
-	.string "A [Pokémon] can be made to hold\n"
+	.string "A D★Frag can be made to hold\n"
 	.string "an item.\p"
 	.string "Some items can even be used by\n"
-	.string "the holding [Pokémon] in battle.$"
+	.string "the holding D★Frag in battle.$"
 
 CeruleanCity_Text_BikeShopSign::
 	.string "Grass and caves handled easily!\n"

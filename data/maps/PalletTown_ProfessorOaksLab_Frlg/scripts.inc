@@ -1323,18 +1323,18 @@ PalletTown_ProfessorOaksLab_Text_RivalReceivedMonFromOak::
 	.string "from [Prof. Oak]!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalMyMonLooksTougher::
-	.string "{RIVAL}: My [Pokémon] looks a lot\n"
+	.string "{RIVAL}: My D★Frag looks a lot\n"
 	.string "tougher than yours.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::
 	.string "{RIVAL}: Wait, {PLAYER}!\n"
-	.string "Let's check out our [Pokémon]!\p"
+	.string "Let's check out our D★Frag!\p"
 	.string "Come on, I'll take you on!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalDefeat::
 	.string "[What]?\n"
 	.string "Unbelievable!\l"
-	.string "I picked the wrong [Pokémon]!$"
+	.string "I picked the wrong D★Frag!$"
 
 @ Also used for early Route 22 battle
 Text_RivalVictory::
@@ -1343,7 +1343,7 @@ Text_RivalVictory::
 
 PalletTown_ProfessorOaksLab_Text_RivalGoToughenMyMon::
 	.string "{RIVAL}: Okay! I'll make my\n"
-	.string "[Pokémon] battle to toughen it up!\p"
+	.string "D★Frag battle to toughen it up!\p"
 	.string "{PLAYER}! Gramps!\n"
 	.string "Smell you later!$"
 
@@ -1374,12 +1374,12 @@ PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne::
 	.string "Oh, that's right, I told you to\n"
 	.string "come! Just wait!\p"
 	.string "Here, {PLAYER}.\p"
-	.string "There are three [Pokémon] here.\p"
+	.string "There are three D★Frag here.\p"
 	.string "Haha!\p"
-	.string "The [Pokémon] are held inside\n"
+	.string "The D★Frag are held inside\n"
 	.string "these [Poké Balls].\p"
 	.string "When I was young, I was a serious\n"
-	.string "[Pokémon Trainer].\p"
+	.string "D★Frag [Trainer].\p"
 	.string "But now, in my old age, I have\n"
 	.string "only these three left.\p"
 	.string "You can have one.\n"
@@ -1392,7 +1392,7 @@ PalletTown_ProfessorOaksLab_Text_OakBePatientRival::
 PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose::
 	.string "[Oak]: Now, {PLAYER}.\p"
 	.string "Inside those three [Poké Balls] are\n"
-	.string "[Pokémon].\p"
+	.string "D★Frag.\p"
 	.string "Which one will you choose for\n"
 	.string "yourself?$"
 
@@ -1419,7 +1419,7 @@ PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur::
 	.string "the [Grass Pokémon Bulbasaur]?$"
 
 PalletTown_ProfessorOaksLab_Text_OakThisMonIsEnergetic::
-	.string "This [Pokémon] is really quite\n"
+	.string "This D★Frag is really quite\n"
 	.string "energetic!$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak::
@@ -1427,22 +1427,22 @@ PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak::
 	.string "from [Prof. Oak]!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon::
-	.string "[Oak]: If a wild [Pokémon] appears,\n"
-	.string "your [Pokémon] can battle it.\p"
+	.string "[Oak]: If a wild D★Frag appears,\n"
+	.string "your D★Frag can battle it.\p"
 	.string "With it at your side, you should be\n"
 	.string "able to reach the next town.$"
 
 PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow::
 	.string "[Oak]: {PLAYER}, raise your young\n"
-	.string "[Pokémon] by making it battle.\p"
+	.string "D★Frag by making it battle.\p"
 	.string "It has to battle for it to grow.$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveSomethingForMe::
 	.string "[Oak]: Oh, {PLAYER}!\n"
-	.string "How is my old [Pokémon]?\p"
+	.string "How is my old D★Frag?\p"
 	.string "Well, it seems to be growing more\n"
 	.string "attached to you.\p"
-	.string "You must be talented as a [Pokémon]\n"
+	.string "You must be talented as a D★Frag\n"
 	.string "[Trainer].\p"
 	.string "What's that?\n"
 	.string "You have something for me?$"
@@ -1462,9 +1462,9 @@ PalletTown_ProfessorOaksLab_Text_OakHaveRequestForYouTwo::
 
 PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk::
 	.string "On the desk there is my invention,\n"
-	.string "the [Pokédex]!\p"
+	.string "the NCꕤPDA!\p"
 	.string "It automatically records data on\n"
-	.string "[Pokémon] you've seen or caught.\p"
+	.string "D★Frag you've seen or caught.\p"
 	.string "It's a high-tech encyclopedia!$"
 
 PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou::
@@ -1472,32 +1472,32 @@ PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou::
 	.string "Take these with you.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedPokedexFromOak::
-	.string "{PLAYER} received the [Pokédex]\n"
+	.string "{PLAYER} received the NCꕤPDA\n"
 	.string "from [Prof. Oak].$"
 
 PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese::
 	.string "[Oak]: You can't get detailed data\n"
-	.string "on [Pokémon] by just seeing them.\p"
+	.string "on D★Frag by just seeing them.\p"
 	.string "You must catch them to obtain\n"
 	.string "complete data.\p"
 	.string "So, here are some tools for\n"
-	.string "catching wild [Pokémon].$"
+	.string "catching wild D★Frag.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls::
 	.string "{PLAYER} received five [Poké Balls].$"
 
 PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
-	.string "When a wild [Pokémon] appears,\n"
+	.string "When a wild D★Frag appears,\n"
 	.string "it's fair game.\p"
 	.string "Just throw a [Poké Ball] at it and\n"
 	.string "try to catch it!\p"
 	.string "This won't always work, however.\p"
-	.string "A healthy [Pokémon] can escape.\n"
+	.string "A healthy D★Frag can escape.\n"
 	.string "You have to be lucky!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream::
 	.string "To make a complete guide on all\n"
-	.string "the [Pokémon] in the world…\p"
+	.string "the D★Frag in the world…\p"
 	.string "That was my dream!\p"
 	.string "But, I'm too old.\n"
 	.string "I can't get the job done.\p"
@@ -1505,19 +1505,19 @@ PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream::
 	.string "dream for me.\p"
 	.string "Get moving, you two.\p"
 	.string "This is a great undertaking in\n"
-	.string "[Pokémon] history!$"
+	.string "D★Frag history!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMonsAroundWorldWait::
-	.string "[Pokémon] around the world wait for\n"
+	.string "D★Frag around the world wait for\n"
 	.string "you, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_OakAddedNothingToPokedex::
 	.string "Ah, {PLAYER}!\n"
-	.string "How is your [Pokédex] shaping up?\p"
+	.string "How is your NCꕤPDA shaping up?\p"
 	.string "{RIVAL} has already caught some\n"
-	.string "[Pokémon] and added to the data.\p"
+	.string "D★Frag and added to the data.\p"
 	.string "So, {PLAYER}, let's have a look at\n"
-	.string "your [Pokédex].\p"
+	.string "your NCꕤPDA.\p"
 	.string "…What's the matter?\n"
 	.string "You've added no new data at all.\p"
 	.string "I'll give you these, so do try a\n"
@@ -1526,7 +1526,7 @@ PalletTown_ProfessorOaksLab_Text_OakAddedNothingToPokedex::
 PalletTown_ProfessorOaksLab_Text_OakComeSeeMeSometime::
 	.string "[Oak]: Come see me sometime.\p"
 	.string "After all, I want to know how your\n"
-	.string "[Pokédex] is coming along.$"
+	.string "NCꕤPDA is coming along.$"
 
 PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia::
 	.string "It's like an encyclopedia, but the\n"
@@ -1534,10 +1534,10 @@ PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia::
 
 PalletTown_ProfessorOaksLab_Text_ThoseArePokeBalls::
 	.string "Those are [Poké Balls].\n"
-	.string "They contain [Pokémon]!$"
+	.string "They contain D★Frag!$"
 
 PalletTown_ProfessorOaksLab_Text_OaksLastMon::
-	.string "That's [Prof. Oak]'s last [Pokémon].$"
+	.string "That's [Prof. Oak]'s last D★Frag.$"
 
 PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu::
 	.string "Press [Start] to open the [Menu]!$"
@@ -1547,7 +1547,7 @@ PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu::
 	.string "Use it regularly.$"
 
 PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints::
-	.string "All [Pokémon] types have strong and\n"
+	.string "All D★Frag types have strong and\n"
 	.string "weak points against others.$"
 
 PalletTown_ProfessorOaksLab_Text_EmailMessage::
@@ -1555,28 +1555,28 @@ PalletTown_ProfessorOaksLab_Text_EmailMessage::
 	.string "…\p"
 	.string "Finally!\n"
 	.string "The ultimate [Trainers] of the\l"
-	.string "[Pokémon League] are ready to\l"
+	.string "D★Frag [League] are ready to\l"
 	.string "take on all comers!\p"
-	.string "Bring your best [Pokémon] and see\n"
+	.string "Bring your best D★Frag and see\n"
 	.string "how you rate as a [Trainer]!\p"
-	.string "[Pokémon League] HQ\n"
+	.string "D★Frag [League] HQ\n"
 	.string "[Indigo Plateau]\p"
 	.string "[Prof. Oak], please visit us!\n"
 	.string "…$"
 
 PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide::
-	.string "I study [Pokémon] as [Prof. Oak]'s\n"
+	.string "I study D★Frag as [Prof. Oak]'s\n"
 	.string "[Aide].$"
 
 PalletTown_ProfessorOaksLab_Text_DaisyWillGroomMons::
 	.string "Hi, {PLAYER}. I bet you've become\n"
-	.string "good friends with your [Pokémon].\p"
+	.string "good friends with your D★Frag.\p"
 	.string "By the way, did you know about\n"
 	.string "[Daisy]?\p"
-	.string "If you show [Daisy] your [Pokémon],\n"
+	.string "If you show [Daisy] your D★Frag,\n"
 	.string "she can tell how much it likes you.\p"
 	.string "Occasionally, she will even groom\n"
-	.string "a [Pokémon] for you.\p"
+	.string "a D★Frag for you.\p"
 	.string "This is a secret, so please don't\n"
 	.string "tell anyone.$"
 
@@ -1584,12 +1584,12 @@ PalletTown_ProfessorOaksLab_Text_OakIsGoingToHaveRadioShow::
 	.string "[Prof. Oak] is going to have his own\n"
 	.string "radio show soon.\p"
 	.string "The program will be called [Prof].\n"
-	.string "[Oak]'s [Pokémon Seminar].$"
+	.string "[Oak]'s D★Frag [Seminar].$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons::
 	.string "[Prof. Oak] may not look like much,\n"
-	.string "but he's the authority on [Pokémon].\p"
-	.string "Many [Pokémon Trainers] hold him in\n"
+	.string "but he's the authority on D★Frag.\p"
+	.string "Many D★Frag [Trainers] hold him in\n"
 	.string "high regard.$"
 
 PalletTown_ProfessorOaksLab_Text_OakFavorToAskYouPlayer::
@@ -1600,8 +1600,8 @@ PalletTown_ProfessorOaksLab_Text_OakFavorToAskYouPlayer::
 
 PalletTown_ProfessorOaksLab_Text_OakSightingsOfRareMons::
 	.string "Recently, there have been sightings\n"
-	.string "of many rare [Pokémon] species.\p"
-	.string "I'm talking about [Pokémon] that\n"
+	.string "of many rare D★Frag species.\p"
+	.string "I'm talking about D★Frag that\n"
 	.string "have never been seen in [Kanto].\p"
 	.string "I would love to go see things for\n"
 	.string "myself, but I'm much too old.\p"
@@ -1612,7 +1612,7 @@ PalletTown_ProfessorOaksLab_Text_RivalJustLetMeHandleEverything::
 	.string "{RIVAL}: Hey, I heard that!\p"
 	.string "Gramps, what's with favoring\n"
 	.string "{PLAYER} over me all the time?\p"
-	.string "I went and collected more [Pokémon],\n"
+	.string "I went and collected more D★Frag,\n"
 	.string "and faster, too.\p"
 	.string "You should just let me handle\n"
 	.string "everything.$"
@@ -1621,10 +1621,10 @@ PalletTown_ProfessorOaksLab_Text_OakNeedYourHelpTooNeedToSeePokedexes::
 	.string "[Oak]: I know, I know.\n"
 	.string "Of course I need your help, too.\p"
 	.string "Now, I need to see both your\n"
-	.string "[Pokédexes].$"
+	.string "NCꕤPDA.$"
 
 PalletTown_ProfessorOaksLab_Text_OakTookBothPokedexUnits::
-	.string "[Prof. Oak] took both [Pokédex]\n"
+	.string "[Prof. Oak] took both NCꕤPDA\n"
 	.string "units.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNowTheseUnitsCanRecordMoreData::
@@ -1632,24 +1632,24 @@ PalletTown_ProfessorOaksLab_Text_OakNowTheseUnitsCanRecordMoreData::
 	.string "… … …  … … …\p"
 	.string "…And that's done!\p"
 	.string "Now these units can record data on\n"
-	.string "a lot more [Pokémon].$"
+	.string "a lot more D★Frag.$"
 
 PalletTown_ProfessorOaksLab_Text_PlayersPokedexWasUpgraded::
-	.string "{PLAYER}'s [Pokédex] was upgraded!$"
+	.string "{PLAYER}'s NCꕤPDA was upgraded!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMustReallyWorkToFillPokedex::
 	.string "Now, {PLAYER} and {RIVAL}!\p"
 	.string "This time, you really must work\n"
-	.string "towards filling your [Pokédexes].\p"
+	.string "towards filling your NCꕤPDA.\p"
 	.string "I urge you to make them the best\n"
 	.string "and the most complete of all time!\p"
 	.string "Truly, this is a monumentally great\n"
-	.string "undertaking in [Pokémon] history!$"
+	.string "undertaking in D★Frag history!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
 	.string "{RIVAL}: Gramps, calm down.\n"
 	.string "Don't get so excited.\p"
-	.string "I'll get the [Pokédex] completed,\n"
+	.string "I'll get the NCꕤPDA completed,\n"
 	.string "don't you worry about a thing.\p"
 	.string "I think I'll try looking around\n"
 	.string "[One Island] first…\p"

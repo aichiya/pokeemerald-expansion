@@ -61,9 +61,9 @@ SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
 	.string "Whenever, wherever, and whatever\n"
 	.string "happens, I will always be friends with\l"
-	.string "[Pokémon].\p"
-	.string "Because it's fun to be with [Pokémon]!$"
+	.string "D★Frag.\p"
+	.string "Because it's fun to be with D★Frag!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Aren't [Pokémon] our friends?\p"
+	.string "Aren't D★Frag our friends?\p"
 	.string "Why are they going wild this way?$"

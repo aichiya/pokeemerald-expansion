@@ -957,7 +957,7 @@ static const u8 *const sBattleDomeOpponentStatsTexts[] =
     COMPOUND_STRING("Neglects [Speed]."),
     COMPOUND_STRING("Neglects [Sp. Attack]."),
     COMPOUND_STRING("Neglects [Sp. Defense]."),
-    [DOME_TEXT_WELL_BALANCED] = COMPOUND_STRING("Raises [Pokémon] in a well-balanced way."),
+    [DOME_TEXT_WELL_BALANCED] = COMPOUND_STRING("Raises D★Frag in a well-balanced way."),
 };
 
 static const u8 sInfoTrainerMonX[FRONTIER_PARTY_SIZE] = {104, 136, 104};

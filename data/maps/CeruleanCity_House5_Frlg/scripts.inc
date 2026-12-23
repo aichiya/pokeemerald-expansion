@@ -185,7 +185,7 @@ CeruleanCity_House1_Text_HaveJustTheThing::
 
 CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
 	.string "There's something new on the second\n"
-	.string "floor of [Pokémon Centers], at the\l"
+	.string "floor of D★Frag [Centers], at the\l"
 	.string "[Direct Corner].\p"
 	.string "They installed a Wireless Adapter\n"
 	.string "machine for crushing [Berries].\p"
@@ -195,7 +195,7 @@ CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
 	.string "Could you make [Berry Powder] for\n"
 	.string "me using that machine?\p"
 	.string "Don't forget, the machine is at the\n"
-	.string "[Direct Corner] of [Pokémon Centers].\p"
+	.string "[Direct Corner] of D★Frag [Centers].\p"
 	.string "I'll concoct medicine for you if\n"
 	.string "you bring me some [Berry Powder].\p"
 	.string "Don't forget, crush [Berries] into\n"

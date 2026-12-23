@@ -136,7 +136,7 @@ Text_ExplosionDeclined::
 
 Text_ExplosionWhichMon::
 	.string "You're terribly brave!\p"
-	.string "Which [Pokémon] should I teach\n"
+	.string "Which D★Frag should I teach\n"
 	.string "[Explosion]?$"
 
 Text_ExplosionTaught::

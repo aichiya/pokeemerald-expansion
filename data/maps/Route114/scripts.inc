@@ -174,14 +174,14 @@ Route114_EventScript_Kai::
 	end
 
 Route114_Text_AllMyMonDoesIsRoarTakeThis:
-	.string "All my [Pokémon] does is [Roar]…\n"
+	.string "All my D★Frag does is [Roar]…\n"
 	.string "No one dares to come near me…\p"
 	.string "Sigh… If you would, please take\n"
 	.string "this TM away…$"
 
 Route114_Text_ExplainRoar:
 	.string "TM05 contains [Roar].\n"
-	.string "A [Roar] sends [Pokémon] scurrying.$"
+	.string "A [Roar] sends D★Frag scurrying.$"
 
 Route114_Text_Poochyena:
 	.string "Bow! Bowwow!$"

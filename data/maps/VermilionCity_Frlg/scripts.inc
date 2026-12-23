@@ -280,7 +280,7 @@ VermilionCity_Text_SSAnneHasDepartedForYear::
 VermilionCity_Text_BuildingOnThisLand::
 	.string "I'm putting up a building on this\n"
 	.string "plot of land. I own it all.\p"
-	.string "My [Pokémon] is tamping the land\n"
+	.string "My D★Frag is tamping the land\n"
 	.string "to lay the foundation.$"
 
 VermilionCity_Text_Machop::
@@ -301,14 +301,14 @@ VermilionCity_Text_CitySign::
 VermilionCity_Text_SnorlaxBlockingRoute12::
 	.string "NOTICE!\p"
 	.string "[Route 12] may be blocked off by a\n"
-	.string "sleeping [Pokémon].\p"
+	.string "sleeping D★Frag.\p"
 	.string "Detour through [Rock Tunnel] to\n"
 	.string "[Lavender Town].\p"
 	.string "[Vermilion Police]$"
 
 VermilionCity_Text_PokemonFanClubSign::
-	.string "[Pokémon Fan Club]\n"
-	.string "All [Pokémon] fans welcome!$"
+	.string "D★Frag [Fan Club]\n"
+	.string "All D★Frag fans welcome!$"
 
 VermilionCity_Text_GymSign::
 	.string "[Vermilion City Pokémon Gym]\n"

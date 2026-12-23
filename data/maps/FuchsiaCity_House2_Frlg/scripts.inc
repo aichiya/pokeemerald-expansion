@@ -53,7 +53,7 @@ FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons::
 	.string "A crummy [Old Rod] could only catch\n"
 	.string "[Magikarp], yes?\p"
 	.string "But with a [Good Rod], you can\n"
-	.string "catch much better [Pokémon].$"
+	.string "catch much better D★Frag.$"
 
 FuchsiaCity_House2_Text_OhThatsDisappointing::
 	.string "Oh…\n"

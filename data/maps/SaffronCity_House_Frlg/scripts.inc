@@ -39,6 +39,6 @@ SaffronCity_House_Text_GettingCopycatPokeDoll::
 SaffronCity_House_Text_ExplainPPUp::
 	.string "I was given a [PP Up] as a gift.\p"
 	.string "It's used to increase the PP of\n"
-	.string "a [Pokémon]'s move.\p"
+	.string "a D★Frag's move.\p"
 	.string "I should use it on a powerful move\n"
 	.string "with only a few PP.$"

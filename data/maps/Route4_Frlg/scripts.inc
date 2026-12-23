@@ -18,11 +18,11 @@ Route4_EventScript_RouteSign::
 
 Route4_Text_TrippedOverGeodude::
 	.string "Ouch! I tripped over a rocky\n"
-	.string "[Pokémon], [Geodude]!$"
+	.string "D★Frag, [Geodude]!$"
 
 Route4_Text_CrissyIntro::
 	.string "I came to [Mt. Moon] in search of\n"
-	.string "mushroom [Pokémon].$"
+	.string "mushroom D★Frag.$"
 
 Route4_Text_CrissyDefeat::
 	.string "After all I did to catch them!$"
@@ -47,7 +47,7 @@ Text_MegaPunchTeach::
 	.string "[Mega Punch] is the ultimate attack!\l"
 	.string "You agree, yes?\p"
 	.string "Now!\n"
-	.string "Let me teach it to your [Pokémon]!$"
+	.string "Let me teach it to your D★Frag!$"
 
 Text_MegaPunchDeclined::
 	.string "You'll be back when you understand\n"
@@ -55,7 +55,7 @@ Text_MegaPunchDeclined::
 
 Text_MegaPunchWhichMon::
 	.string "Fine!\n"
-	.string "Which [Pokémon] will learn it?$"
+	.string "Which D★Frag will learn it?$"
 
 Text_MegaPunchTaught::
 	.string "Now, we are comrades in the way of\n"
@@ -71,7 +71,7 @@ Text_MegaKickTeach::
 	.string "[Mega Kick] is the ultimate attack!\l"
 	.string "Don't you agree?\p"
 	.string "Okay!\n"
-	.string "I'll teach it to your [Pokémon]!$"
+	.string "I'll teach it to your D★Frag!$"
 
 Text_MegaKickDeclined::
 	.string "You'll come crawling back when you\n"
@@ -79,7 +79,7 @@ Text_MegaKickDeclined::
 
 Text_MegaKickWhichMon::
 	.string "All right!\n"
-	.string "Which [Pokémon] wants to learn it?$"
+	.string "Which D★Frag wants to learn it?$"
 
 Text_MegaKickTaught::
 	.string "Now, we are soul mates in the way\n"

@@ -106,36 +106,36 @@ ViridianCity_School_Text_NotebookFirstPage::
 	.string "Let's check out the notebook.\p"
 	.string "First page…\p"
 	.string "[Poké Balls] are used to catch\n"
-	.string "[Pokémon].\p"
-	.string "Up to six [Pokémon] can be carried\n"
+	.string "D★Frag.\p"
+	.string "Up to six D★Frag can be carried\n"
 	.string "in your party.\p"
 	.string "People who raise and battle\n"
-	.string "with [Pokémon] are called [Trainers].$"
+	.string "with D★Frag are called [Trainers].$"
 
 ViridianCity_School_Text_NotebookSecondPage::
 	.string "Second page…\p"
-	.string "A healthy [Pokémon] may be hard to\n"
+	.string "A healthy D★Frag may be hard to\n"
 	.string "catch, so weaken it first.\p"
 	.string "Poison, burn, or cause another\n"
 	.string "status problem to weaken it.$"
 
 ViridianCity_School_Text_NotebookThirdPage::
 	.string "Third page…\p"
-	.string "[Pokémon Trainers] seek others to\n"
-	.string "engage in [Pokémon] battles.\p"
+	.string "D★Frag [Trainers] seek others to\n"
+	.string "engage in D★Frag battles.\p"
 	.string "To [Trainers], the taste of victory\n"
 	.string "is sweet, indeed.\p"
 	.string "Battles are constantly waged at\n"
-	.string "[Pokémon Gyms] everywhere.$"
+	.string "D★Frag [Gyms] everywhere.$"
 
 ViridianCity_School_Text_NotebookFourthPage::
 	.string "Fourth page…\p"
-	.string "The ultimate goal for all [Pokémon]\n"
+	.string "The ultimate goal for all D★Frag\n"
 	.string "[Trainers] is simple.\p"
 	.string "It is to defeat the top eight\n"
-	.string "[Pokémon Gym Leaders].\p"
+	.string "D★Frag [Gym Leaders].\p"
 	.string "Do so to earn the right to face…\p"
-	.string "The [Elite Four] of the [Pokémon]\n"
+	.string "The [Elite Four] of the D★Frag\n"
 	.string "[League]!$"
 
 ViridianCity_School_Text_TurnThePage::
@@ -146,16 +146,16 @@ ViridianCity_School_Text_HeyDontLookAtMyNotes::
 	.string "Don't look at my notes!$"
 
 ViridianCity_School_Text_BlackboardListsStatusProblems::
-	.string "The blackboard lists [Pokémon]\n"
+	.string "The blackboard lists D★Frag\n"
 	.string "[Status] problems during battles.$"
 
 ViridianCity_School_Text_ReadWhichTopic::
 	.string "Which topic do you want to read?$"
 
 ViridianCity_School_Text_ExplainSleep::
-	.string "A [Pokémon] can't attack if it's\n"
+	.string "A D★Frag can't attack if it's\n"
 	.string "asleep.\p"
-	.string "[Pokémon] will stay asleep even\n"
+	.string "D★Frag will stay asleep even\n"
 	.string "after battles.\p"
 	.string "Use [Awakening] to awaken one\n"
 	.string "from sleep.$"
@@ -167,21 +167,21 @@ ViridianCity_School_Text_ExplainBurn::
 	.string "Use [Burn Heal] to cure a burn.$"
 
 ViridianCity_School_Text_ExplainPoison::
-	.string "When poisoned, a [Pokémon]'s health\n"
+	.string "When poisoned, a D★Frag's health\n"
 	.string "steadily drops.\p"
 	.string "Poison lingers after battles.\n"
 	.string "Use an [Antidote] to cure poison!$"
 
 ViridianCity_School_Text_ExplainFreeze::
-	.string "A frozen [Pokémon] becomes\n"
+	.string "A frozen D★Frag becomes\n"
 	.string "helplessly immobile.\p"
 	.string "It stays frozen even after the\n"
 	.string "battle ends.\p"
 	.string "Use [Ice Heal] to thaw out the\n"
-	.string "suffering [Pokémon].$"
+	.string "suffering D★Frag.$"
 
 ViridianCity_School_Text_ExplainParalysis::
 	.string "Paralysis reduces [Speed] and may\n"
-	.string "prevent the [Pokémon] from moving.\p"
+	.string "prevent the D★Frag from moving.\p"
 	.string "Paralysis remains after battles.\n"
 	.string "Use [Paralyze Heal] for treatment.$"

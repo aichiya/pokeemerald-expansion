@@ -398,7 +398,7 @@ BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
 
 BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
 	.string "If I can get hold of the items here,\n"
-	.string "my [Pokémon] will get tougher.\p"
+	.string "my D★Frag will get tougher.\p"
 	.string "You bet they will!\n"
 	.string "No question about it!$"
 
@@ -461,26 +461,26 @@ BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
 	.string "Raises the stat [Attack] of one\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
 	.string "Raises the stat [Sp. Atk] of one\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
 	.string "Raises the stat [Defense] of one\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
 	.string "Raises the stat [Sp. Def] of one\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
 	.string "Raises the stat [Speed] of one\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Raises the HP of one [Pokémon].$"
+	.string "Raises the HP of one D★Frag.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
 	.string "A hold item that gradually restores\n"
@@ -495,7 +495,7 @@ BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
 	.string "the first strike.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps [Pokémon] out\n"
+	.string "A hold item that snaps D★Frag out\n"
 	.string "of infatuation.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::

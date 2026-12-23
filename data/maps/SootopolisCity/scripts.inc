@@ -1385,17 +1385,17 @@ SootopolisCity_Text_PhysicallyFitLivingHere:
 	.string "getting physically fit.$"
 
 SootopolisCity_Text_GiantPokemonSuddenlyAppeared:
-	.string "These giant [Pokémon] suddenly appeared\n"
+	.string "These giant D★Frag suddenly appeared\n"
 	.string "in the middle of the city!\p"
 	.string "And, I've never seen them before!\p"
 	.string "Why are they smashing into each\n"
 	.string "other like that?\p"
 	.string "Why can't they be friends, those\n"
-	.string "[Pokémon]?$"
+	.string "D★Frag?$"
 
 SootopolisCity_Text_WhatIsThatGreenPokemon:
 	.string "What? What? What?\n"
-	.string "What is that green [Pokémon]?!$"
+	.string "What is that green D★Frag?!$"
 
 SootopolisCity_Text_WhereDidLegendariesGo:
 	.string "[Groudon] and [Kyogre]…\n"
@@ -1405,14 +1405,14 @@ SootopolisCity_Text_WhereDidLegendariesGo:
 
 SootopolisCity_Text_TwoPokemonArentAngry:
 	.string "I just get this sense somehow that\n"
-	.string "the two [Pokémon] aren't angry.\p"
+	.string "the two D★Frag aren't angry.\p"
 	.string "I think… They probably can't control\n"
 	.string "their own power…$"
 
 SootopolisCity_Text_FlyingMonStoppedRampage:
-	.string "That flying [Pokémon] came down from\n"
+	.string "That flying D★Frag came down from\n"
 	.string "the sky and stopped the rampaging\l"
-	.string "[Pokémon]…$"
+	.string "D★Frag…$"
 
 SootopolisCity_Text_WonderWhatWorldIsLike:
 	.string "I… I've never been out of this city.\p"
@@ -1428,13 +1428,13 @@ SootopolisCity_Text_ThatWasWicked:
 	.string "That was wicked!$"
 
 SootopolisCity_Text_GoRedAndBlueMon:
-	.string "Go for it, red [Pokémon]!\n"
-	.string "Don't back off, blue [Pokémon]!$"
+	.string "Go for it, red D★Frag!\n"
+	.string "Don't back off, blue D★Frag!$"
 
 SootopolisCity_Text_DoYouKnowMonNames:
 	.string "… … … … … …\p"
 	.string "Hi, do you know the names of those\n"
-	.string "[Pokémon] fighting over there?$"
+	.string "D★Frag fighting over there?$"
 
 SootopolisCity_Text_GreenOneSettlesThings:
 	.string "I was wondering which one would win,\n"
@@ -1445,7 +1445,7 @@ SootopolisCity_Text_GreenOneSettlesThings:
 SootopolisCity_Text_SeeingLegendWithOwnEyes:
 	.string "There's an ancient legend that claims\n"
 	.string "the land and sea were shaped by\l"
-	.string "a colossal battle between [Pokémon].\p"
+	.string "a colossal battle between D★Frag.\p"
 	.string "Well, I'm seeing that happen with\n"
 	.string "my very own eyes!\p"
 	.string "Whoa! I never expected to be\n"
@@ -1454,19 +1454,19 @@ SootopolisCity_Text_SeeingLegendWithOwnEyes:
 SootopolisCity_Text_SawLegendWithOwnEyes:
 	.string "There's an ancient legend that claims\n"
 	.string "the land and sea were shaped by\l"
-	.string "a colossal battle between [Pokémon].\p"
+	.string "a colossal battle between D★Frag.\p"
 	.string "Well, I saw that happen with\n"
 	.string "my very own eyes!\p"
 	.string "Whoa! I never expected to be\n"
 	.string "witness to something this huge!$"
 
 SootopolisCity_Text_BigPokemonFighting:
-	.string "A big [Pokémon] is fighting with\n"
-	.string "another big [Pokémon]!\p"
+	.string "A big D★Frag is fighting with\n"
+	.string "another big D★Frag!\p"
 	.string "Please, someone make them stop!$"
 
 SootopolisCity_Text_PrettyMonCameFromSky:
-	.string "A pretty [Pokémon] came down from\n"
+	.string "A pretty D★Frag came down from\n"
 	.string "the sky…$"
 
 SootopolisCity_Text_SootopolisWillBeWrecked:
@@ -1489,7 +1489,7 @@ SootopolisCity_Text_CityRegainedCalm:
 SootopolisCity_Text_CaveOfOriginPleaseLeave:
 	.string "Who might you be?\p"
 	.string "This is the [Cave of Origin].\p"
-	.string "The spirits of [Pokémon], becalmed at\n"
+	.string "The spirits of D★Frag, becalmed at\n"
 	.string "[Mt. Pyre], are said to be revived here.\p"
 	.string "Please leave.$"
 
@@ -1497,7 +1497,7 @@ SootopolisCity_Text_LeadSuperiorTrainerToCave:
 	.string "A person with a strong will and\n"
 	.string "superior talent…\p"
 	.string "A [Trainer] who has knowledge and\n"
-	.string "experience of many kinds of [Pokémon]…\p"
+	.string "experience of many kinds of D★Frag…\p"
 	.string "If such a person were to appear, I was\n"
 	.string "instructed by [Wallace] to lead that\l"
 	.string "[Trainer] to this [Cave].$"
@@ -1505,8 +1505,8 @@ SootopolisCity_Text_LeadSuperiorTrainerToCave:
 SootopolisCity_Text_AwakenedPokemonClash:
 	.string "Oh, my…\p"
 	.string "The clash between the two awakened\n"
-	.string "[Pokémon] was quelled by the awakening\l"
-	.string "of a third [Pokémon]…$"
+	.string "D★Frag was quelled by the awakening\l"
+	.string "of a third D★Frag…$"
 
 SootopolisCity_Text_CaveOfOriginSleepsToo:
 	.string "This is the [Cave of Origin]…\p"
@@ -1523,12 +1523,12 @@ SootopolisCity_Text_SootopolisSkyBeautiful:
 	.string "[Sootopolis] the most beautiful.$"
 
 SootopolisCity_Text_GiganticPokemonFight:
-	.string "When two [Pokémon] that gigantic\n"
+	.string "When two D★Frag that gigantic\n"
 	.string "are fighting that savagely, there's\l"
 	.string "not much that we can do.$"
 
 SootopolisCity_Text_FearedWorstWhenPokemonFlewDown:
-	.string "When that third [Pokémon] flew down,\n"
+	.string "When that third D★Frag flew down,\n"
 	.string "I feared the worst.$"
 
 SootopolisCity_Text_NightSkyFavoriteScenery:
@@ -1547,12 +1547,12 @@ SootopolisCity_Text_WeatherWentWild:
 	.string "The weather just went completely\n"
 	.string "wild!\p"
 	.string "Is all of this because of those\n"
-	.string "[Pokémon]?$"
+	.string "D★Frag?$"
 
 SootopolisCity_Text_YouBroughtFlyingMon:
 	.string "Oh?\p"
 	.string "It was you who brought that flying\n"
-	.string "[Pokémon] here?\p"
+	.string "D★Frag here?\p"
 	.string "Well, aren't you amazing!$"
 
 SootopolisCity_Text_GroudonPleaseStop:
@@ -1563,10 +1563,10 @@ SootopolisCity_Text_GroudonPleaseStop:
 	.string "[Sootopolis], will be utterly ruined!$"
 
 SootopolisCity_Text_AfterAllOurScheming:
-	.string "[Maxie]: So the super-ancient [Pokémon]\n"
+	.string "[Maxie]: So the super-ancient D★Frag\n"
 	.string "weren't only [Groudon] and [Kyogre]…\p"
 	.string "After all our fruitless scheming and\n"
-	.string "frantic efforts, that one [Pokémon]'s\l"
+	.string "frantic efforts, that one D★Frag's\l"
 	.string "simple action puts everything right\l"
 	.string "again as if nothing had happened…\p"
 	.string "Fu…\n"
@@ -1590,12 +1590,12 @@ SootopolisCity_Text_TryingMeaninglessToPokemon:
 	.string "Hahaha…\p"
 	.string "Maybe what we were trying to do was\n"
 	.string "something small, even meaningless,\l"
-	.string "to [Pokémon]…$"
+	.string "to D★Frag…$"
 
 SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
-	.string "[Steven]: Those [Pokémon] fighting…\n"
+	.string "[Steven]: Those D★Frag fighting…\n"
 	.string "[Groudon]… And [Kyogre]…\p"
-	.string "The two super-ancient [Pokémon]\n"
+	.string "The two super-ancient D★Frag\n"
 	.string "were awakened from a long sleep…\p"
 	.string "And now they are smashing each other\n"
 	.string "with their uncontrollable energy…\p"
@@ -1610,9 +1610,9 @@ SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
 SootopolisCity_Text_DoesThisMakeYourFearPokemon:
 	.string "[Steven]: Listen, {PLAYER}{KUN}.\p"
 	.string "Does seeing [Groudon] and [Kyogre] make\n"
-	.string "you think [Pokémon] are to be feared?\p"
+	.string "you think D★Frag are to be feared?\p"
 	.string "But that's not true.\n"
-	.string "[Pokémon] are really more…\p"
+	.string "D★Frag are really more…\p"
 	.string "…Why am I asking you this?\n"
 	.string "You already know.$"
 
@@ -1635,7 +1635,7 @@ SootopolisCity_Text_NeverBeenToSkyPillar:
 SootopolisCity_Text_SoThatsRayquaza:
 	.string "[Steven]: So that's [Rayquaza]…\p"
 	.string "It's incredible how the two rampaging\n"
-	.string "[Pokémon] would flee from it in fear…$"
+	.string "D★Frag would flee from it in fear…$"
 
 SootopolisCity_Text_MaxieArchieLeft:
 	.string "[Steven]: It looks like both [Maxie] and\n"
@@ -1670,7 +1670,7 @@ SootopolisCity_Text_ThankYouForHelpAcceptThis:
 SootopolisCity_Text_ExplainWaterfallGoToGym:
 	.string "That [Hidden Machine] contains\n"
 	.string "[Waterfall].\p"
-	.string "If you have the [Rain Badge], a [Pokémon]\n"
+	.string "If you have the [Rain Badge], a D★Frag\n"
 	.string "that has learned that HM move can\l"
 	.string "force its way up waterfalls.\p"
 	.string "And where does one get the [Rain Badge]?\n"

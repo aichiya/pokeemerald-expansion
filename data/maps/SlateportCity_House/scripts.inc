@@ -10,11 +10,11 @@ SlateportCity_House_EventScript_Girl::
 	end
 
 SlateportCity_House_Text_NatureToDoWithStatGains:
-	.string "My [Pokémon] has a [Hasty] nature.\p"
+	.string "My D★Frag has a [Hasty] nature.\p"
 	.string "It has higher [Speed] compared to\n"
-	.string "my other [Pokémon].\p"
+	.string "my other D★Frag.\p"
 	.string "Maybe their nature has something to\n"
-	.string "do with the stat gains of [Pokémon].$"
+	.string "do with the stat gains of D★Frag.$"
 
 SlateportCity_House_Text_MustBeGoingToBattleTent:
 	.string "You're a [Trainer], aren't you?\p"

@@ -526,14 +526,14 @@ CeladonCity_GameCorner_Text_GymGuyAdvice::
 	.string "champ in the making!\p"
 	.string "[Celadon Gym]'s [Leader] is [Erika].\p"
 	.string "She is a user of [Grass]-type\n"
-	.string "[Pokémon], and at one with nature.\p"
+	.string "D★Frag, and at one with nature.\p"
 	.string "She might appear docile because of\n"
 	.string "her flower arranging…\p"
 	.string "But she's not one to be taken\n"
 	.string "lightly!$"
 
 CeladonCity_GameCorner_Text_RareMonsForCoins::
-	.string "They offer rare [Pokémon] that can\n"
+	.string "They offer rare D★Frag that can\n"
 	.string "be exchanged for your [Coins].\p"
 	.string "But, I just can't seem to win!$"
 
@@ -554,7 +554,7 @@ CeladonCity_GameCorner_Text_YouHaveLotsOfCoins::
 
 CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant::
 	.string "Darn! I need more [Coins] for the\n"
-	.string "[Pokémon] I want!$"
+	.string "D★Frag I want!$"
 
 CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo::
 	.string "Hey, what? You're throwing me off!\n"

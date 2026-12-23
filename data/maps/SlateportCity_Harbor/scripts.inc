@@ -460,7 +460,7 @@ SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
 	.string "Why would [Team Aqua] steal my\n"
 	.string "[Submarine Explorer] 1?\p"
 	.string "They can't be after the slumbering\n"
-	.string "[Pokémon] at the bottom of the sea…\p"
+	.string "D★Frag at the bottom of the sea…\p"
 	.string "But even if I were to chase them,\n"
 	.string "I don't stand a chance against them…$"
 
@@ -472,7 +472,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "You're not responsible for this.\p"
 	.string "Trying to catch a submarine…\n"
 	.string "It's impossible for most people.\p"
-	.string "You would need a [Pokémon] that knows\n"
+	.string "You would need a D★Frag that knows\n"
 	.string "how to [Dive]…\p"
 	.string "Perhaps if you went out to\n"
 	.string "[Mossdeep City]…\p"
@@ -482,7 +482,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
 	.string "[Capt. Stern]: Trying to catch a\n"
 	.string "submarine… It's impossible.\p"
-	.string "You would need a [Pokémon] that knows\n"
+	.string "You would need a D★Frag that knows\n"
 	.string "how to [Dive]…\p"
 	.string "Perhaps if you went out to\n"
 	.string "[Mossdeep City]…\p"

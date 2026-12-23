@@ -58,10 +58,10 @@ OldaleTown_Mart_Text_PokeBallsAreSoldOut:
 
 OldaleTown_Mart_Text_ImGoingToBuyPokeBalls:
 	.string "I'm going to buy a bunch of [Poké Balls]\n"
-	.string "and catch a bunch of [Pokémon]!$"
+	.string "and catch a bunch of D★Frag!$"
 
 OldaleTown_Mart_Text_RestoreHPWithPotion:
-	.string "If a [Pokémon] gets hurt and loses its HP\n"
+	.string "If a D★Frag gets hurt and loses its HP\n"
 	.string "and faints, it won't be able to battle.\p"
-	.string "To prevent your [Pokémon] from fainting,\n"
+	.string "To prevent your D★Frag from fainting,\n"
 	.string "restore its HP with a [Potion].$"

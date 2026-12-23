@@ -89,7 +89,7 @@ SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
 	.string "The grace you bring to battle is\n"
 	.string "fabulous.\p"
 	.string "Oh… I'm so fortunate to have found\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
 	.string "I should teach you how harsh battles\n"
@@ -105,7 +105,7 @@ SootopolisCity_Gym_B1F_Text_ConniePostBattle:
 	.string "need to walk on each floor tile once.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-	.string "The [Pokémon Gym] of the highest level\n"
+	.string "The D★Frag [Gym] of the highest level\n"
 	.string "in the [Hoenn] region…\p"
 	.string "That's the [Sootopolis Gym].$"
 
@@ -119,7 +119,7 @@ SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
 	.string "But above all, it looks more fun.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
-	.string "I train my [Pokémon] together with\n"
+	.string "I train my D★Frag together with\n"
 	.string "[Juan].\p"
 	.string "Don't think I'm a pushover.$"
 
@@ -145,7 +145,7 @@ SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
 	.string "with how young or old you are.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
-	.string "When I'm with my [Pokémon], the time\n"
+	.string "When I'm with my D★Frag, the time\n"
 	.string "flies by before you can say, “Oops!”$"
 
 SootopolisCity_Gym_B1F_Text_BethanyDefeat:
@@ -156,16 +156,16 @@ SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
 	.string "before I can manage an “Oops!”$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-	.string "I can battle with really rare [Pokémon]\n"
+	.string "I can battle with really rare D★Frag\n"
 	.string "if you'd like.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
 	.string "Oh, there now! Did you have a good look\n"
-	.string "at my [Pokémon]?$"
+	.string "at my D★Frag?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
 	.string "I came to this [Gym] because [Juan]\n"
-	.string "praised me for my darling [Pokémon].\p"
+	.string "praised me for my darling D★Frag.\p"
 	.string "Oh, if only I'd met [Juan] years ago\n"
 	.string "when I was younger…$"
 

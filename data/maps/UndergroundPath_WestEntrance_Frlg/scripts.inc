@@ -6,5 +6,5 @@ UndergroundPath_WestEntrance_EventScript_BaldingMan::
 	end
 
 UndergroundPath_WestEntrance_Text_SleepyMonNearCeladon::
-	.string "I heard a sleepy [Pokémon] appeared\n"
+	.string "I heard a sleepy D★Frag appeared\n"
 	.string "out near [Celadon City], too.$"

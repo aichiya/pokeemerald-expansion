@@ -49,19 +49,19 @@ VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
 	.string "[Contest], I don't think they judge you\l"
 	.string "only on cuteness in the first round.\p"
 	.string "You need to work out ways for raising\n"
-	.string "[Pokémon] better.$"
+	.string "D★Frag better.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "I raised my [Pokémon] to be cute.\p"
-	.string "I found out you can put [Pokémon] in\n"
+	.string "I raised my D★Frag to be cute.\p"
+	.string "I found out you can put D★Frag in\n"
 	.string "a [Contest] for cuteness!\p"
-	.string "I'm so glad I raised my [Pokémon] with\n"
+	.string "I'm so glad I raised my D★Frag with\n"
 	.string "loving care…$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My [Pokémon] rules!\p"
+	.string "My D★Frag rules!\p"
 	.string "It's cool, tough yet beautiful, cute,\n"
 	.string "and smart. It's complete!\p"
 	.string "I may as well go for wins in every\n"
@@ -69,5 +69,5 @@ VerdanturfTown_ContestHall_Text_MyMonRules:
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "[Pokémon Contests]\n"
+	.string "D★Frag [Contests]\n"
 	.string "[Normal Rank Stage]!$"

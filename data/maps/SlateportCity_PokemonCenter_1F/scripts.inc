@@ -27,13 +27,13 @@ SlateportCity_PokemonCenter_1F_EventScript_Woman::
 SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon:
 	.string "Want a tip for battling?\p"
 	.string "I'd say it's raising different kinds\n"
-	.string "of [Pokémon] in a balanced manner.\p"
+	.string "of D★Frag in a balanced manner.\p"
 	.string "It's no good to make just one\n"
-	.string "[Pokémon] strong.\p"
+	.string "D★Frag strong.\p"
 	.string "If it has a type disadvantage,\n"
 	.string "it might not stand a chance.$"
 
 SlateportCity_PokemonCenter_1F_Text_TradedMonWithFriend:
-	.string "I trade [Pokémon] with my friends.\p"
-	.string "If a traded [Pokémon] is holding an\n"
+	.string "I trade D★Frag with my friends.\p"
+	.string "If a traded D★Frag is holding an\n"
 	.string "item, it makes me twice as happy!$"

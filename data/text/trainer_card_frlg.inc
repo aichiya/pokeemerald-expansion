@@ -1,6 +1,6 @@
 CeladonCity_GameCorner_Text_TryPokemonPrinter::
-	.string "It's a [Pokémon Printer]!\p"
-	.string "It can put a print of your [Pokémon]\n"
+	.string "It's a D★Frag [Printer]!\p"
+	.string "It can put a print of your D★Frag\n"
 	.string "on the back of your [Trainer Card].\p"
 	.string "It costs only ¥50.\n"
 	.string "Would you like to try it?$"
@@ -17,7 +17,7 @@ CeladonCity_GameCorner_Text_BigSmileForPhoto::
 	.string "Flash!$"
 
 CeladonCity_GameCorner_Text_PrintIsReadyCheckTrainerCard::
-	.string "Your [Pokémon] print is ready!\n"
+	.string "Your D★Frag print is ready!\n"
 	.string "Check your [Trainer Card].$"
 
 FourIsland_House2_Text_WishICouldShowOffStickers::
@@ -64,7 +64,7 @@ FourIsland_House2_Text_WowHoFHigh::
 	.string "Whoa! You've made it into the\n"
 	.string "[Hall of Fame] that often?\l"
 	.string "That's seriously incredible, yup!\p"
-	.string "You own the [Pokémon League]!\n"
+	.string "You own the D★Frag [League]!\n"
 	.string "I'll give you one of these.$"
 
 FourIsland_House2_Text_WowHoFHighest::
@@ -88,7 +88,7 @@ FourIsland_House2_Text_LivingLegendHoF::
 	.string "I have no [Stickers] left to give.$"
 
 FourIsland_House2_Text_WowEggsLowest::
-	.string "Oh, wow, there are [Pokémon Eggs]?\n"
+	.string "Oh, wow, there are D★Frag [Eggs]?\n"
 	.string "I didn't know that!\p"
 	.string "That's pretty good, yup!\n"
 	.string "I'll give you one of these.$"

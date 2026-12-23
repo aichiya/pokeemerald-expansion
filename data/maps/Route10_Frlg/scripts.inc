@@ -26,7 +26,7 @@ Route10_Text_MarkDefeat::
 	.string "I'm not angry!$"
 
 Route10_Text_MarkPostBattle::
-	.string "I have more rare [Pokémon] at home!$"
+	.string "I have more rare D★Frag at home!$"
 
 Route10_Text_ClarkIntro::
 	.string "Ha-hahah-ah-ha!$"
@@ -43,18 +43,18 @@ Route10_Text_ClarkPostBattle::
 
 Route10_Text_HermanIntro::
 	.string "Hi, kid!\n"
-	.string "Want to see my [Pokémon]?$"
+	.string "Want to see my D★Frag?$"
 
 Route10_Text_HermanDefeat::
 	.string "Oh, no!\n"
-	.string "My [Pokémon]!$"
+	.string "My D★Frag!$"
 
 Route10_Text_HermanPostBattle::
 	.string "I don't like you.\n"
 	.string "I don't like anyone better than me!$"
 
 Route10_Text_HeidiIntro::
-	.string "I've been out at a [Pokémon Gym]\n"
+	.string "I've been out at a D★Frag [Gym]\n"
 	.string "a few times.\p"
 	.string "…But I always lose.$"
 
@@ -87,9 +87,9 @@ Route10_Text_CarolDefeat::
 	.string "I wasn't up for it.$"
 
 Route10_Text_CarolPostBattle::
-	.string "The [Pokémon] here in the mountains\n"
+	.string "The D★Frag here in the mountains\n"
 	.string "are so chunky…\p"
-	.string "I wish there were pink [Pokémon]\n"
+	.string "I wish there were pink D★Frag\n"
 	.string "with a floral pattern!$"
 
 Route10_Text_RockTunnelDetourToLavender::

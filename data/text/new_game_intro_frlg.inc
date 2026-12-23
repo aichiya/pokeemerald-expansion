@@ -189,23 +189,23 @@ gPikachuIntro_Text_Page3::
 gOakSpeech_Text_WelcomeToTheWorld::
 	.string "Hello, there!\n"
 	.string "Glad to meet you!\p"
-	.string "Welcome to the world of [Pokémon]!\p"
+	.string "Welcome to the world of D★Frag!\p"
 	.string "My name is [Oak].\p"
 	.string "People affectionately refer to me\n"
-	.string "as the [Pokémon Professor].\p$"
+	.string "as the D★Frag [Professor].\p$"
 
 gOakSpeech_Text_ThisWorld::
 	.string "This world…$"
 
 gOakSpeech_Text_IsInhabitedFarAndWide::
 	.string "…is inhabited far and wide by\n"
-	.string "creatures called [Pokémon].\p$"
+	.string "creatures called D★Frag.\p$"
 
 gOakSpeech_Text_IStudyPokemon::
-	.string "For some people, [Pokémon] are pets.\n"
+	.string "For some people, D★Frag are pets.\n"
 	.string "Others use them for battling.\p"
 	.string "As for myself…\p"
-	.string "I study [Pokémon] as a profession.\p$"
+	.string "I study D★Frag as a profession.\p$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
 	.string "But first, tell me a little about\n"
@@ -237,7 +237,7 @@ gOakSpeech_Text_RememberRivalsName::
 
 gOakSpeech_Text_LetsGo::
 	.string "{PLAYER}!\p"
-	.string "Your very own [Pokémon] legend is\n"
+	.string "Your very own D★Frag legend is\n"
 	.string "about to unfold!\p"
 	.string "A world of dreams and adventures\n"
-	.string "with [Pokémon] awaits! Let's go!$"
+	.string "with D★Frag awaits! Let's go!$"

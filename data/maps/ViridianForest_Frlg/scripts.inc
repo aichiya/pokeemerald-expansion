@@ -65,12 +65,12 @@ ViridianForest_EventScript_Charlie::
 
 ViridianForest_Text_FriendsItchingToBattle::
 	.string "I came here with some friends to\n"
-	.string "catch us some [Bug Pokémon]!\p"
+	.string "catch us some [Bug] D★Frag!\p"
 	.string "They're all itching to get into\n"
-	.string "some [Pokémon] battles!$"
+	.string "some D★Frag battles!$"
 
 ViridianForest_Text_RickIntro::
-	.string "Hey! You have [Pokémon]!\n"
+	.string "Hey! You have D★Frag!\n"
 	.string "Come on!\l"
 	.string "Let's battle 'em!$"
 
@@ -84,11 +84,11 @@ ViridianForest_Text_RickPostBattle::
 ViridianForest_Text_DougIntro::
 	.string "Yo!\n"
 	.string "You can't jam out if you're a\l"
-	.string "[Pokémon Trainer]!$"
+	.string "D★Frag [Trainer]!$"
 
 ViridianForest_Text_DougDefeat::
 	.string "Huh?\n"
-	.string "I ran out of [Pokémon]!$"
+	.string "I ran out of D★Frag!$"
 
 ViridianForest_Text_DougPostBattle::
 	.string "That totally stinks! I'm going to\n"
@@ -120,47 +120,47 @@ ViridianForest_Text_AnthonyPostBattle::
 	.string "I lost some of my allowance…$"
 
 ViridianForest_Text_CharlieIntro::
-	.string "Did you know that [Pokémon] evolve?$"
+	.string "Did you know that D★Frag evolve?$"
 
 ViridianForest_Text_CharlieDefeat::
 	.string "Oh!\n"
 	.string "I lost!$"
 
 ViridianForest_Text_CharliePostBattle::
-	.string "[Bug Pokémon] evolve quickly.\n"
+	.string "[Bug] D★Frag evolve quickly.\n"
 	.string "They're a lot of fun!$"
 
 ViridianForest_Text_RanOutOfPokeBalls::
 	.string "I was throwing [Poké Balls] to\n"
-	.string "catch [Pokémon], and I ran out.\p"
+	.string "catch D★Frag, and I ran out.\p"
 	.string "That's why you can never have too\n"
 	.string "many [Pok]é [Balls].$"
 
 ViridianForest_Text_AvoidGrassyAreasWhenWeak::
 	.string "[Trainer Tips]\p"
-	.string "If your [Pokémon] are weak and you\n"
+	.string "If your D★Frag are weak and you\n"
 	.string "want to avoid battles, stay away\l"
 	.string "from grassy areas!$"
 
 ViridianForest_Text_UseAntidoteForPoison::
 	.string "For poison, use [Antidote]!\n"
-	.string "Get it at [Pokémon Marts]!$"
+	.string "Get it at D★Frag [Marts]!$"
 
 ViridianForest_Text_ContactOakViaPCToRatePokedex::
 	.string "[Trainer Tips]\p"
 	.string "Contact [Prof. Oak] via a PC to\n"
-	.string "get your [Pokédex] evaluated!$"
+	.string "get your NCꕤPDA evaluated!$"
 
 ViridianForest_Text_CantCatchOwnedMons::
 	.string "[Trainer Tips]\p"
-	.string "You can't catch a [Pokémon] that\n"
+	.string "You can't catch a D★Frag that\n"
 	.string "belongs to someone else.\p"
 	.string "Throw [Poké Balls] only at wild\n"
-	.string "[Pokémon] to catch them!$"
+	.string "D★Frag to catch them!$"
 
 ViridianForest_Text_WeakenMonsBeforeCapture::
 	.string "[Trainer Tips]\p"
-	.string "Weaken [Pokémon] before attempting\n"
+	.string "Weaken D★Frag before attempting\n"
 	.string "capture!\p"
 	.string "When healthy, they may escape!$"
 

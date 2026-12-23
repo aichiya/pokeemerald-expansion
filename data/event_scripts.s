@@ -1364,11 +1364,11 @@ Common_EventScript_PlayerHandedOverTheItem::
 @ The below and surf.inc could be split into some text/notices.inc
 gText_PokemartSign::
 	.string "“Selected items for your convenience!”\n"
-	.string "D{STAR}FRAG MART$"
+	.string "D★Frag Mart$"
 
 gText_PokemonCenterSign::
 	.string "“Rejuvenate your tired partners!”\n"
-	.string "D{STAR}FRAG CENTER$"
+	.string "D★Frag Center$"
 
 gText_MomOrDadMightLikeThisProgram::
 	.string "{STR_VAR_1} might like this program.\n"
@@ -1388,12 +1388,12 @@ gText_SelectWithoutRegisteredItem::
 	.string "registered to SELECT for easy use.$"
 
 gText_PokemonTrainerSchoolEmail::
-	.string "There's an e-mail from D{STAR}FRAG Trainer\n"
+	.string "There's an e-mail from D★Frag Trainer\n"
 	.string "School.\p"
 	.string "… … … … … …\p"
-	.string "A D{STAR}FRAG may learn up to four moves.\p"
+	.string "A D★Frag may learn up to four moves.\p"
 	.string "A trainer's expertise is tested on the\n"
-	.string "move sets chosen for D{STAR}FRAG.\p"
+	.string "move sets chosen for D★Frag.\p"
 	.string "… … … … … …$"
 
 gText_PlayerHouseBootPC::
@@ -1408,24 +1408,24 @@ gText_UnusedNicknameReceivedPokemon::
 
 gText_PlayerWhitedOut::
 	.string "{PLAYER} is out of usable\n"
-	.string "D{STAR}FRAG!\p{PLAYER} whited out!$"
+	.string "D★Frag!\p{PLAYER} whited out!$"
 
 gText_FirstShouldRestoreMonsHealth::
 	.string "First, you should restore your\n"
-	.string "D{STAR}FRAG to full health.$"
+	.string "D★Frag to full health.$"
 
 gText_MonsHealedShouldBuyPotions::
-	.string "Your D{STAR}FRAG have been healed\n"
+	.string "Your D★Frag have been healed\n"
 	.string "to perfect health.\p"
-	.string "If your D{STAR}FRAG's energy, HP,\n"
+	.string "If your D★Frag's energy, HP,\n"
 	.string "is down, please come see us.\p"
 	.string "If you're planning to go far in the\n"
 	.string "field, you should buy some POTIONS\l"
-	.string "at the D{STAR}FRAG Mart.\p"
+	.string "at the D★Frag Mart.\p"
 	.string "We hope you excel!$"
 
 gText_MonsHealed::
-	.string "Your D{STAR}FRAG have been healed\n"
+	.string "Your D★Frag have been healed\n"
 	.string "to perfect health.\p"
 	.string "We hope you excel!$"
 
@@ -1439,16 +1439,16 @@ gText_HadQuiteAnExperienceTakeRest::
 
 gText_MomExplainHPGetPotions::
 	.string "MOM: Oh, good! You and your\n"
-	.string "D{STAR}FRAG are looking great.\p"
+	.string "D★Frag are looking great.\p"
 	.string "I just heard from {STR_VAR_1}.\p"
-	.string "He said that D{STAR}FRAG's energy is\n"
+	.string "He said that D★Frag's energy is\n"
 	.string "measured in HP.\p"
-	.string "If your D{STAR}FRAG lose their HP,\n"
+	.string "If your D★Frag lose their HP,\n"
 	.string "you can restore them at any\l"
-	.string "D{STAR}FRAG Center.\p"
+	.string "D★Frag Center.\p"
 	.string "If you're going to travel far away,\n"
 	.string "the smart trainer stocks up on\l"
-	.string "Potions at the D{STAR}FRAG Mart.\p"
+	.string "Potions at the D★Frag Mart.\p"
 	.string "Make me proud, honey!\p"
 	.string "Take care!$"
 
@@ -1466,12 +1466,12 @@ gText_ComeBackWithSecretPower::
 	.string "you good stuff in secrecy.$"
 
 gText_PokerusExplanation::
-	.string "Your D{STAR}FRAG may be infected with\n"
+	.string "Your D★Frag may be infected with\n"
 	.string "Virus.\p"
 	.string "Little is known about the Virus\n"
 	.string "except that they are microscopic life-\l"
-	.string "forms that attach to D{STAR}FRAG.\p"
-	.string "While infected, D{STAR}FRAG are said to\n"
+	.string "forms that attach to D★Frag.\p"
+	.string "While infected, D★Frag are said to\n"
 	.string "grow exceptionally well.$"
 
 	.include "data/text/surf.inc"
@@ -1485,7 +1485,7 @@ gText_BigHoleInTheWall::
 
 gText_SorryWirelessClubAdjustments::
 	.string "I'm terribly sorry.\n"
-	.string "The D{STAR}FRAG Wireless Club is\l"
+	.string "The D★Frag Wireless Club is\l"
 	.string "undergoing adjustments now.$"
 
 gText_UndergoingAdjustments::

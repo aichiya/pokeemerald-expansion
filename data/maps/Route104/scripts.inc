@@ -1007,15 +1007,15 @@ Route104_Text_WhatsItLikeAtBottomOfSea:
 
 Route104_Text_ThrowBallAtWeakenedPokemon:
 	.string "If you're going to throw a [Poké Ball],\n"
-	.string "weaken the wild [Pokémon] first.\p"
+	.string "weaken the wild D★Frag first.\p"
 	.string "It will be easier to catch if it's been\n"
 	.string "poisoned, burned, or lulled to sleep.$"
 
 Route104_Text_OnlyThrowBallAtWildPokemon:
 	.string "You're a thief if you try to steal\n"
-	.string "someone else's [Pokémon].\p"
+	.string "someone else's D★Frag.\p"
 	.string "You should throw [Poké Balls] only at\n"
-	.string "wild [Pokémon].$"
+	.string "wild D★Frag.$"
 
 Route104_Text_ImNotATrainer:
 	.string "Oh, no, I'm not a [Trainer].\p"
@@ -1028,7 +1028,7 @@ Route104_Text_LikeFillingMouthWithSeedsTakeThis:
 	.string "I like filling my mouth with seeds,\n"
 	.string "then spitting them out fast!\p"
 	.string "You can have this, so you try it out!\p"
-	.string "Use it on a [Pokémon], and it will learn\n"
+	.string "Use it on a D★Frag, and it will learn\n"
 	.string "a move for firing seeds rapidly.$"
 
 Route104_Text_TMsAreOneTimeUse:
@@ -1070,12 +1070,12 @@ Route104_Text_TrainerTipsDoubleBattles:
 	.string "[Trainer Tips]\p"
 	.string "In the [Hoenn] region there are pairs\n"
 	.string "of [Trainers] who challenge others\l"
-	.string "for 2-on-2 [Pokémon] battles called\l"
+	.string "for 2-on-2 D★Frag battles called\l"
 	.string "[Double Battles].\p"
 	.string "In a [Double Battle], the [Trainer] must\n"
-	.string "send out two [Pokémon], the one at the\l"
+	.string "send out two D★Frag, the one at the\l"
 	.string "left of the list and the top one.\l"
-	.string "Watch how [Pokémon] are lined up.$"
+	.string "Watch how D★Frag are lined up.$"
 
 Route104_Text_MayWeShouldRegister:
 	.string "[May]: Oh, hi, {PLAYER}{KUN}!\p"
@@ -1090,7 +1090,7 @@ Route104_Text_RegisteredMay:
 
 Route104_Text_MayHowsYourPokedex:
 	.string "[May]: Oh, by the way, {PLAYER}{KUN},\n"
-	.string "how's your [Pokédex] coming along?$"
+	.string "how's your NCꕤPDA coming along?$"
 
 Route104_Text_MayMinesDecentLetsBattle:
 	.string "Mine's looking pretty decent.\n"
@@ -1100,7 +1100,7 @@ Route104_Text_MayMinesDecentLetsBattle:
 Route104_Text_MayHaventRaisedPokemon:
 	.string "[May]: Oh, what's the matter?\p"
 	.string "Haven't you caught or raised your\n"
-	.string "[Pokémon] very much?\p"
+	.string "D★Frag very much?\p"
 	.string "That's not very good for a [Trainer]!$"
 
 Route104_Text_MayLetsBattle:
@@ -1117,25 +1117,25 @@ Route104_Text_MayDefeat:
 
 Route104_Text_MayPostBattle:
 	.string "[May]: I can tell you've gotten pretty\n"
-	.string "good with the way you handle [Pokémon].\p"
+	.string "good with the way you handle D★Frag.\p"
 	.string "But instead of only making them\n"
 	.string "battle, you should be like [Mr. Briney].\p"
 	.string "It's important to become friends with\n"
-	.string "[Pokémon], too.$"
+	.string "D★Frag, too.$"
 
 Route104_Text_BrendanWeShouldRegister:
 	.string "[Brendan]: Oh, hey, {PLAYER}!\p"
 	.string "Cool, you had [Devon] install the [Match]\n"
 	.string "[Call] system on your [PokéNav]!\p"
 	.string "Let's register each other in our\n"
-	.string "[Pokénavs] so we can keep in touch.$"
+	.string "DLꔮGear so we can keep in touch.$"
 
 Route104_Text_RegisteredBrendan:
 	.string "{PLAYER} registered [Brendan]\n"
 	.string "in the [PokéNav].$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "[Brendan]: {PLAYER}, how's your [Pokédex]?\n"
+	.string "[Brendan]: {PLAYER}, how's your NCꕤPDA?\n"
 	.string "Have you filled in any pages yet?$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
@@ -1145,7 +1145,7 @@ Route104_Text_BrendanDoingGreatLetsBattle:
 
 Route104_Text_BrendanNoConfidence:
 	.string "[Brendan]: What's the matter? Don't have\n"
-	.string "any confidence in your [Pokémon]?$"
+	.string "any confidence in your D★Frag?$"
 
 Route104_Text_BrendanLetsBattle:
 	.string "[Brendan]: What's up?\n"
@@ -1161,8 +1161,8 @@ Route104_Text_BrendanDefeat:
 
 Route104_Text_BrendanPostBattle:
 	.string "[Brendan]: You've gotten pretty decent\n"
-	.string "at handling [Pokémon].\p"
+	.string "at handling D★Frag.\p"
 	.string "But, you know, you shouldn't just be\n"
-	.string "making [Pokémon] battle.\p"
+	.string "making D★Frag battle.\p"
 	.string "Like [Mr. Briney], it's important to\n"
-	.string "become friends with your [Pokémon].$"
+	.string "become friends with your D★Frag.$"

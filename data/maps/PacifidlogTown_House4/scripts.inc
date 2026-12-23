@@ -28,14 +28,14 @@ PacifidlogTown_House4_EventScript_No::
 	end
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
-	.string "People were saying they saw a [Pokémon]\n"
+	.string "People were saying they saw a D★Frag\n"
 	.string "flying high above [Hoenn].\p"
 	.string "Is it flying around all the time?\n"
 	.string "Doesn't it need to rest somewhere?$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "A sky [Pokémon]!\n"
-	.string "A sky [Pokémon]!$"
+	.string "A sky D★Frag!\n"
+	.string "A sky D★Frag!$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
 	.string "Where did you come from?$"

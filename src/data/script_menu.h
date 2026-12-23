@@ -532,7 +532,7 @@ static const struct MenuAction MultichoiceList_LinkServicesNoRecordBerry[] =
 
 static const struct MenuAction MultichoiceList_WirelessMinigame[] =
 {
-    {COMPOUND_STRING("[Pokémon Jump]")},
+    {COMPOUND_STRING("D★Frag [Jump]")},
     {COMPOUND_STRING("[Dodrio Berry-Picking]")},
     {gText_Exit},
 };
@@ -713,7 +713,7 @@ static const struct MenuAction MultichoiceList_BattlePalaceRules[] =
 
 static const struct MenuAction MultichoiceList_BattlePyramidRules[] =
 {
-    {COMPOUND_STRING("[Pyramid: Pokémon]")},
+    {COMPOUND_STRING("[Pyramid:] D★Frag")},
     {COMPOUND_STRING("[Pyramid: Trainers]")},
     {COMPOUND_STRING("[Pyramid: Maze]")},
     {COMPOUND_STRING("[Battle Bag]")},
@@ -724,7 +724,7 @@ static const struct MenuAction MultichoiceList_BattlePikeRules[] =
 {
     {COMPOUND_STRING("[PokéNav and Bag]")},
     {COMPOUND_STRING("[Held Items]")},
-    {COMPOUND_STRING("[Pokémon Order]")},
+    {COMPOUND_STRING("D★Frag [Order]")},
     {gText_Exit},
 };
 

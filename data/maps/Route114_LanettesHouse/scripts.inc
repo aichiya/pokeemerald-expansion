@@ -54,35 +54,35 @@ Route114_LanettesHouse_Text_EverythingClutteredKeepThis:
 	.string "this a secret in exchange for this.$"
 
 Route114_LanettesHouse_Text_OrganizeYourBoxes:
-	.string "May I offer advice about my [Pokémon]\n"
+	.string "May I offer advice about my D★Frag\n"
 	.string "Storage System?\p"
 	.string "You should organize your [Boxes] so you\n"
-	.string "can tell which [Pokémon] are in them.$"
+	.string "can tell which D★Frag are in them.$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage1:
 	.string "It's [Lanette]'s research notes.\n"
 	.string "There's information about [Boxes].\p"
-	.string "Design [Boxes] to hold 30 [Pokémon] each.\p"
+	.string "Design [Boxes] to hold 30 D★Frag each.\p"
 	.string "Each [Trainer] should be able to store\n"
-	.string "420 [Pokémon] on the PC system.\p"
+	.string "420 D★Frag on the PC system.\p"
 	.string "Keep reading?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage2:
 	.string "A marking system should be added to\n"
-	.string "make [Pokémon] easier to organize.\p"
+	.string "make D★Frag easier to organize.\p"
 	.string "The name and wallpaper design of each\n"
 	.string "[Box] will be made changeable to please\l"
-	.string "the stored [Pokémon].\p"
+	.string "the stored D★Frag.\p"
 	.string "Keep reading?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage3:
-	.string "When storing a [Pokémon], it should be\n"
+	.string "When storing a D★Frag, it should be\n"
 	.string "sent to the [Box] inspected last.\p"
 	.string "If that [Box] is full, the received\n"
-	.string "[Pokémon] is stored in the next [Box].\p"
+	.string "D★Frag is stored in the next [Box].\p"
 	.string "In other words, when a [Box] is examined,\n"
 	.string "it is automatically selected as the [Box]\l"
-	.string "to which [Pokémon] are sent.$"
+	.string "to which D★Frag are sent.$"
 
 Route114_LanettesHouse_Text_ClosedTheNotebook:
 	.string "{PLAYER} closed the notebook.$"

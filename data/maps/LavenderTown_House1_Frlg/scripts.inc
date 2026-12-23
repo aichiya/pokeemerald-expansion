@@ -35,7 +35,7 @@ LavenderTown_House1_Text_RocketsKilledCubonesMother::
 	.string "[Team Rocket].$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
-	.string "The ghost of [Pokémon Tower] is\n"
+	.string "The ghost of D★Frag [Tower] is\n"
 	.string "gone!\p"
 	.string "Someone must have soothed its\n"
 	.string "restless spirit!$"

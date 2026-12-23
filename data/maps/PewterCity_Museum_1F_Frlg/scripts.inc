@@ -214,9 +214,9 @@ PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
 
 PewterCity_Museum_1F_Text_AmberContainsGeneticMatter::
 	.string "[Amber] contains the genetic matter\n"
-	.string "of ancient [Pokémon].\p"
+	.string "of ancient D★Frag.\p"
 	.string "There's a [Lab] somewhere trying to\n"
-	.string "resurrect [Pokémon] from [Amber].$"
+	.string "resurrect D★Frag from [Amber].$"
 
 PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
 	.string "[Amber] is actually sap, that gooey\n"
@@ -238,15 +238,15 @@ PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
 	.string "Ssh! Listen, I need to share a\n"
 	.string "secret with someone.\p"
 	.string "I think that this chunk of [Amber]\n"
-	.string "contains [Pokémon] DNA!\p"
+	.string "contains D★Frag DNA!\p"
 	.string "It would be a shattering scientific\n"
-	.string "breakthrough if [Pokémon] could be\l"
+	.string "breakthrough if D★Frag could be\l"
 	.string "resurrected from it.\p"
 	.string "But, my colleagues just ignore\n"
 	.string "what I have to say.\p"
 	.string "So, I have a favor to ask!\p"
 	.string "I want you to get this examined at\n"
-	.string "a [Pokémon Lab] somewhere.$"
+	.string "a D★Frag [Lab] somewhere.$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
 	.string "{PLAYER} received the [Old Amber]\n"
@@ -261,7 +261,7 @@ PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
 
 PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
 	.string "We have two fossils of rare,\n"
-	.string "prehistoric [Pokémon] on exhibit.$"
+	.string "prehistoric D★Frag on exhibit.$"
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
 	.string "There is a beautiful piece of\n"
@@ -269,8 +269,8 @@ PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
 
 PewterCity_Museum_1F_Text_AerodactylFossil::
 	.string "[Aerodactyl] Fossil\n"
-	.string "A primitive and rare [Pokémon].$"
+	.string "A primitive and rare D★Frag.$"
 
 PewterCity_Museum_1F_Text_KabutopsFossil::
 	.string "[Kabutops] Fossil\n"
-	.string "A primitive and rare [Pokémon].$"
+	.string "A primitive and rare D★Frag.$"

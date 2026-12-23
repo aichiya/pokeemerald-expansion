@@ -1,34 +1,34 @@
 gBirchDexRatingText_AreYouCurious::
 	.string "[Prof. Birch]: Ah, {PLAYER}{KUN}!\p"
 	.string "Are you curious about how your\n"
-	.string "[Pokédex] is coming along?$"
+	.string "NCꕤPDA is coming along?$"
 
 gBirchDexRatingText_Cancel::
 	.string "Hm? Oh, you haven't caught enough\n"
-	.string "[Pokémon] to make it worthwhile.$"
+	.string "D★Frag to make it worthwhile.$"
 
 gBirchDexRatingText_SoYouveSeenAndCaught::
 	.string "Hmhm…\p"
-	.string "So, you've seen {STR_VAR_1} [Pokémon],\n"
-	.string "and you've caught {STR_VAR_2} [Pokémon]…$"
+	.string "So, you've seen {STR_VAR_1} D★Frag,\n"
+	.string "and you've caught {STR_VAR_2} D★Frag…$"
 
 gBirchDexRatingText_LessThan10::
 	.string "Go into grassy areas more and look\n"
-	.string "for [Pokémon] more carefully.$"
+	.string "for D★Frag more carefully.$"
 
 gBirchDexRatingText_LessThan20::
 	.string "I guess you're getting the hang\n"
 	.string "of it. But, it gets harder from here.$"
 
 gBirchDexRatingText_LessThan30::
-	.string "Some [Pokémon] only appear in\n"
+	.string "Some D★Frag only appear in\n"
 	.string "certain areas.\l"
 	.string "You must be persistent.$"
 
 gBirchDexRatingText_LessThan40::
 	.string "Well, it could use more quantity,\n"
 	.string "but this is looking more like\l"
-	.string "a [Pokédex] now.$"
+	.string "a NCꕤPDA now.$"
 
 gBirchDexRatingText_LessThan50::
 	.string "This is coming along pretty good.\n"
@@ -36,15 +36,15 @@ gBirchDexRatingText_LessThan50::
 
 gBirchDexRatingText_LessThan60::
 	.string "Are you using any [Rods]?\n"
-	.string "There are many [Pokémon] in the sea.$"
+	.string "There are many D★Frag in the sea.$"
 
 gBirchDexRatingText_LessThan70::
-	.string "Instead of just catching [Pokémon],\n"
+	.string "Instead of just catching D★Frag,\n"
 	.string "how about making them evolve, too?$"
 
 gBirchDexRatingText_LessThan80::
 	.string "This is going to be a fantastic\n"
-	.string "[Pokédex].\l"
+	.string "NCꕤPDA.\l"
 	.string "That's the feeling I'm getting.$"
 
 gBirchDexRatingText_LessThan90::
@@ -53,85 +53,85 @@ gBirchDexRatingText_LessThan90::
 
 gBirchDexRatingText_LessThan100::
 	.string "Have you visited the [Safari Zone]?\p"
-	.string "I hear there are some [Pokémon] that\n"
+	.string "I hear there are some D★Frag that\n"
 	.string "can only be caught there.$"
 
 gBirchDexRatingText_LessThan110::
 	.string "You've finally reached\n"
 	.string "the 100-kind mark.\p"
-	.string "This is an impressive [Pokédex]!$"
+	.string "This is an impressive NCꕤPDA!$"
 
 gBirchDexRatingText_LessThan120::
-	.string "There might be [Pokémon] that can be\n"
+	.string "There might be D★Frag that can be\n"
 	.string "found using [Rock Smash].$"
 
 gBirchDexRatingText_LessThan130::
-	.string "You should get some more [Pokémon]\n"
+	.string "You should get some more D★Frag\n"
 	.string "by trading with others.$"
 
 gBirchDexRatingText_LessThan140::
-	.string "I've heard of [Pokémon] that evolve\n"
+	.string "I've heard of D★Frag that evolve\n"
 	.string "when they come to fully love their\l"
 	.string "[Trainers].$"
 
 gBirchDexRatingText_LessThan150::
 	.string "I had no idea that there were so\n"
-	.string "many [Pokémon] species in the [Hoenn]\l"
+	.string "many D★Frag species in the [Hoenn]\l"
 	.string "region.$"
 
 gBirchDexRatingText_LessThan160::
-	.string "On occasion, some [Pokémon] appear\n"
+	.string "On occasion, some D★Frag appear\n"
 	.string "in large numbers like outbreaks.\p"
 	.string "Don't miss opportunities like\n"
 	.string "those.$"
 
 gBirchDexRatingText_LessThan170::
 	.string "One can get a very good idea about\n"
-	.string "the [Pokémon] of the [Hoenn] region\l"
-	.string "by looking through your [Pokédex].$"
+	.string "the D★Frag of the [Hoenn] region\l"
+	.string "by looking through your NCꕤPDA.$"
 
 gBirchDexRatingText_LessThan180::
 	.string "I would say you already qualify as\n"
-	.string "a [Pokémon Professor], and a good\l"
+	.string "a D★Frag [Professor], and a good\l"
 	.string "one, too!$"
 
 gBirchDexRatingText_LessThan190::
-	.string "With a [Pokédex] this complete,\n"
+	.string "With a NCꕤPDA this complete,\n"
 	.string "you're a real professional at this!$"
 
 gBirchDexRatingText_LessThan200::
 	.string "You're very close to completing\n"
-	.string "this [Pokédex].\l"
+	.string "this NCꕤPDA.\l"
 	.string "I can feel it in my bones!$"
 
 gBirchDexRatingText_DexCompleted::
 	.string "Congratulations!\n"
-	.string "Your [Pokédex] is complete!$"
+	.string "Your NCꕤPDA is complete!$"
 
 gBirchDexRatingText_OnANationwideBasis::
 	.string "Hmhm…\n"
 	.string "On a nationwide basis…\p"
-	.string "You've seen {STR_VAR_1} [Pokémon],\n"
-	.string "and you've caught {STR_VAR_2} [Pokémon]…$"
+	.string "You've seen {STR_VAR_1} D★Frag,\n"
+	.string "and you've caught {STR_VAR_2} D★Frag…$"
 
 @ FRLG
 
 PokedexRating_Text_HowIsPokedexComingAlong::
 	.string "[Oak]: Good to see you!\n"
-	.string "How is your [Pokédex] coming along?\p"
+	.string "How is your NCꕤPDA coming along?\p"
 	.string "Here, let me take a look.$"
 
 PokedexRating_Text_SeenXOwnedY::
 	.string "The amount of progress you've made\n"
-	.string "on your [Pokédex] is:\p"
-	.string "{STR_VAR_1} [Pokémon] seen and\n"
-	.string "{STR_VAR_2} [Pokémon] owned.\p"
+	.string "on your NCꕤPDA is:\p"
+	.string "{STR_VAR_1} D★Frag seen and\n"
+	.string "{STR_VAR_2} D★Frag owned.\p"
 	.string "{FONT_NORMAL}[Prof. Oak]'s rating:$"
 
 PokedexRating_Text_LessThan10::
 	.string "You still have lots to do.\p"
 	.string "Go into every patch of grass you\n"
-	.string "see and look for [Pokémon]!$"
+	.string "see and look for D★Frag!$"
 
 PokedexRating_Text_LessThan20::
 	.string "It looks as if you're getting on\n"
@@ -140,10 +140,10 @@ PokedexRating_Text_LessThan20::
 	.string "HM. Make sure you go get it!$"
 
 PokedexRating_Text_LessThan30::
-	.string "Your [Pokédex] could use a bit more\n"
+	.string "Your NCꕤPDA could use a bit more\n"
 	.string "volume still!\p"
 	.string "Try to catch other species of\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 PokedexRating_Text_LessThan40::
 	.string "Good, it's apparent that you're\n"
@@ -152,7 +152,7 @@ PokedexRating_Text_LessThan40::
 	.string "[Dowsing Machine]. Be sure to collect it!$"
 
 PokedexRating_Text_LessThan50::
-	.string "Your [Pokédex] is coming along quite\n"
+	.string "Your NCꕤPDA is coming along quite\n"
 	.string "well!\p"
 	.string "I've given one of my [Aides] an\n"
 	.string "[Amulet Coin]. Be sure to get it!$"
@@ -165,12 +165,12 @@ PokedexRating_Text_LessThan60::
 
 PokedexRating_Text_LessThan70::
 	.string "Hoho! This is turning into quite the\n"
-	.string "respectable [Pokédex]!$"
+	.string "respectable NCꕤPDA!$"
 
 PokedexRating_Text_LessThan80::
 	.string "Very good!\p"
 	.string "I think you'll collect even more\n"
-	.string "[Pokémon] by going fishing!$"
+	.string "D★Frag by going fishing!$"
 
 PokedexRating_Text_LessThan90::
 	.string "Wonderful! Let me guess… You\n"
@@ -186,7 +186,7 @@ PokedexRating_Text_LessThan110::
 
 PokedexRating_Text_LessThan120::
 	.string "You even have the evolved forms\n"
-	.string "of [Pokémon]! Super!$"
+	.string "of D★Frag! Super!$"
 
 PokedexRating_Text_LessThan130::
 	.string "Excellent! Trade with friends to\n"
@@ -198,25 +198,25 @@ PokedexRating_Text_LessThan140::
 
 PokedexRating_Text_LessThan150::
 	.string "I have nothing left to say!\n"
-	.string "You're the [Pokémon Professor] now!$"
+	.string "You're the D★Frag [Professor] now!$"
 
 PokedexRating_Text_Complete::
-	.string "Your [Pokédex] is entirely complete!\n"
+	.string "Your NCꕤPDA is entirely complete!\n"
 	.string "Congratulations!!$"
 
 PokedexRating_Text_NationalDexSeenXOwnedY::
-	.string "And your [National Pokédex] is:\p"
-	.string "{STR_VAR_1} [Pokémon] seen and\n"
-	.string "{STR_VAR_2} [Pokémon] owned.$"
+	.string "And your [National] NCꕤPDA is:\p"
+	.string "{STR_VAR_1} D★Frag seen and\n"
+	.string "{STR_VAR_2} D★Frag owned.$"
 
 PokedexRating_Text_LookForwardToFilledNationalDex::
 	.string "I'll be looking forward to seeing\n"
-	.string "you fill the [National Pokédex]!$"
+	.string "you fill the [National] NCꕤPDA!$"
 
 PokedexRating_Text_YouveCompletedDex::
 	.string "Finally…\p"
 	.string "You've finally completed the\n"
-	.string "[Pokédex]!\p"
+	.string "NCꕤPDA!\p"
 	.string "It's magnificent!\n"
 	.string "Truly, this is a fantastic feat!$"
 
@@ -230,7 +230,7 @@ PokedexRating_Text_ThankYouMadeDreamReality::
 
 PokedexRating_Text_LoveSeeingYourPokedex::
 	.string "[Oak]: Ah, welcome!\p"
-	.string "Tell me, how is your [Pokédex]\n"
+	.string "Tell me, how is your NCꕤPDA\n"
 	.string "coming along?\p"
 	.string "Wahaha!\p"
 	.string "Actually, I know how it is, but I\n"

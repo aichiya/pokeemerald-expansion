@@ -172,7 +172,7 @@ BerryBlender_Text_LookGoodAtBlendingJoinUs:
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
 	.string "I'm going to make delicious {POKEBLOCK}[s]\n"
-	.string "and make my [Pokémon] cuter.$"
+	.string "and make my D★Frag cuter.$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
 	.string "{POKEBLOCK}[s] will be made with your friends \n"

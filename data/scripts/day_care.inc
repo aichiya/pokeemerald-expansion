@@ -268,17 +268,17 @@ EventScript_EggHatch::
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
 	.string "I'm the [Day-Care Man].\p"
 	.string "I help take care of the precious\n"
-	.string "[Pokémon] of [Trainers].\p"
-	.string "If you'd like me to raise your [Pokémon],\n"
+	.string "D★Frag of [Trainers].\p"
+	.string "If you'd like me to raise your D★Frag,\n"
 	.string "have a word with my wife.$"
 
 Route117_Text_DoYouWantEgg:
 	.string "Ah, it's you!\p"
-	.string "We were raising your [Pokémon],\n"
+	.string "We were raising your D★Frag,\n"
 	.string "and my goodness, were we surprised!\p"
-	.string "Your [Pokémon] had an [Egg]!\p"
+	.string "Your D★Frag had an [Egg]!\p"
 	.string "We don't know how it got there,\n"
-	.string "but your [Pokémon] had it.\p"
+	.string "but your D★Frag had it.\p"
 	.string "You do want it, yes?$"
 
 Route117_Text_YourMonIsDoingFine:
@@ -309,7 +309,7 @@ Route117_Text_FriendlyWithOtherTrainersMon:
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "If you want to pick up your [Pokémon],\n"
+	.string "If you want to pick up your D★Frag,\n"
 	.string "have a word with my wife.$"
 
 Route117_Text_YourMonsAreDoingFine:
@@ -322,11 +322,11 @@ Route117_Text_IWillKeepDoYouWantIt:
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
 	.string "I'm the [Day-Care Lady].\p"
-	.string "We can raise [Pokémon] for you.\p"
+	.string "We can raise D★Frag for you.\p"
 	.string "Would you like us to raise one?$"
 
 Route117_PokemonDayCare_Text_WhichMonShouldWeRaise:
-	.string "Which [Pokémon] should we raise for\n"
+	.string "Which D★Frag should we raise for\n"
 	.string "you?$"
 
 Route117_PokemonDayCare_Text_WellRaiseYourMon:
@@ -335,7 +335,7 @@ Route117_PokemonDayCare_Text_WellRaiseYourMon:
 	.string "Come back for it later.$"
 
 Route117_PokemonDayCare_Text_WeCanRaiseOneMore:
-	.string "We can raise two of your [Pokémon].\n"
+	.string "We can raise two of your D★Frag.\n"
 	.string "Would you like us to raise one more?$"
 
 Route117_PokemonDayCare_Text_HusbandWasLookingForYou:
@@ -358,19 +358,19 @@ Route117_PokemonDayCare_Text_ComeAgain:
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
 	.string "Ah, it's you! Good to see you.\n"
-	.string "Your [Pokémon] can only be doing good!$"
+	.string "Your D★Frag can only be doing good!$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
 	.string "By level, your {STR_VAR_1} has\n"
 	.string "grown by {STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_YourTeamIsFull:
-	.string "Your [Pokémon] team is full.\n"
+	.string "Your D★Frag team is full.\n"
 	.string "Make room, then come see me.$"
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "Which [Pokémon] will you take back?$"
+	.string "Which D★Frag will you take back?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
 	.string "If you want your {STR_VAR_1} back,\n"
@@ -378,7 +378,7 @@ Route117_PokemonDayCare_Text_ItWillCostX:
 
 Route117_PokemonDayCare_Text_HeresYourMon:
 	.string "Perfect!\n"
-	.string "Here's your [Pokémon].$"
+	.string "Here's your D★Frag.$"
 
 Route117_PokemonDayCare_Text_TookBackMon:
 	.string "{PLAYER} took back {STR_VAR_1} from\n"
@@ -386,14 +386,14 @@ Route117_PokemonDayCare_Text_TookBackMon:
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
 	.string "Oh? But you have just one\n"
-	.string "[Pokémon].\p"
+	.string "D★Frag.\p"
 	.string "Come back another time.$"
 
 Route117_PokemonDayCare_Text_TakeYourMonBack:
-	.string "Will you take your [Pokémon] back?$"
+	.string "Will you take your D★Frag back?$"
 
 Route117_PokemonDayCare_Text_WhatWillYouBattleWith:
-	.string "If you leave me that [Pokémon],\n"
+	.string "If you leave me that D★Frag,\n"
 	.string "what will you battle with?\p"
 	.string "Come back another time.$"
 
@@ -403,7 +403,7 @@ Text_EggHatchHuh:
 Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne:
 	.string "Huh?\n"
 	.string "Now, now.\p"
-	.string "If you leave that [Pokémon] with\n"
+	.string "If you leave that D★Frag with\n"
 	.string "me, you'll be left with just one.\p"
 	.string "You will be better off if you catch\n"
 	.string "some more, I dare say.$"

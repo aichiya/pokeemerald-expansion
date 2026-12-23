@@ -128,9 +128,9 @@ EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
 
 EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
 	.string "You haven't obtained all the [Badges].\p"
-	.string "If you're bound for the [Pokémon]\n"
+	.string "If you're bound for the D★Frag\n"
 	.string "[League], you must return with them.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
 	.string "[Trainer]! Believe in yourself and your\n"
-	.string "[Pokémon], and go forth!$"
+	.string "D★Frag, and go forth!$"

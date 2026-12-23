@@ -29,18 +29,18 @@ RustboroCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 RustboroCity_PokemonCenter_1F_Text_PokemonHavePersonalities:
-	.string "My [Pokémon] has a [Naive] nature, and my\n"
+	.string "My D★Frag has a [Naive] nature, and my\n"
 	.string "friend's has a [Jolly] nature.\p"
-	.string "It's fascinating how [Pokémon] have\n"
+	.string "It's fascinating how D★Frag have\n"
 	.string "personalities!$"
 
 RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon:
 	.string "Just like people, there are male and\n"
-	.string "female [Pokémon].\p"
+	.string "female D★Frag.\p"
 	.string "But no one seems to have any idea how\n"
 	.string "they're different.$"
 
 RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor:
 	.string "The man next door gave me an HM!\p"
-	.string "I used it to teach my [Pokémon] how to\n"
+	.string "I used it to teach my D★Frag how to\n"
 	.string "[Cut] down skinny trees.$"

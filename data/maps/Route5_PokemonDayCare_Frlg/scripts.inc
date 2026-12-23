@@ -6,13 +6,13 @@ Route5_PokemonDayCare_Frlg_MapScripts::
 Route5_PokemonDayCare_Text_WantMeToRaiseMon::
 	.string "I run the [Day-Care] service.\p"
 	.string "Would you like me to raise one of\n"
-	.string "your [Pokémon]?$"
+	.string "your D★Frag?$"
 
 Route5_PokemonDayCare_Text_ComeAgain::
 	.string "Come again.$"
 
 Route5_PokemonDayCare_Text_WhichMonShouldIRaise::
-	.string "Which [Pokémon] should I raise?$"
+	.string "Which D★Frag should I raise?$"
 
 Route5_PokemonDayCare_Text_ComeAnytimeYouLike::
 	.string "Fine.\n"
@@ -32,22 +32,22 @@ Route5_PokemonDayCare_Text_MonNeedsToSpendMoreTime::
 
 Route5_PokemonDayCare_Text_OweMeXForMonsReturn::
 	.string "You owe me ¥{STR_VAR_2} for the return\n"
-	.string "of this [Pokémon].$"
+	.string "of this D★Frag.$"
 
 Route5_PokemonDayCare_Text_ThankYouHeresMon::
 	.string "Thank you!\n"
-	.string "Here's your [Pokémon].$"
+	.string "Here's your D★Frag.$"
 
 Route5_PokemonDayCare_Text_PlayerGotMonBack::
 	.string "{PLAYER} got {STR_VAR_1} back\n"
 	.string "from the [Day-Care Man].$"
 
 Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou::
-	.string "Oh? You only have one [Pokémon]\n"
+	.string "Oh? You only have one D★Frag\n"
 	.string "with you.$"
 
 Route5_PokemonDayCare_Text_WhatWillYouBattleWith::
-	.string "If you leave me that [Pokémon],\n"
+	.string "If you leave me that D★Frag,\n"
 	.string "what will you battle with?$"
 
 Route5_PokemonDayCare_Text_MonHasGrownByXLevels::
@@ -58,7 +58,7 @@ Route5_PokemonDayCare_Text_MonHasGrownByXLevels::
 	.string "Aren't I great?$"
 
 Route5_PokemonDayCare_Text_YouveGotNoRoomForIt::
-	.string "You can't take this [Pokémon] back\n"
+	.string "You can't take this D★Frag back\n"
 	.string "if you've got no room for it.$"
 
 Route5_PokemonDayCare_Text_DontHaveEnoughMoney::

@@ -563,7 +563,7 @@ Route111_Text_BattleOurFamily:
 	.string "Hello! I take it you're a traveler.\p"
 	.string "How's this? What do you say to taking\n"
 	.string "on our family of four in a series of\l"
-	.string "[Pokémon] battles?$"
+	.string "D★Frag battles?$"
 
 Route111_Text_IsThatSo:
 	.string "Is that so?\n"
@@ -621,10 +621,10 @@ Route111_Text_VickyPostBattle:
 	.string "visit with us awhile.$"
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
-	.string "If you don't raise your [Pokémon] some\n"
+	.string "If you don't raise your D★Frag some\n"
 	.string "more, it could be tough to keep winning\l"
 	.string "up through the ranks.\p"
-	.string "I've heard the [Pokémon League]'s\n"
+	.string "I've heard the D★Frag [League]'s\n"
 	.string "[Elite Four] are far stronger than\l"
 	.string "any [Gym Leader].$"
 
@@ -655,7 +655,7 @@ Route111_Text_OldLadysRestStopSign:
 
 Route111_Text_TrainerTipsSpAtkSpDef:
 	.string "[Trainer Tips]\p"
-	.string "One of the indicators of a [Pokémon]'s\n"
+	.string "One of the indicators of a D★Frag's\n"
 	.string "powerfulness is [Sp. Atk]. It stands for\l"
 	.string "“[Special Attack].”\p"
 	.string "Likewise, [Sp. Def] stands for “[Special]\n"

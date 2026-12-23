@@ -290,7 +290,7 @@ VermilionCity_Gym_Text_LtSurgeIntro::
 	.string "doing here?\p"
 	.string "You won't live long in combat!\n"
 	.string "Not with your puny power!\p"
-	.string "I tell you, kid, electric [Pokémon]\n"
+	.string "I tell you, kid, electric D★Frag\n"
 	.string "saved me during the war!\p"
 	.string "They zapped my enemies into\n"
 	.string "paralysis!\p"
@@ -300,12 +300,12 @@ VermilionCity_Gym_Text_LtSurgePostBattle::
 	.string "A little word of advice, kid!\p"
 	.string "Electricity is sure powerful!\p"
 	.string "But, it's useless against [Ground]-\n"
-	.string "type [Pokémon]!$"
+	.string "type D★Frag!$"
 
 VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis::
 	.string "The [Thunder Badge] cranks up your\n"
-	.string "[Pokémon]'s [Speed]!\p"
-	.string "It also lets your [Pokémon Fly]\n"
+	.string "D★Frag's [Speed]!\p"
+	.string "It also lets your D★Frag [Fly]\n"
 	.string "lightning-quick anytime, kid!\p"
 	.string "You're special, kid!\n"
 	.string "Take this!$"
@@ -316,7 +316,7 @@ VermilionCity_Gym_Text_ReceivedTM34FromLtSurge::
 
 VermilionCity_Gym_Text_ExplainTM34::
 	.string "TM34 contains [Shock Wave]!\p"
-	.string "Teach it to an [Electric Pokémon]!$"
+	.string "Teach it to an [Electric] D★Frag!$"
 
 VermilionCity_Gym_Text_MakeRoomInYourBag::
 	.string "Yo, kid, make room in your [Bag]!$"
@@ -376,8 +376,8 @@ VermilionCity_Gym_Text_GymGuyAdvice::
 	.string "People refer to him as the\n"
 	.string "Lightning American!\p"
 	.string "He's an expert on electric\n"
-	.string "[Pokémon].\p"
-	.string "[Bird]/[Water]-type [Pokémon] match\n"
+	.string "D★Frag.\p"
+	.string "[Bird]/[Water]-type D★Frag match\n"
 	.string "poorly against the [Electric] type.\p"
 	.string "Beware of paralysis, too.\p"
 	.string "[Lt. Surge] is very cautious.\p"

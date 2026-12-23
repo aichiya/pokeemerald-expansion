@@ -254,46 +254,46 @@ SlateportCity_PokemonFanClub_EventScript_Azumarill::
 
 SlateportCity_PokemonFanClub_Text_MeetChairman:
 	.string "Er-hem! I am the [Chairman] of the\n"
-	.string "[Pokémon Fan Club]!\p"
+	.string "D★Frag [Fan Club]!\p"
 	.string "Being the [Chairman], I am naturally\n"
 	.string "the most important!\p"
 	.string "No one can best me when it comes\n"
-	.string "to raising [Pokémon]. No one!\p"
+	.string "to raising D★Frag. No one!\p"
 	.string "Well, let me tell you about\n"
-	.string "[Pokémon Contests].\p"
+	.string "D★Frag [Contests].\p"
 	.string "They're events where one can show off\n"
-	.string "[Pokémon] for the world to see!\p"
+	.string "D★Frag for the world to see!\p"
 	.string "However, they're held in far-off towns,\n"
 	.string "so I cannot participate often enough.\p"
 	.string "That is why we gather here to show\n"
-	.string "off our [Pokémon], and have others\l"
+	.string "off our D★Frag, and have others\l"
 	.string "show us theirs.$"
 
 SlateportCity_PokemonFanClub_Text_LikeToSeeEnteredContestPokemon:
-	.string "The [Pokémon] of a [Trainer] who has\n"
-	.string "entered a [Pokémon Contest]…\l"
+	.string "The D★Frag of a [Trainer] who has\n"
+	.string "entered a D★Frag [Contest]…\l"
 	.string "That, I would like to see.$"
 
 SlateportCity_PokemonFanClub_Text_AllowMeToExamineYourPokemon:
 	.string "Er-hem! I see you've participated in\n"
-	.string "a [Pokémon Contest]!\p"
+	.string "a D★Frag [Contest]!\p"
 	.string "Please! Allow me to examine how you\n"
-	.string "have raised your [Pokémon].\p"
-	.string "It delights me no end to see [Pokémon]\n"
+	.string "have raised your D★Frag.\p"
+	.string "It delights me no end to see D★Frag\n"
 	.string "raised by other [Trainers].\p"
-	.string "The happy expressions of [Pokémon]\n"
+	.string "The happy expressions of D★Frag\n"
 	.string "raised with proper care…\p"
 	.string "The kindly eyes of the [Trainer] that\n"
-	.string "nurtured and raised the [Pokémon]…\p"
+	.string "nurtured and raised the D★Frag…\p"
 	.string "The very thought fills my heart to\n"
 	.string "overwhelming with joy.\p"
 	.string "Oh! I do beg your pardon!\n"
 	.string "Forgive me for prattling on so!\p"
 	.string "Please! Allow me to examine how much\n"
-	.string "your [Pokémon] has grown!$"
+	.string "your D★Frag has grown!$"
 
 SlateportCity_PokemonFanClub_Text_HowIsYourPokemonGrowing:
-	.string "How is your [Pokémon] growing?\n"
+	.string "How is your D★Frag growing?\n"
 	.string "Allow me to examine it.$"
 
 SlateportCity_PokemonFanClub_Text_HmHmISee:
@@ -304,13 +304,13 @@ SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
 	.string "Hmmm… It's not bad, but it's not\n"
 	.string "good, either…\p"
 	.string "You, the [Trainer], must put more\n"
-	.string "effort into raising this [Pokémon]!\p"
+	.string "effort into raising this D★Frag!\p"
 	.string "For instance, may I suggest that\n"
 	.string "you give it more {POKEBLOCK}S?$"
 
 SlateportCity_PokemonFanClub_Text_NoSpaceForReward:
 	.string "Oh, my…\p"
-	.string "Your [Pokémon] is growing quite well,\n"
+	.string "Your D★Frag is growing quite well,\n"
 	.string "so you deserve a reward.\p"
 	.string "Unfortunately, you have no space for\n"
 	.string "this in your [Bag].$"
@@ -323,60 +323,60 @@ SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis:
 	.string "it would grow even better! Indeed!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainRedScarf:
-	.string "Let a [Pokémon] hold that [Red Scarf].\p"
+	.string "Let a D★Frag hold that [Red Scarf].\p"
 	.string "Everyone will recognize the coolness\n"
-	.string "of that [Pokémon]!$"
+	.string "of that D★Frag!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainBlueScarf:
-	.string "Let a [Pokémon] hold that [Blue Scarf].\p"
+	.string "Let a D★Frag hold that [Blue Scarf].\p"
 	.string "Its beauty will be accentuated much\n"
 	.string "more than now!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainPinkScarf:
-	.string "Let a [Pokémon] hold that [Pink Scarf].\p"
+	.string "Let a D★Frag hold that [Pink Scarf].\p"
 	.string "It will draw out the cuteness of\n"
-	.string "the [Pokémon] some more!$"
+	.string "the D★Frag some more!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainGreenScarf:
-	.string "Let a [Pokémon] hold that [Green Scarf].\p"
+	.string "Let a D★Frag hold that [Green Scarf].\p"
 	.string "That will enhance the\n"
-	.string "smartness of [Pokémon]!$"
+	.string "smartness of D★Frag!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainYellowScarf:
-	.string "Let a [Pokémon] hold that [Yellow Scarf].\p"
-	.string "It will bolster your [Pokémon]'s\n"
+	.string "Let a D★Frag hold that [Yellow Scarf].\p"
+	.string "It will bolster your D★Frag's\n"
 	.string "toughness so much more!$"
 
 SlateportCity_PokemonFanClub_Text_NothingElseToGiveYou:
 	.string "I'm sorry, but I've nothing else to\n"
 	.string "give you! None at all!\p"
 	.string "After all, you're blessed with the gift\n"
-	.string "of raising [Pokémon] without resorting\l"
+	.string "of raising D★Frag without resorting\l"
 	.string "to any items!$"
 
 SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou:
-	.string "I love seeing [Pokémon] that love\n"
+	.string "I love seeing D★Frag that love\n"
 	.string "their [Trainers].\p"
-	.string "[Pokémon] are very sensitive to\n"
+	.string "D★Frag are very sensitive to\n"
 	.string "the feelings of their [Trainers].\p"
-	.string "If you treat your [Pokémon] with love\n"
+	.string "If you treat your D★Frag with love\n"
 	.string "and care, they'll love you back.\p"
-	.string "When your [Pokémon] grow to love you,\n"
+	.string "When your D★Frag grow to love you,\n"
 	.string "please come show me.$"
 
 SlateportCity_PokemonFanClub_Text_PokemonAdoresYou:
-	.string "Your [Pokémon] really adores you.\p"
+	.string "Your D★Frag really adores you.\p"
 	.string "For you, a most compassionate\n"
 	.string "[Trainer], a gift from the [Fan Club]!$"
 
 SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove:
-	.string "[Pokémon] are very sensitive to\n"
+	.string "D★Frag are very sensitive to\n"
 	.string "the feelings of their [Trainers].\p"
-	.string "If you treat your [Pokémon] with love\n"
+	.string "If you treat your D★Frag with love\n"
 	.string "and care, they'll love you back.$"
 
 SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
-	.string "If you keep letting a [Pokémon] faint\n"
+	.string "If you keep letting a D★Frag faint\n"
 	.string "in battle, it'll come to resent it.\p"
 	.string "Soon, it will become less trusting\n"
 	.string "of the [Trainer].\p"
@@ -384,7 +384,7 @@ SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
 	.string "like you very much.$"
 
 SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein:
-	.string "Do [Pokémon] enjoy having items used\n"
+	.string "Do D★Frag enjoy having items used\n"
 	.string "on them?\p"
 	.string "Mine acted really happy when I gave\n"
 	.string "it some [Protein].$"

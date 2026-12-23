@@ -93,25 +93,25 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	end
 
 PokemonLeague_LoreleisRoom_Text_Intro::
-	.string "Welcome to the [Pokémon League].\p"
+	.string "Welcome to the D★Frag [League].\p"
 	.string "I am [Lorelei] of the [Elite Four].\p"
 	.string "No one can best me when it comes\n"
-	.string "to icy [Pokémon].\p"
+	.string "to icy D★Frag.\p"
 	.string "Freezing moves are powerful.\p"
-	.string "Your [Pokémon] will be at my mercy\n"
+	.string "Your D★Frag will be at my mercy\n"
 	.string "when they are frozen solid.\p"
 	.string "Hahaha!\n"
 	.string "Are you ready?{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_RematchIntro::
-	.string "Welcome to the [Pokémon League].\p"
+	.string "Welcome to the D★Frag [League].\p"
 	.string "I, [Lorelei] of the [Elite Four],\n"
 	.string "have returned!\p"
 	.string "You know how it goes.\n"
 	.string "No one can best me when it comes\l"
-	.string "to icy [Pokémon].\p"
+	.string "to icy D★Frag.\p"
 	.string "Freezing moves are powerful.\p"
-	.string "Your [Pokémon] will be at my mercy\n"
+	.string "Your D★Frag will be at my mercy\n"
 	.string "when they are frozen solid.\p"
 	.string "Hahaha!\n"
 	.string "Are you ready?{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
@@ -123,4 +123,4 @@ PokemonLeague_LoreleisRoom_Text_PostBattle::
 	.string "You're better than I thought.\n"
 	.string "Go on ahead.\p"
 	.string "You only got a taste of the\n"
-	.string "[Pokémon League]'s power.$"
+	.string "D★Frag [League]'s power.$"

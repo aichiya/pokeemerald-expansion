@@ -66,7 +66,7 @@ SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
 	.string "technique if I weren't so ill…\p"
 	.string "I know! You can have this!\n"
 	.string "This [Hidden Machine]!\p"
-	.string "Teach [Cut] to your [Pokémon], and\n"
+	.string "Teach [Cut] to your D★Frag, and\n"
 	.string "you can see it [Cut] anytime!$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::

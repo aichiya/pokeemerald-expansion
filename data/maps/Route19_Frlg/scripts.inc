@@ -36,7 +36,7 @@ Route19_Text_MatthewDefeat::
 	.string "Belly flop!$"
 
 Route19_Text_MatthewPostBattle::
-	.string "I can beat even marine [Pokémon]\n"
+	.string "I can beat even marine D★Frag\n"
 	.string "at swimming.$"
 
 Route19_Text_DouglasIntro::
@@ -50,7 +50,7 @@ Route19_Text_DouglasPostBattle::
 	.string "yonder!$"
 
 Route19_Text_DavidIntro::
-	.string "I tried diving for [Pokémon], but it\n"
+	.string "I tried diving for D★Frag, but it\n"
 	.string "was a no-go.$"
 
 Route19_Text_DavidDefeat::
@@ -58,7 +58,7 @@ Route19_Text_DavidDefeat::
 
 Route19_Text_DavidPostBattle::
 	.string "I guess you have to fish for sea\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 Route19_Text_TonyIntro::
 	.string "I look at the sea to forget all\n"
@@ -115,7 +115,7 @@ Route19_Text_ConnieDefeat::
 	.string "I'm exhausted…$"
 
 Route19_Text_ConniePostBattle::
-	.string "If I were to ride a [Pokémon] on\n"
+	.string "If I were to ride a D★Frag on\n"
 	.string "the sea, I'd like a [Lapras].\p"
 	.string "[Lapras] is so big, I bet it\n"
 	.string "would keep me dry on water.$"
@@ -141,11 +141,11 @@ Route19_Text_LiaPostBattle::
 Route19_Text_LiaNotEnoughMons::
 	.string "[Lia]: I want to battle together\n"
 	.string "with my little brother.\p"
-	.string "Don't you have two [Pokémon]?$"
+	.string "Don't you have two D★Frag?$"
 
 Route19_Text_LucIntro::
 	.string "[Luc]: My big sis taught me how\n"
-	.string "to swim and train [Pokémon].$"
+	.string "to swim and train D★Frag.$"
 
 Route19_Text_LucDefeat::
 	.string "[Luc]: Oh, wow!\n"
@@ -158,4 +158,4 @@ Route19_Text_LucPostBattle::
 Route19_Text_LucNotEnoughMons::
 	.string "[Luc]: I don't want to if I can't\n"
 	.string "battle you with my big sis.\p"
-	.string "Don't you have two [Pokémon]?$"
+	.string "Don't you have two D★Frag?$"

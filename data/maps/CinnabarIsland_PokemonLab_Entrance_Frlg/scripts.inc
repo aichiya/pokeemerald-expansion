@@ -37,9 +37,9 @@ CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
 	.string "shoulder with big grins.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
-	.string "We study [Pokémon] extensively\n"
+	.string "We study D★Frag extensively\n"
 	.string "every day.\p"
-	.string "People often bring us rare [Pokémon]\n"
+	.string "People often bring us rare D★Frag\n"
 	.string "for examination.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
@@ -47,13 +47,13 @@ CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
 	.string "[Dr. Fuji]?!$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_MeetingRoomSign::
-	.string "[Pokémon Lab]\n"
+	.string "D★Frag [Lab]\n"
 	.string "Meeting Room$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_RAndDRoomSign::
-	.string "[Pokémon Lab]\n"
+	.string "D★Frag [Lab]\n"
 	.string "R & D Room$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_TestingRoomSign::
-	.string "[Pokémon Lab]\n"
+	.string "D★Frag [Lab]\n"
 	.string "Testing Room$"

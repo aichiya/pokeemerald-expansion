@@ -43,10 +43,10 @@ CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
 
 CeladonCity_DepartmentStore_4F_Text_CanRunAwayWithPokeDoll::
 	.string "I heard something useful.\p"
-	.string "If a wild [Pokémon] appears, you can\n"
+	.string "If a wild D★Frag appears, you can\n"
 	.string "distract it with a [Poké Doll].\p"
 	.string "You can run away while the wild\n"
-	.string "[Pokémon] is distracted.$"
+	.string "D★Frag is distracted.$"
 
 CeladonCity_DepartmentStore_4F_Text_FloorSign::
 	.string "Express yourself with gifts!\n"

@@ -25,9 +25,9 @@ FuchsiaCity_SafariZone_Office_Text_NicknamedWardenSlowpoke::
 
 FuchsiaCity_SafariZone_Office_Text_WardenIsVeryKnowledgeable::
 	.string "[Warden Slowpoke] is very\n"
-	.string "knowledgeable about [Pokémon].\p"
+	.string "knowledgeable about D★Frag.\p"
 	.string "He even has some fossils of rare,\n"
-	.string "extinct [Pokémon].$"
+	.string "extinct D★Frag.$"
 
 FuchsiaCity_SafariZone_Office_Text_CouldntUnderstandWarden::
 	.string "[Warden Slowpoke] came in, but\n"

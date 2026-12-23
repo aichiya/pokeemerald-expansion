@@ -3,17 +3,17 @@
 DayCare_Text_ImDaycareManSpeakToMyWife::
 	.string "I'm the [Day-Care Man].\p"
 	.string "I help take care of the precious\n"
-	.string "[Pokémon] of [Trainers].\p"
+	.string "D★Frag of [Trainers].\p"
 	.string "If you'd like me to raise your\n"
-	.string "[Pokémon], have a word with my wife.$"
+	.string "D★Frag, have a word with my wife.$"
 
 DayCare_Text_DoYouWantEgg::
 	.string "Ah, it's you!\p"
-	.string "We were raising your [Pokémon], and\n"
+	.string "We were raising your D★Frag, and\n"
 	.string "my goodness, were we surprised!\p"
-	.string "Your [Pokémon] had an [Egg]!\p"
+	.string "Your D★Frag had an [Egg]!\p"
 	.string "We don't know how it got there,\n"
-	.string "but your [Pokémon] had it.\p"
+	.string "but your D★Frag had it.\p"
 	.string "You do want it, yes?$"
 
 DayCare_Text_YourMonIsDoingFine::
@@ -49,11 +49,11 @@ DayCare_Text_IWillKeepDoYouWantIt::
 
 DayCare_Text_WouldYouLikeUsToRaiseMon::
 	.string "I'm the [Day-Care Lady].\p"
-	.string "We can raise [Pokémon] for you.\p"
+	.string "We can raise D★Frag for you.\p"
 	.string "Would you like us to raise one?$"
 
 DayCare_Text_WhichMonShouldWeRaise::
-	.string "Which [Pokémon] should we raise for\n"
+	.string "Which D★Frag should we raise for\n"
 	.string "you?$"
 
 DayCare_Text_WellRaiseYourMon::
@@ -62,9 +62,9 @@ DayCare_Text_WellRaiseYourMon::
 	.string "Come back for it later.$"
 
 DayCare_Text_WeCanRaiseOneMore::
-	.string "We can raise two of your [Pokémon].\p"
+	.string "We can raise two of your D★Frag.\p"
 	.string "Would you like us to raise one\n"
-	.string "more [Pokémon] for you?$"
+	.string "more D★Frag for you?$"
 
 DayCare_Text_HusbandWasLookingForYou::
 	.string "My husband was looking for you.$"
@@ -87,7 +87,7 @@ DayCare_Text_ComeAgain::
 DayCare_Text_GoodToSeeYou::
 	.string "Ah, it's you!\n"
 	.string "Good to see you.\p"
-	.string "Your [Pokémon] can only be doing\n"
+	.string "Your D★Frag can only be doing\n"
 	.string "good!$"
 
 DayCare_Text_YourMonHasGrownXLevels::
@@ -95,7 +95,7 @@ DayCare_Text_YourMonHasGrownXLevels::
 	.string "grown by {STR_VAR_2}.$"
 
 DayCare_Text_YourPartyIsFull::
-	.string "Your [Pokémon] party is full.\n"
+	.string "Your D★Frag party is full.\n"
 	.string "Make room, then come see me.$"
 
 DayCare_Text_TakeBackWhichMon::
@@ -107,7 +107,7 @@ DayCare_Text_ItWillCostX::
 
 DayCare_Text_HeresYourMon::
 	.string "Perfect!\n"
-	.string "Here's your [Pokémon].$"
+	.string "Here's your D★Frag.$"
 
 DayCare_Text_TookBackMon::
 	.string "{PLAYER} took back {STR_VAR_1} from\n"
@@ -115,14 +115,14 @@ DayCare_Text_TookBackMon::
 
 DayCare_Text_YouHaveJustOneMon::
 	.string "Oh? But you have just one\n"
-	.string "[Pokémon].\p"
+	.string "D★Frag.\p"
 	.string "Come back another time.$"
 
 DayCare_Text_TakeYourMonBack::
-	.string "Will you take your [Pokémon] back?$"
+	.string "Will you take your D★Frag back?$"
 
 DayCare_Text_WhatWillYouBattleWith::
-	.string "If you leave me that [Pokémon],\n"
+	.string "If you leave me that D★Frag,\n"
 	.string "what will you battle with?\p"
 	.string "Come back another time.$"
 

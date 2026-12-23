@@ -165,7 +165,7 @@ CeladonCity_Text_DeptStoreSign::
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
 	.string "[Trainer Tips]\p"
-	.string "[Guard Spec.] protects [Pokémon]\n"
+	.string "[Guard Spec.] protects D★Frag\n"
 	.string "from status-reduction moves during\l"
 	.string "battle.\p"
 	.string "Get your items at the\n"
@@ -202,7 +202,7 @@ Text_SoftboiledDeclined::
 	.string "I hope we can chat again.$"
 
 Text_SoftboiledWhichMon::
-	.string "So, who's the [Pokémon] that gets\n"
+	.string "So, who's the D★Frag that gets\n"
 	.string "the chance to learn [Soft-Boiled]?$"
 
 Text_SoftboiledTaught::

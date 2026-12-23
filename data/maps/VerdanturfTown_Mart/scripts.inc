@@ -39,7 +39,7 @@ VerdanturfTown_Mart_EventScript_Lass::
 	end
 
 VerdanturfTown_Mart_Text_XSpecialIsCrucial:
-	.string "For any [Pokémon] match, [X Sp. Atk]\n"
+	.string "For any D★Frag match, [X Sp. Atk]\n"
 	.string "is crucial.\p"
 	.string "It jacks up the power of some moves\n"
 	.string "even though it's only for one battle.$"
@@ -52,6 +52,6 @@ VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
 	.string "The [Nest Ball] works better on\n"
-	.string "weakened [Pokémon].\p"
+	.string "weakened D★Frag.\p"
 	.string "[Verdanturf] is the only place you can\n"
 	.string "buy it.$"

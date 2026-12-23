@@ -7,24 +7,24 @@ Route14_EventScript_RouteSign::
 
 Route14_Text_CarterIntro::
 	.string "You need to use TMs to teach good\n"
-	.string "moves to [Pokémon].$"
+	.string "moves to D★Frag.$"
 
 Route14_Text_CarterDefeat::
 	.string "Not good enough quite yet.$"
 
 Route14_Text_CarterPostBattle::
-	.string "You have some HMs, right? [Pokémon]\n"
+	.string "You have some HMs, right? D★Frag\n"
 	.string "can't forget those moves easily.$"
 
 Route14_Text_MitchIntro::
-	.string "My bird [Pokémon] should be ready\n"
+	.string "My bird D★Frag should be ready\n"
 	.string "for battle.$"
 
 Route14_Text_MitchDefeat::
 	.string "Not ready yet!$"
 
 Route14_Text_MitchPostBattle::
-	.string "My bird [Pokémon] need to learn\n"
+	.string "My bird D★Frag need to learn\n"
 	.string "better moves.$"
 
 Route14_Text_BeckIntro::
@@ -37,13 +37,13 @@ Route14_Text_BeckDefeat::
 	.string "Aww, bummer!$"
 
 Route14_Text_BeckPostBattle::
-	.string "Try teaching [Pokémon] a move that's\n"
+	.string "Try teaching D★Frag a move that's\n"
 	.string "the same type as it.\p"
 	.string "That apparently boosts the power\n"
 	.string "of the move.$"
 
 Route14_Text_MarlonIntro::
-	.string "Have you taught your bird [Pokémon]\n"
+	.string "Have you taught your bird D★Frag\n"
 	.string "how to [Fly]?\p"
 	.string "You'll be able to soar with it into\n"
 	.string "the sky!$"
@@ -52,7 +52,7 @@ Route14_Text_MarlonDefeat::
 	.string "Shot down in flames!$"
 
 Route14_Text_MarlonPostBattle::
-	.string "Bird [Pokémon] are my one true love.\n"
+	.string "Bird D★Frag are my one true love.\n"
 	.string "I don't want to raise anything else.$"
 
 Route14_Text_DonaldIntro::
@@ -65,7 +65,7 @@ Route14_Text_DonaldDefeat::
 
 Route14_Text_DonaldPostBattle::
 	.string "Well, the winged mirages are the\n"
-	.string "legendary bird [Pokémon].\p"
+	.string "legendary bird D★Frag.\p"
 	.string "There are three of them: [Articuno],\n"
 	.string "[Zapdos], and [Moltres].$"
 
@@ -101,7 +101,7 @@ Route14_Text_IsaacDefeat::
 	.string "You!?$"
 
 Route14_Text_IsaacPostBattle::
-	.string "Raising [Pokémon] is a drag, man.$"
+	.string "Raising D★Frag is a drag, man.$"
 
 Route14_Text_GeraldIntro::
 	.string "We ride out here because of the\n"
@@ -111,13 +111,13 @@ Route14_Text_GeraldDefeat::
 	.string "Wipeout!$"
 
 Route14_Text_GeraldPostBattle::
-	.string "It's cool you made your [Pokémon] so\n"
+	.string "It's cool you made your D★Frag so\n"
 	.string "strong.\p"
 	.string "Might is right!\n"
 	.string "And you know it!$"
 
 Route14_Text_MalikIntro::
-	.string "[Pokémon] battle?\n"
+	.string "D★Frag battle?\n"
 	.string "Cool! Rumble!$"
 
 Route14_Text_MalikDefeat::
@@ -144,7 +144,7 @@ Route14_Text_KiriPostBattle::
 
 Route14_Text_KiriNotEnoughMons::
 	.string "[Kiri]: We can battle if you have\n"
-	.string "two [Pokémon].$"
+	.string "two D★Frag.$"
 
 Route14_Text_JanIntro::
 	.string "[Jan]: [Kiri], here we go!\n"
@@ -160,4 +160,4 @@ Route14_Text_JanPostBattle::
 
 Route14_Text_JanNotEnoughMons::
 	.string "[Jan]: You want to battle?\n"
-	.string "You don't have enough [Pokémon].$"
+	.string "You don't have enough D★Frag.$"

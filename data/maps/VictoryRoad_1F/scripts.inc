@@ -126,7 +126,7 @@ VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
 	.string "{PLAYER}, losing to you that time\n"
 	.string "made me stronger!\p"
 	.string "But I'm not going to lose anymore!\p"
-	.string "I'm going to win! For the [Pokémon] who\n"
+	.string "I'm going to win! For the D★Frag who\n"
 	.string "gave me courage and strength!\p"
 	.string "Okay… Here I come!$"
 
@@ -153,7 +153,7 @@ VictoryRoad_1F_Text_WallyPostBattle:
 	.string "[Wally]: I couldn't beat you this time,\n"
 	.string "too… But one of these days, {PLAYER},\l"
 	.string "I'm going to catch up to you…\p"
-	.string "And challenge the [Pokémon League]!$"
+	.string "And challenge the D★Frag [League]!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
 	.string "I've made it this far a couple times,\n"
@@ -202,7 +202,7 @@ VictoryRoad_1F_Text_QuincyDefeat:
 VictoryRoad_1F_Text_QuincyPostBattle:
 	.string "Getting through here safely--that's\n"
 	.string "the final test for any [Trainer] aiming\l"
-	.string "to become the [Pokémon Champion].\p"
+	.string "to become the D★Frag [Champion].\p"
 	.string "That's why it's called the [Victory]\n"
 	.string "[Road].$"
 

@@ -119,11 +119,11 @@ SaffronCity_Gym_Text_SabrinaPostBattle::
 	.string "People just don't realize it.$"
 
 SaffronCity_Gym_Text_ExplainMarshBadgeTakeThis::
-	.string "The [Marsh Badge] makes [Pokémon] up\n"
+	.string "The [Marsh Badge] makes D★Frag up\n"
 	.string "to Lv. 70 obey you.\p"
-	.string "Stronger [Pokémon] will become wild,\n"
+	.string "Stronger D★Frag will become wild,\n"
 	.string "ignoring your orders in battle.\p"
-	.string "Just don't raise your [Pokémon] too\n"
+	.string "Just don't raise your D★Frag too\n"
 	.string "much to avoid that problem.\p"
 	.string "Wait, please take this TM with you.$"
 
@@ -133,7 +133,7 @@ SaffronCity_Gym_Text_ReceivedTM04FromSabrina::
 
 SaffronCity_Gym_Text_ExplainTM04::
 	.string "TM04 is [Calm Mind].\p"
-	.string "It makes the [Pokémon] concentrate\n"
+	.string "It makes the D★Frag concentrate\n"
 	.string "to raise both [Sp. Atk] and [Sp. Def].$"
 
 SaffronCity_Gym_Text_BagFullOfOtherItems::
@@ -159,13 +159,13 @@ SaffronCity_Gym_Text_JohanDefeat::
 	.string "I never foresaw this!$"
 
 SaffronCity_Gym_Text_JohanPostBattle::
-	.string "[Psychic Pokémon] fear only ghosts\n"
+	.string "[Psychic] D★Frag fear only ghosts\n"
 	.string "and bugs!$"
 
 SaffronCity_Gym_Text_StacyIntro::
-	.string "[Pokémon] take on the appearance of\n"
+	.string "D★Frag take on the appearance of\n"
 	.string "their [Trainers].\p"
-	.string "Your [Pokémon] must be tough, then!$"
+	.string "Your D★Frag must be tough, then!$"
 
 SaffronCity_Gym_Text_StacyDefeat::
 	.string "I knew it!$"
@@ -173,12 +173,12 @@ SaffronCity_Gym_Text_StacyDefeat::
 SaffronCity_Gym_Text_StacyPostBattle::
 	.string "I have much to learn still…\p"
 	.string "I must master [Psychic] and teach it\n"
-	.string "to my [Pokémon]…$"
+	.string "to my D★Frag…$"
 
 SaffronCity_Gym_Text_TyronIntro::
 	.string "You understand, don't you?\p"
 	.string "That power alone isn't enough to\n"
-	.string "win in the world of [Pokémon]?$"
+	.string "win in the world of D★Frag?$"
 
 SaffronCity_Gym_Text_TyronDefeat::
 	.string "I don't believe this!$"
@@ -188,7 +188,7 @@ SaffronCity_Gym_Text_TyronPostBattle::
 	.string "[Master] next door.$"
 
 SaffronCity_Gym_Text_TashaIntro::
-	.string "You and I, our [Pokémon] shall\n"
+	.string "You and I, our D★Frag shall\n"
 	.string "battle!$"
 
 SaffronCity_Gym_Text_TashaDefeat::
@@ -208,7 +208,7 @@ SaffronCity_Gym_Text_CameronDefeat::
 	.string "Down and out!$"
 
 SaffronCity_Gym_Text_CameronPostBattle::
-	.string "There used to be two [Pokémon Gyms]\n"
+	.string "There used to be two D★Frag [Gyms]\n"
 	.string "in [Saffron].\p"
 	.string "The [Fighting Dojo] next door lost\n"
 	.string "its [Gym] status, though.\p"
@@ -231,10 +231,10 @@ SaffronCity_Gym_Text_PrestonPostBattle::
 SaffronCity_Gym_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Champ in the making!\p"
-	.string "[Sabrina]'s [Pokémon] use psychic\n"
+	.string "[Sabrina]'s D★Frag use psychic\n"
 	.string "power instead of force.\p"
-	.string "[Fighting Pokémon] are especially\n"
-	.string "weak against [Psychic Pokémon].\p"
+	.string "[Fighting] D★Frag are especially\n"
+	.string "weak against [Psychic] D★Frag.\p"
 	.string "They'll get destroyed before they\n"
 	.string "can even aim a punch!$"
 

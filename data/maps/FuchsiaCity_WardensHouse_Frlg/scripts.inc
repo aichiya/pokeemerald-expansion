@@ -105,7 +105,7 @@ FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
 	.string "[Warden]: Inside HM04 you'll find\n"
 	.string "[Strength].\p"
-	.string "It lets [Pokémon] move boulders when\n"
+	.string "It lets D★Frag move boulders when\n"
 	.string "you're outside of battle.\p"
 	.string "Oh yes, did you find the [Secret]\n"
 	.string "[House] in the [Safari Zone]?$"
@@ -116,9 +116,9 @@ FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
 	.string "いっぱいやんけ！$"
 
 FuchsiaCity_WardensHouse_Text_MonPhotosFossilsOnDisplay::
-	.string "[Pokémon] photos and fossils are on\n"
+	.string "D★Frag photos and fossils are on\n"
 	.string "display.$"
 
 FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::
-	.string "Old [Pokémon] merchandise is on\n"
+	.string "Old D★Frag merchandise is on\n"
 	.string "display.$"

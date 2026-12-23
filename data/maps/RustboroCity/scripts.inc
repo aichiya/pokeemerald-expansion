@@ -1024,7 +1024,7 @@ RustboroCity_Text_SneakyLookingManWentAroundCorner:
 	.string "looking guy went around the corner.$"
 
 RustboroCity_Text_HaveYouChallengedGym:
-	.string "Have you taken the [Pokémon Gym]\n"
+	.string "Have you taken the D★Frag [Gym]\n"
 	.string "challenge?\p"
 	.string "When you get that shiny [Gym Badge]\n"
 	.string "in hand, I guess [Trainers] begin to\l"
@@ -1032,21 +1032,21 @@ RustboroCity_Text_HaveYouChallengedGym:
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:
 	.string "Hey, that's [Rustboro]'s [Gym Badge]!\p"
-	.string "Out of all the [Pokémon Gym Badges],\n"
+	.string "Out of all the D★Frag [Gym Badges],\n"
 	.string "[Rustboro]'s is the coolest, I'd say.$"
 
 RustboroCity_Text_YoureNewAroundHere:
 	.string "Oh? Who might you be?\n"
 	.string "You're a new face around these parts.\p"
 	.string "Have you just transferred into the\n"
-	.string "[Pokémon Trainer's School]?$"
+	.string "D★Frag [Trainer's School]?$"
 
 RustboroCity_Text_GymLeaderIsntEasyWithFire:
 	.string "I challenged the [Gym Leader], but…\p"
 	.string "It's not going to be easy winning with\n"
-	.string "my [Fire]-type [Pokémon]…\p"
-	.string "[Fire]-type [Pokémon] don't match up\n"
-	.string "well against [Rock]-type [Pokémon]…$"
+	.string "my [Fire]-type D★Frag…\p"
+	.string "[Fire]-type D★Frag don't match up\n"
+	.string "well against [Rock]-type D★Frag…$"
 
 RustboroCity_Text_MrBrineyWalksInTheTunnel:
 	.string "The old sailor [Mr. Briney] lives in\n"
@@ -1063,26 +1063,26 @@ RustboroCity_Text_MrBrineyLovesPeeko:
 	.string "that [Peeko].$"
 
 RustboroCity_Text_WowYouHavePokemon:
-	.string "Wow, you have [Pokémon] with you, too.\p"
+	.string "Wow, you have D★Frag with you, too.\p"
 	.string "When I get bigger, I'm going to go\n"
-	.string "places with [Pokémon], too.$"
+	.string "places with D★Frag, too.$"
 
 RustboroCity_Text_CatchRarePokemonIfIGoToSchool:
-	.string "[Pokémon Trainer's School]!\p"
+	.string "D★Frag [Trainer's School]!\p"
 	.string "If I go to this school, will I be able\n"
-	.string "to catch rare [Pokémon] easily?$"
+	.string "to catch rare D★Frag easily?$"
 
 RustboroCity_Text_PokemonCanChangeLookFromExp:
-	.string "If a [Pokémon] gains experience in\n"
+	.string "If a D★Frag gains experience in\n"
 	.string "battles, it can sometimes change in\l"
 	.string "the way it looks.$"
 
 RustboroCity_Text_PokemonChangeShape:
-	.string "A [Pokémon] changes shape?\n"
+	.string "A D★Frag changes shape?\n"
 	.string "If one did that, I would be shocked!$"
 
 RustboroCity_Text_TradePokemonGrowFast:
-	.string "A [Pokémon] you get in a trade from\n"
+	.string "A D★Frag you get in a trade from\n"
 	.string "someone grows fast.\p"
 	.string "But if you don't have certain [Gym]\n"
 	.string "[Badges], it may not obey you…$"
@@ -1142,7 +1142,7 @@ RustboroCity_Text_MayPassedBrineyWantToBattle:
 	.string "[Mr. Briney] in [Petalburg Woods].\p"
 	.string "I guess he's on his way home to his\n"
 	.string "cottage by the sea.\p"
-	.string "How's your [Pokédex] coming along,\n"
+	.string "How's your NCꕤPDA coming along,\n"
 	.string "{PLAYER}{KUN}? Mine's looking pretty decent!\p"
 	.string "So…\n"
 	.string "How about a little battle?$"
@@ -1150,7 +1150,7 @@ RustboroCity_Text_MayPassedBrineyWantToBattle:
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
 	.string "[May]: Oh, what's the matter?\p"
 	.string "Haven't you caught or raised your\n"
-	.string "[Pokémon] very much?\p"
+	.string "D★Frag very much?\p"
 	.string "That's not very good for a [Trainer]!$"
 
 RustboroCity_Text_MayWantToBattle:
@@ -1189,7 +1189,7 @@ RustboroCity_Text_BrendanPassedBrineyWantToBattle:
 	.string "by [Mr. Briney] in [Petalburg Woods].\p"
 	.string "I bet he was on his way home to his\n"
 	.string "cottage by the sea.\p"
-	.string "{PLAYER}, how's your [Pokédex]?\n"
+	.string "{PLAYER}, how's your NCꕤPDA?\n"
 	.string "Have you filled in any pages yet?\p"
 	.string "Mine rules.\p"
 	.string "Want to have a battle to test how\n"
@@ -1197,7 +1197,7 @@ RustboroCity_Text_BrendanPassedBrineyWantToBattle:
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
 	.string "[Brendan]: What's the matter? Don't have\n"
-	.string "any confidence in your [Pokémon]?$"
+	.string "any confidence in your D★Frag?$"
 
 RustboroCity_Text_BrendanWantToBattle:
 	.string "[Brendan]: What's up?\n"
@@ -1246,9 +1246,9 @@ RustboroCity_Text_CitySign:
 	.string "nature and science.”$"
 
 RustboroCity_Text_TrainersSchoolSign:
-	.string "[Pokémon Trainer's School]\p"
+	.string "D★Frag [Trainer's School]\p"
 	.string "“We'll teach you anything about\n"
-	.string "[Pokémon]!”$"
+	.string "D★Frag!”$"
 
 RustboroCity_Text_CuttersHouse:
 	.string "[Cutter's House]$"
@@ -1284,7 +1284,7 @@ RustboroCity_Text_YouCanHave2On2Battle:
 	.string "You can have a 2-on-2 battle even\n"
 	.string "if you're not with another [Trainer].\p"
 	.string "If you catch the eyes of two [Trainers]\n"
-	.string "when you have two or more [Pokémon],\l"
+	.string "when you have two or more D★Frag,\l"
 	.string "they'll both challenge you.\p"
 	.string "Don't you think it'd be cool if you\n"
 	.string "could beat two [Trainers] by yourself?$"

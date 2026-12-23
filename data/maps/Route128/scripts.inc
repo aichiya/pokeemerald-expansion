@@ -273,7 +273,7 @@ Route128_Text_MaxieResposibilityFallsToArchieAndMe:
 
 Route128_Text_MaxieThisDefiesBelief:
 	.string "[Maxie]: This defies belief…\p"
-	.string "Those super-ancient [Pokémon]…\p"
+	.string "Those super-ancient D★Frag…\p"
 	.string "Their power is unbelievable.\n"
 	.string "They've upset the balance of nature…$"
 

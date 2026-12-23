@@ -35,14 +35,14 @@ Text_BodySlamTeach::
 	.string "If you were to join us, you'd be\n"
 	.string "squashed like a bug, though…\p"
 	.string "How about I teach [Body Slam] to\n"
-	.string "a [Pokémon] of yours instead?$"
+	.string "a D★Frag of yours instead?$"
 
 Text_BodySlamDeclined::
 	.string "Come again!\n"
 	.string "Boing!$"
 
 Text_BodySlamWhichMon::
-	.string "Which [Pokémon] wants to learn how\n"
+	.string "Which D★Frag wants to learn how\n"
 	.string "to [Body Slam]?$"
 
 Text_BodySlamTaught::
@@ -53,13 +53,13 @@ FourIsland_House1_Text_FatMan::
 	.string "おまえ　おもいなあー！$"
 
 FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
-	.string "There's a rare kind of [Ice Pokémon]\n"
+	.string "There's a rare kind of [Ice] D★Frag\n"
 	.string "that lives in the cave.\p"
 	.string "We get a lot of visitors hoping to\n"
-	.string "see that [Pokémon].$"
+	.string "see that D★Frag.$"
 
 FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
-	.string "Oh? A [Pokémon Egg]?\n"
+	.string "Oh? A D★Frag [Egg]?\n"
 	.string "…I have no idea.\p"
 	.string "…Oh, wait. The [Day-Care] people\n"
 	.string "in town were saying something.\p"
@@ -68,5 +68,5 @@ FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
 
 FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived::
 	.string "What's this?\p"
-	.string "The new [Pokémon Journal] hasn't\n"
+	.string "The new D★Frag [Journal] hasn't\n"
 	.string "arrived on this island?$"

@@ -38,14 +38,14 @@ Text_SeismicTossTeach::
 	.string "harder, not toss in the towel.\p"
 	.string "The only thing you should toss…\p"
 	.string "Well, how about [Seismic Toss]?\n"
-	.string "Should I teach that to a [Pokémon]?$"
+	.string "Should I teach that to a D★Frag?$"
 
 Text_SeismicTossDeclined::
 	.string "Is that so?\n"
 	.string "I'm sure you'll be back for it.$"
 
 Text_SeismicTossWhichMon::
-	.string "Which [Pokémon] wants to learn\n"
+	.string "Which D★Frag wants to learn\n"
 	.string "[Seismic Toss]?$"
 
 Text_SeismicTossTaught::

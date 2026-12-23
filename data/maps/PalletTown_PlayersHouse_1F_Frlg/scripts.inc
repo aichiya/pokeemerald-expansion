@@ -73,7 +73,7 @@ PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
 
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
 	.string "[Mom]: Oh, good! You and your\n"
-	.string "[Pokémon] are looking great.\l"
+	.string "D★Frag are looking great.\l"
 	.string "Take care now!$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad::

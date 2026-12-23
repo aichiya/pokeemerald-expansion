@@ -1,6 +1,6 @@
 // fallback
 const u8 gFallbackPokedexText[] = _(
-    "This is a newly discovered [Pokémon].\n"
+    "This is a newly discovered D★Frag.\n"
     "It is currently under investigation.\n"
     "No detailed information is available\n"
     "at this time.");
@@ -26,7 +26,7 @@ const u8 gPikachuPokedexText[] = _(
 
 const u8 gMarowakAlolaPokedexText[] = _(
     "The cursed flames that light up the bone\n"
-    "carried by this [Pokémon] are said\n"
+    "carried by this D★Frag are said\n"
     "to cause both mental and physical\n"
     "pain that will never fade.");
 
@@ -34,11 +34,11 @@ const u8 gEeveePokedexText[] = _(
     "An [Eevee] has an unstable genetic makeup\n"
     "that suddenly mutates due to its\n"
     "environment. Radiation from various\n"
-    "[Stones] causes this [Pokémon] to evolve.");
+    "[Stones] causes this D★Frag to evolve.");
 
 // Gen 2 families
 const u8 gUnownPokedexText[] = _(
-    "This [Pokémon] is shaped like ancient text\n"
+    "This D★Frag is shaped like ancient text\n"
     "characters. Although research is ongoing,\n"
     "it is a mystery as to which came first,\n"
     "the ancient writings or the various Unown.");
@@ -51,7 +51,7 @@ const u8 gMothimPokedexText[] = _(
     "honey collected by [Combee].");
 
 const u8 gArceusPokedexText[] = _(
-    "It is told in mythology that this [Pokémon]\n"
+    "It is told in mythology that this D★Frag\n"
     "emerged from an egg and shaped all there\n"
     "is in this world, before the universe\n"
     "even existed.");
@@ -71,7 +71,7 @@ const u8 gGreninjaPokedexText[] = _(
     "throwing stars made of compressed water.");
 
 const u8 gScatterbugPokedexText[] = _(
-    "When under attack from bird [Pokémon],\n"
+    "When under attack from bird D★Frag,\n"
     "it spews a poisonous black powder that\n"
     "causes paralysis on contact. [Scatterbug]\n"
     "can live in any region or climate.");
@@ -86,7 +86,7 @@ const u8 gFurfrouPokedexText[] = _(
     "Trimming its fluffy fur not only makes\n"
     "it more elegant but also increases the\n"
     "swiftness of its movements. These\n"
-    "[Pokémon] were the guardians of kings.");
+    "D★Frag were the guardians of kings.");
 
 const u8 gXerneasPokedexText[] = _(
     "Legends say that when the horns on\n"
@@ -116,7 +116,7 @@ const u8 gGumshoosPokedexText[] = _(
 const u8 gVikavoltPokedexText[] = _(
     "It concentrates electrical energy within\n"
     "its large jaws and uses it to zap its foes.\n"
-    "It overwhelms bird [Pokémon] with shocking\n"
+    "It overwhelms bird D★Frag with shocking\n"
     "beams of electrical energy.");
 
 const u8 gRibombeePokedexText[] = _(
@@ -126,7 +126,7 @@ const u8 gRibombeePokedexText[] = _(
     "They are sometimes sold as supplements.");
 
 const u8 gRockruffPokedexText[] = _(
-    "This [Pokémon] has lived with people since\n"
+    "This D★Frag has lived with people since\n"
     "times long ago. It can sense when its\n"
     "[Trainer] is in the dumps and will stick\n"
     "close by its [Trainer]'s side.");
@@ -134,7 +134,7 @@ const u8 gRockruffPokedexText[] = _(
 const u8 gAraquanidPokedexText[] = _(
     "Despite what its appearance suggests,\n"
     "it cares for others. If it finds vulnerable,\n"
-    "weak [Pokémon], it protectively brings\n"
+    "weak D★Frag, it protectively brings\n"
     "them into its water bubble.");
 
 const u8 gLurantisPokedexText[] = _(
@@ -151,14 +151,14 @@ const u8 gSalazzlePokedexText[] = _(
 
 const u8 gSilvallyNormalPokedexText[] = _(
     "Its trust in its partner awakens it.\n"
-    "This [Pokémon] is capable of changing its\n"
+    "This D★Frag is capable of changing its\n"
     "type by equipping special memories, a\n"
     "trait that is well displayed in battle.");
 
 const u8 gSilvallyMemoryPokedexText[] = _(
     "Upon awakening, its [RKS System] is\n"
     "activated. By employing specific\n"
-    "memories, this [Pokémon] can adapt its\n"
+    "memories, this D★Frag can adapt its\n"
     "type to confound its enemies.");
 
 const u8 gMiniorMeteorPokedexText[] = _(
@@ -182,7 +182,7 @@ const u8 gTogedemaruPokedexText[] = _(
 const u8 gMimikyuDisguisedPokedexText[] = _(
     "A lonely Pokémon, it hides its terrifying\n"
     "appearance beneath an old rag so it can\n"
-    "get closer to people and other [Pokémon].\n"
+    "get closer to people and other D★Frag.\n"
     "Its actual appearance is unknown.");
 
 const u8 gMimikyuBustedPokedexText[] = _(
@@ -260,7 +260,7 @@ const u8 gToxtricityGigantamaxPokedexText[] = _(
 
 // Gen 9 families
 const u8 gOgerponTealMaskPokedexText[] = _(
-    "This [Pokémon]'s type changes based on\n"
+    "This D★Frag's type changes based on\n"
     "which mask it's wearing. It confounds\n"
     "its enemies with nimble movements\n"
     "and kicks.");

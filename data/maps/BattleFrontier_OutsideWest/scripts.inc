@@ -304,7 +304,7 @@ BattleFrontier_OutsideWest_Text_BattleDomeSign:
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign:
 	.string "This is the [Battle Factory]!\n"
-	.string "Seek out the toughest [Pokémon]!$"
+	.string "Seek out the toughest D★Frag!$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
 	.string "This is the [Battle Pike]!\n"
@@ -313,7 +313,7 @@ BattleFrontier_OutsideWest_Text_BattlePikeSign:
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower:
 	.string "This is the [Battle Tower].\p"
 	.string "[Trainers] bring their best-raised\n"
-	.string "[Pokémon] for elimination-style matches.$"
+	.string "D★Frag for elimination-style matches.$"
 
 BattleFrontier_OutsideWest_Text_MayISeeYourTicket:
 	.string "Hello, are you here for the ferry?\n"
@@ -374,20 +374,20 @@ BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere:
 BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons:
 	.string "Hey, bro…\p"
 	.string "Are you sure we can make challenges\n"
-	.string "even if we don't have any [Pokémon]?$"
+	.string "even if we don't have any D★Frag?$"
 
 BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons:
 	.string "Uh…\n"
 	.string "I'm sure it'll be okay.\p"
 	.string "I think…\p"
 	.string "But remember that big scary guy?\n"
-	.string "He said, “I'll lend you [Pokémon]!”$"
+	.string "He said, “I'll lend you D★Frag!”$"
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
 	.string "That's the [Battle Factory].\n"
-	.string "You can rent strong [Pokémon] there.\p"
+	.string "You can rent strong D★Frag there.\p"
 	.string "But it makes me wonder.\n"
-	.string "Who's raising those rental [Pokémon]?$"
+	.string "Who's raising those rental D★Frag?$"
 
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper:
 	.string "I'm scared of going into the [Battle]\n"
@@ -509,7 +509,7 @@ BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
 	.string "I heard a rumor that someone saw\n"
-	.string "a [Pokémon] with an unusually long tail\l"
+	.string "a D★Frag with an unusually long tail\l"
 	.string "somewhere in the [Battle Frontier].\p"
 	.string "It must be adorable. I'm sure of it…\p"
 	.string "Oh, challenges can wait. I feel driven\n"

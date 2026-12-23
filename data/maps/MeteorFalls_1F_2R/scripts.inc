@@ -72,7 +72,7 @@ MeteorFalls_1F_2R_Text_NicolasDefeat:
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
 	.string "The road ahead remains long and harsh.\p"
-	.string "When will my [Pokémon] and I become\n"
+	.string "When will my D★Frag and I become\n"
 	.string "the best?$"
 
 MeteorFalls_1F_2R_Text_NicolasRegister:
@@ -91,12 +91,12 @@ MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
 	.string "You've obviously kept up your\n"
-	.string "[Pokémon] training.\p"
+	.string "D★Frag training.\p"
 	.string "So long as you remain strong, I, too,\n"
 	.string "can become stronger!$"
 
 MeteorFalls_1F_2R_Text_JohnIntro:
-	.string "[John]: We've always battled [Pokémon]\n"
+	.string "[John]: We've always battled D★Frag\n"
 	.string "together as a twosome.\l"
 	.string "We've confidence in ourselves.$"
 
@@ -113,7 +113,7 @@ MeteorFalls_1F_2R_Text_JohnPostBattle:
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
 	.string "[John]: Well, well, what a young [Trainer]!\p"
 	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more [Pokémon].$"
+	.string "have to return with more D★Frag.$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
 	.string "[John]: Young [Trainer], if the chance\n"
@@ -132,16 +132,16 @@ MeteorFalls_1F_2R_Text_JayDefeat:
 MeteorFalls_1F_2R_Text_JayPostBattle:
 	.string "[Jay]: Fifty years of marriage…\p"
 	.string "If we ever argued, we always settled\n"
-	.string "it with a [Pokémon] battle…$"
+	.string "it with a D★Frag battle…$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
 	.string "[Jay]: Well, well, aren't you a young\n"
 	.string "[Trainer]?\p"
 	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more [Pokémon].$"
+	.string "have to come back with more D★Frag.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchIntro:
-	.string "[John]: We've always battled [Pokémon]\n"
+	.string "[John]: We've always battled D★Frag\n"
 	.string "together as a twosome.\l"
 	.string "We've confidence in ourselves.$"
 
@@ -157,7 +157,7 @@ MeteorFalls_1F_2R_Text_JohnPostRematch:
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
 	.string "[John]: Well, well, what a young [Trainer]!\p"
 	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more [Pokémon].$"
+	.string "have to return with more D★Frag.$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
 	.string "[Jay]: We've been married for\n"
@@ -179,4 +179,4 @@ MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
 	.string "[Jay]: Well, well, aren't you a young\n"
 	.string "[Trainer]?\p"
 	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more [Pokémon].$"
+	.string "have to come back with more D★Frag.$"

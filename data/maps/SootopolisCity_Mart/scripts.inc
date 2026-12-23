@@ -55,7 +55,7 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 SootopolisCity_Mart_Text_PPUpIsGreat:
 	.string "[PP Up] is great!\p"
 	.string "It raises the [Power Points], the PP,\n"
-	.string "of a [Pokémon] move.$"
+	.string "of a D★Frag move.$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:
 	.string "What…\n"

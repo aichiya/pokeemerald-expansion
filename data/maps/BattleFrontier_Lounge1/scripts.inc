@@ -151,17 +151,17 @@ BattleFrontier_Lounge1_EventScript_Boy2::
 	end
 
 BattleFrontier_Lounge1_Text_PokemonBreederIntro:
-	.string "For 70 years I have raised [Pokémon]!\n"
+	.string "For 70 years I have raised D★Frag!\n"
 	.string "I am the man they revere as\l"
-	.string "the legendary top [Pokémon Breeder]!\p"
+	.string "the legendary top D★Frag [Breeder]!\p"
 	.string "If you ever become as seasoned as me,\n"
-	.string "you'll see the abilities of [Pokémon]\l"
+	.string "you'll see the abilities of D★Frag\l"
 	.string "at a glance.\p"
 	.string "You're a [Trainer]. Doesn't it interest\n"
-	.string "you to know your own [Pokémon]'s\l"
+	.string "you to know your own D★Frag's\l"
 	.string "abilities?\p"
 	.string "Here!\n"
-	.string "Let's have a look at your [Pokémon]!$"
+	.string "Let's have a look at your D★Frag!$"
 
 BattleFrontier_Lounge1_Text_AverageAbility:
 	.string "…Hmm…\p"
@@ -236,22 +236,22 @@ BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending:
 	.string "Save it for next time!$"
 
 BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon:
-	.string "Ah, youngster! Do your [Pokémon]'s\n"
+	.string "Ah, youngster! Do your D★Frag's\n"
 	.string "abilities intrigue you?\p"
 	.string "Here, here!\n"
-	.string "Let's have a look at your [Pokémon]!$"
+	.string "Let's have a look at your D★Frag!$"
 
 BattleFrontier_Lounge1_Text_EvenICantTell:
 	.string "An expert I am, but even I can't tell\n"
-	.string "anything about an unhatched [Pokémon]!\p"
-	.string "Show me a [Pokémon]!\n"
-	.string "A [Pokémon] is what I need to see!$"
+	.string "anything about an unhatched D★Frag!\p"
+	.string "Show me a D★Frag!\n"
+	.string "A D★Frag is what I need to see!$"
 
 BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding:
-	.string "He said my [Pokémon] is outstanding!\n"
+	.string "He said my D★Frag is outstanding!\n"
 	.string "I'm glad I raised it carefully!$"
 
 BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt:
-	.string "He said my [Pokémon] is outstanding!\n"
+	.string "He said my D★Frag is outstanding!\n"
 	.string "But I didn't do anything special\l"
 	.string "raising it…$"

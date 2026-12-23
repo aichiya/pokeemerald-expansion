@@ -480,7 +480,7 @@ Route119_Text_MayIntro:
 	.string "Where were you? I was looking for you!\p"
 	.string "How much stronger have you gotten?\n"
 	.string "Let me check for you!\p"
-	.string "Ready with your [Pokémon]?\n"
+	.string "Ready with your D★Frag?\n"
 	.string "Of course you are! Go!$"
 
 Route119_Text_MayDefeat:
@@ -495,7 +495,7 @@ Route119_Text_MayPresentForYou:
 	.string "And, here! I have a present for you.$"
 
 Route119_Text_MayExplainFly:
-	.string "[May]: Use [Fly], and your [Pokémon] will\n"
+	.string "[May]: Use [Fly], and your D★Frag will\n"
 	.string "instantly carry you to any town you've\l"
 	.string "already visited.\p"
 	.string "But, to use [Fly], you have to get\n"
@@ -509,7 +509,7 @@ Route119_Text_MayExplainFly:
 
 Route119_Text_BrendanIntro:
 	.string "[Brendan]: {PLAYER}! So this is where\n"
-	.string "you've been looking for [Pokémon]?\p"
+	.string "you've been looking for D★Frag?\p"
 	.string "Let me see how good you got.\n"
 	.string "I'll test you!\p"
 	.string "Now!\n"
@@ -521,12 +521,12 @@ Route119_Text_BrendanDefeat:
 
 Route119_Text_BrendanIllGiveYouThis:
 	.string "[Brendan]: I'd say you're good enough\n"
-	.string "to search for [Pokémon] anywhere.\p"
+	.string "to search for D★Frag anywhere.\p"
 	.string "Here, I'll give you this.\n"
 	.string "Try it out.$"
 
 Route119_Text_BrendanExplainFly:
-	.string "[Brendan]: Use [Fly], and your [Pokémon]\n"
+	.string "[Brendan]: Use [Fly], and your D★Frag\n"
 	.string "instantly carries you to any town\l"
 	.string "you've already visited.\p"
 	.string "But you need the [Fortree Gym Badge] \n"
@@ -575,7 +575,7 @@ Route119_Text_DontGoNearWeatherInstitute:
 
 Route119_Text_ThoughtFlyByCatchingBirdMons:
 	.string "I thought you [Fly] by catching a whole\n"
-	.string "flock of [Bird Pokémon], and then\l"
+	.string "flock of [Bird] D★Frag, and then\l"
 	.string "hanging on to them somehow.\p"
 	.string "But it turns out there's an HM move\n"
 	.string "called [Fly]!\p"
@@ -589,7 +589,7 @@ Route119_Text_TallGrassSnaresBikeTires:
 	.string "There's no way you can cycle here.$"
 
 Route119_Text_CanYourMonMakeSecretBase:
-	.string "Can your [Pokémon] use its [Secret Power]\n"
+	.string "Can your D★Frag use its [Secret Power]\n"
 	.string "on a big pile of grass and make a\l"
 	.string "[Secret Base]?$"
 

@@ -312,7 +312,7 @@ FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite:
 	.string "[Tent] in [Fallarbor Town].\p"
 	.string "I think it's fantastic how [Trainers]\n"
 	.string "try to win with all their faith in\l"
-	.string "their [Pokémon].$"
+	.string "their D★Frag.$"
 
 FallarborTown_BattleTentLobby_Text_CameToCampOut:
 	.string "I heard something about some tent,\n"

@@ -13,7 +13,7 @@ Route11_Text_HugoDefeat::
 	.string "Didn't go my way!$"
 
 Route11_Text_HugoPostBattle::
-	.string "[Pokémon] is life!\n"
+	.string "D★Frag is life!\n"
 	.string "And to live is to play games!$"
 
 Route11_Text_JasperIntro::
@@ -25,7 +25,7 @@ Route11_Text_JasperDefeat::
 
 Route11_Text_JasperPostBattle::
 	.string "You can't be a coward in the world\n"
-	.string "of [Pokémon]!$"
+	.string "of D★Frag!$"
 
 Route11_Text_EddieIntro::
 	.string "Let's go, but don't cheat!$"
@@ -53,7 +53,7 @@ Route11_Text_DillonIntro::
 	.string "But, I think I can win.$"
 
 Route11_Text_DillonDefeat::
-	.string "My [Pokémon] couldn't win…\n"
+	.string "My D★Frag couldn't win…\n"
 	.string "Haven't they grown enough?$"
 
 Route11_Text_DillonPostBattle::
@@ -85,10 +85,10 @@ Route11_Text_YasuIntro::
 
 Route11_Text_YasuDefeat::
 	.string "Darn!\n"
-	.string "My [Pokémon] need to be stronger!$"
+	.string "My D★Frag need to be stronger!$"
 
 Route11_Text_YasuPostBattle::
-	.string "There's a fat [Pokémon] that comes\n"
+	.string "There's a fat D★Frag that comes\n"
 	.string "down from the mountains.\p"
 	.string "I bet it'd be strong if you can\n"
 	.string "catch it.$"
@@ -104,7 +104,7 @@ Route11_Text_BerniePostBattle::
 	.string "Well, better get back to work.$"
 
 Route11_Text_DaveIntro::
-	.string "I raised my [Pokémon] carefully.\n"
+	.string "I raised my D★Frag carefully.\n"
 	.string "They should be ready by now!$"
 
 Route11_Text_DaveDefeat::

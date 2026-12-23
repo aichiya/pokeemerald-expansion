@@ -87,18 +87,18 @@ Route11_EastEntrance_2F_EventScript_GetAideRequestInfo::
 Route11_EastEntrance_2F_Text_GiveItemfinderIfCaught30::
 	.string "Hi! Remember me?\n"
 	.string "I'm one of [Prof. Oak]'s [Aides].\p"
-	.string "If your [Pokédex] has complete data\n"
+	.string "If your NCꕤPDA has complete data\n"
 	.string "on {STR_VAR_1} species, I'm supposed to\l"
 	.string "give you a reward.\p"
 	.string "[Prof. Oak] entrusted me with the\n"
 	.string "{STR_VAR_2} for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
 	.string "Have you gathered data on at least\n"
-	.string "{STR_VAR_1} kinds of [Pokémon]?$"
+	.string "{STR_VAR_1} kinds of D★Frag?$"
 
 Route11_EastEntrance_2F_Text_GreatHereYouGo::
 	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of [Pokémon]!\p"
+	.string "{STR_VAR_3} kinds of D★Frag!\p"
 	.string "Congratulations!\n"
 	.string "Here you go!$"
 
@@ -121,7 +121,7 @@ Route11_EastEntrance_2F_Text_ExplainItemfinder::
 Route11_EastEntrance_2F_Text_BigMonAsleepOnRoad::
 	.string "Let's see what the binoculars have\n"
 	.string "to show…\p"
-	.string "A big [Pokémon] is asleep on a road!$"
+	.string "A big D★Frag is asleep on a road!$"
 
 Route11_EastEntrance_2F_Text_WhatABreathtakingView::
 	.string "Let's see what the binoculars have\n"

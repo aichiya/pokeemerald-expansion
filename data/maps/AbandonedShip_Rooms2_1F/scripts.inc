@@ -62,7 +62,7 @@ AbandonedShip_Rooms2_1F_Text_DanPostBattle:
 	.string "I wonder if someone got them already?$"
 
 AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons:
-	.string "[Dan]: You don't even have two [Pokémon].\n"
+	.string "[Dan]: You don't even have two D★Frag.\n"
 	.string "You can't expect to beat us like that.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraIntro:
@@ -79,7 +79,7 @@ AbandonedShip_Rooms2_1F_Text_KiraPostBattle:
 	.string "when we find the treasures!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons:
-	.string "[Kira]: Oh, you don't have two [Pokémon]?\n"
+	.string "[Kira]: Oh, you don't have two D★Frag?\n"
 	.string "We'll have to battle some other time!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRegister:
@@ -89,7 +89,7 @@ AbandonedShip_Rooms2_1F_Text_KiraRegister:
 AbandonedShip_Rooms2_1F_Text_DanRematchIntro:
 	.string "[Dan]: We've been searching for\n"
 	.string "treasures all this time.\p"
-	.string "Our [Pokémon] have grown stronger, too.\n"
+	.string "Our D★Frag have grown stronger, too.\n"
 	.string "Let us show you, okay?$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
@@ -97,12 +97,12 @@ AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
 
 AbandonedShip_Rooms2_1F_Text_DanPostRematch:
 	.string "[Dan]: We can't find any treasures,\n"
-	.string "we lose at [Pokémon]…\p"
+	.string "we lose at D★Frag…\p"
 	.string "I want to go home… But if I say that,\n"
 	.string "she gets all angry with me…$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons:
-	.string "[Dan]: You don't even have two [Pokémon].\n"
+	.string "[Dan]: You don't even have two D★Frag.\n"
 	.string "You can't expect to beat us like that.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchIntro:
@@ -117,11 +117,11 @@ AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat:
 
 AbandonedShip_Rooms2_1F_Text_KiraPostRematch:
 	.string "[Kira]: We're not leaving until we raise\n"
-	.string "our [Pokémon] some more and we find\l"
+	.string "our D★Frag some more and we find\l"
 	.string "the treasures here!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons:
-	.string "[Kira]: Oh, you don't have two [Pokémon]?\n"
+	.string "[Kira]: Oh, you don't have two D★Frag?\n"
 	.string "We'll have to battle some other time!$"
 
 AbandonedShip_Rooms2_1F_Text_JaniIntro:

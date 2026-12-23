@@ -1,9 +1,9 @@
 LilycoveCity_ContestLobby_Text_InterviewRequest:
-	.string "Oh, hello! You were in a [Pokémon]\n"
+	.string "Oh, hello! You were in a D★Frag\n"
 	.string "[Contest], weren't you?\l"
-	.string "It's easy to tell from your [Pokémon].\p"
+	.string "It's easy to tell from your D★Frag.\p"
 	.string "I'm a reporter. I'm working on a story\n"
-	.string "on [Pokémon Contests].\p"
+	.string "on D★Frag [Contests].\p"
 	.string "If I may, would you be willing to answer\n"
 	.string "a few questions?$"
 
@@ -29,7 +29,7 @@ LilycoveCity_ContestLobby_Text_ThatsAllForInterview:
 	.string "Thank you!\n"
 	.string "You've given me some good ideas.\p"
 	.string "I think I can write a good story on\n"
-	.string "[Pokémon Contests] now.\p"
+	.string "D★Frag [Contests] now.\p"
 	.string "Maybe, just maybe, this story will even\n"
 	.string "make it to television.\l"
 	.string "I hope you'll look forward to it!$"
@@ -41,14 +41,14 @@ LilycoveCity_ContestLobby_Text_PleaseDoShareStoryWithMe:
 
 LilycoveCity_ContestLobby_Text_LookingForwardToNextContest:
 	.string "I'll be looking forward to your next\n"
-	.string "[Pokémon Contest].$"
+	.string "D★Frag [Contest].$"
 
 gTVBravoTrainerText00::
 	.string "Yeah!\n"
 	.string "It's [Bravo Trainer] time!\p"
-	.string "Today, we're going to profile a [Pokémon]\n"
+	.string "Today, we're going to profile a D★Frag\n"
 	.string "belonging to {STR_VAR_1}.\p"
-	.string "Now, this [Pokémon] boasts a {STR_VAR_3}\n"
+	.string "Now, this D★Frag boasts a {STR_VAR_3}\n"
 	.string "Rank in the {STR_VAR_2} Category.$"
 
 gTVBravoTrainerText01::
@@ -60,7 +60,7 @@ gTVBravoTrainerText01::
 
 gTVBravoTrainerText02::
 	.string "Anyway, when the [Trainer] {STR_VAR_1}\n"
-	.string "entered the [Pokémon] in a [Contest],\l"
+	.string "entered the D★Frag in a [Contest],\l"
 	.string "we managed to get a few impassioned\l"
 	.string "quotes about the trusty partner.$"
 
@@ -68,7 +68,7 @@ gTVBravoTrainerText03::
 	.string "Asked about the [Contest] afterwards,\n"
 	.string "{STR_VAR_1} happily replied with a huge\l"
 	.string "grin, “{STR_VAR_2}!”\p"
-	.string "Well, sure, {STR_VAR_1}'s [Pokémon] came in\n"
+	.string "Well, sure, {STR_VAR_1}'s D★Frag came in\n"
 	.string "number {STR_VAR_3} in the [Contest].\p"
 	.string "That line perfectly suits {STR_VAR_1}\n"
 	.string "right now, I'd say!$"
@@ -77,7 +77,7 @@ gTVBravoTrainerText04::
 	.string "Asked about the [Contest] afterwards,\n"
 	.string "{STR_VAR_1} replied with a tinge of\l"
 	.string "bitterness, “{STR_VAR_2}.”\p"
-	.string "Well, sure, {STR_VAR_1}'s [Pokémon] came in\n"
+	.string "Well, sure, {STR_VAR_1}'s D★Frag came in\n"
 	.string "number {STR_VAR_3} in the [Contest].\p"
 	.string "{STR_VAR_1}'s disappointment comes across\n"
 	.string "loud and clear, I'd say!$"
@@ -276,7 +276,7 @@ SlateportCity_PokemonFanClub_Text_InterviewRequestHasName:
 	.string "Okay, it's named {STR_VAR_2}.\p"
 	.string "Can I ask you a favor?\p"
 	.string "I'm a TV reporter, and I'm running\n"
-	.string "a survey on [Pokémon].\p"
+	.string "a survey on D★Frag.\p"
 	.string "Would you be willing to answer a few\n"
 	.string "simple questions for me?$"
 
@@ -307,7 +307,7 @@ SlateportCity_PokemonFanClub_Text_WhatDoPokemonMeanToYou:
 	.string "The next question might be a little\n"
 	.string "on the tough side.\p"
 	.string "Here goes…\p"
-	.string "What do [Pokémon] mean to you?$"
+	.string "What do D★Frag mean to you?$"
 
 SlateportCity_PokemonFanClub_Text_ThatsAllForInterview:
 	.string "I see!\p"
@@ -324,11 +324,11 @@ SlateportCity_PokemonFanClub_Text_ThatsAllForInterview:
 SlateportCity_PokemonFanClub_Text_HereIfYouGetUrgeToTellMe:
 	.string "Oh, okay…\p"
 	.string "Well, if you get the urge to tell me\n"
-	.string "about [Pokémon], I'll be here!$"
+	.string "about D★Frag, I'll be here!$"
 
 SlateportCity_PokemonFanClub_Text_EnjoyDoingInterviews:
 	.string "I enjoy this job--you get to learn\n"
-	.string "about [Pokémon] by doing interviews.$"
+	.string "about D★Frag by doing interviews.$"
 
 SlateportCity_PokemonFanClub_Text_InterviewRequest:
 	.string "Hi, you seem to be very close to your\n"
@@ -336,7 +336,7 @@ SlateportCity_PokemonFanClub_Text_InterviewRequest:
 	.string "Do you know what?\n"
 	.string "I'm a TV reporter.\p"
 	.string "I travel around interviewing people\n"
-	.string "about [Pokémon].\p"
+	.string "about D★Frag.\p"
 	.string "I'm wondering if you'd be willing to tell\n"
 	.string "me a little about your {STR_VAR_1}?$"
 
@@ -366,9 +366,9 @@ gTVFanClubOpinionsText00::
 	.string "Isn't it a fantastic program concept?\p"
 	.string "Today, we bring you this report from\n"
 	.string "our reporter, who we sent out to the\l"
-	.string "[Pokémon Fan Club].\p"
+	.string "D★Frag [Fan Club].\p"
 	.string "So, just who is today's featured\n"
-	.string "[Pokémon] fan?\p"
+	.string "D★Frag fan?\p"
 	.string "… … … … … … … …\p"
 	.string "{STR_VAR_1}!\p"
 	.string "So, let's hear what {STR_VAR_1} has to\n"
@@ -412,7 +412,7 @@ gTVFanClubOpinionsText04::
 	.string "Hm? Oh, there's still more.\n"
 	.string "Let's check it out!\p"
 	.string "Let me see, now…\p"
-	.string "We asked {STR_VAR_1}, “What do [Pokémon]\n"
+	.string "We asked {STR_VAR_1}, “What do D★Frag\n"
 	.string "mean to you?”\p"
 	.string "… … … … … …\p"
 	.string "“{STR_VAR_3}!”\p"
@@ -431,8 +431,8 @@ gTVFanClubText00::
 	.string "WE ARE THE POKéMON FAN CLUB!\p"
 	.string "We're on the air!\p"
 	.string "Today, we'll get rolling with the\n"
-	.string "[Pokémon Survey Corner].\p"
-	.string "Out of all the tales woven by [Pokémon]\n"
+	.string "D★Frag [Survey Corner].\p"
+	.string "Out of all the tales woven by D★Frag\n"
 	.string "and [Trainers], what startling new drama\l"
 	.string "will grab our attention today?\p"
 	.string "Let me see…\p"
@@ -481,15 +481,15 @@ gTVFanClubText07::
 
 SlateportCity_OceanicMuseum_1F_Text_InterviewRequest:
 	.string "Oh?\n"
-	.string "Do you perhaps like [Pokémon]?\p"
+	.string "Do you perhaps like D★Frag?\p"
 	.string "I'm on assignment with the TV network.\p"
-	.string "I'm gathering stories on [Pokémon] and\n"
+	.string "I'm gathering stories on D★Frag and\n"
 	.string "[Trainers] that occurred recently.\p"
 	.string "If you don't mind, could you tell me\n"
 	.string "something about yourself?$"
 
 SlateportCity_OceanicMuseum_1F_Text_InterviewRequestShort:
-	.string "I'm gathering stories on [Pokémon] and\n"
+	.string "I'm gathering stories on D★Frag and\n"
 	.string "[Trainers] that occurred recently.\p"
 	.string "If you don't mind, could you tell me\n"
 	.string "something about yourself?$"
@@ -499,7 +499,7 @@ SlateportCity_OceanicMuseum_1F_Text_TellMeExperienceInvolvingPokemon:
 	.string "Thank you!\p"
 	.string "Then, please, tell me anything of\n"
 	.string "interest that you experienced recently\l"
-	.string "involving [Pokémon].$"
+	.string "involving D★Frag.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LetMeKnowIfYouHaveStory:
 	.string "Oh, I see…\p"
@@ -520,10 +520,10 @@ SlateportCity_OceanicMuseum_1F_Text_BetterWriteUpStory:
 
 gTVRecentHappeningsText00::
 	.string "Hello, it's time for [Recent Happenings].\p"
-	.string "For [Pokémon Trainers], every day\n"
+	.string "For D★Frag [Trainers], every day\n"
 	.string "is a storybook tale.\p"
 	.string "What we want to do is to introduce you\n"
-	.string "to some of these [Pokémon] tales.\p"
+	.string "to some of these D★Frag tales.\p"
 	.string "Today, we bring you the story\n"
 	.string "of the [Trainer] {STR_VAR_1}.\p"
 	.string "What did {STR_VAR_1} experience recently?\n"
@@ -551,7 +551,7 @@ gTVRecentHappeningsText04::
 
 gTVRecentHappeningsText05::
 	.string "{STR_VAR_1} has recounted a wonderful\n"
-	.string "tale involving [Pokémon].\p"
+	.string "tale involving D★Frag.\p"
 	.string "And now {STR_VAR_1}'s tale is indelibly\n"
 	.string "etched into your soul, too.\p"
 	.string "That's it for today.\n"
@@ -559,19 +559,19 @@ gTVRecentHappeningsText05::
 
 gTVMassOutbreakText00::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "We've just received word of a very\n"
 	.string "rare occurrence.\p"
 	.string "There have been reports of a mass\n"
 	.string "outbreak of {STR_VAR_2} in the vicinity\l"
 	.string "of {STR_VAR_1}.\p"
 	.string "{STR_VAR_2}, as you're probably aware,\n"
-	.string "is known as a [Pokémon] that's rare\l"
+	.string "is known as a D★Frag that's rare\l"
 	.string "and hard to find.\p"
 	.string "It sounds like a rare opportunity to\n"
 	.string "see the mystifying outbreak of\l"
 	.string "{STR_VAR_2} in the wild.\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gTV3CheersForPokeblocksText00::
 	.string "MC: We hope you're in good cheer,\n"
@@ -579,7 +579,7 @@ gTV3CheersForPokeblocksText00::
 	.string "Today, we examine the {POKEBLOCK} blended\n"
 	.string "by {STR_VAR_1} and associates.\p"
 	.string "Without any delay, let me feed it\n"
-	.string "to my gourmet [Pokémon Gulpin].\p"
+	.string "to my gourmet D★Frag [Gulpin].\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
@@ -708,13 +708,13 @@ gTVTrainerFanClubSpecialText05::
 gTVNameRaterText00::
 	.string "And now, it's time for…\n"
 	.string "[The Name Rater Show].\p"
-	.string "I tell your [Pokémon]'s fortune from\n"
+	.string "I tell your D★Frag's fortune from\n"
 	.string "the nickname you've bestowed.\p"
 	.string "Advice is what I have to give, and it is\n"
 	.string "helpful advice that I offer.\p"
 	.string "Today, I shall do a reading of\n"
 	.string "the nickname {STR_VAR_3} of {STR_VAR_1}'s\l"
-	.string "[Pokémon] {STR_VAR_2}.\p"
+	.string "D★Frag {STR_VAR_2}.\p"
 	.string "Hmhm…\p"
 	.string "Hmm…\n"
 	.string "This nickname is…$"
@@ -733,39 +733,39 @@ gTVNameRaterText02::
 
 gTVNameRaterText03::
 	.string "A nickname fit for a unique individual\n"
-	.string "of a [Pokémon]!\p"
-	.string "If raised properly, this [Pokémon]'s\n"
+	.string "of a D★Frag!\p"
+	.string "If raised properly, this D★Frag's\n"
 	.string "uniqueness will bloom excessively!$"
 
 gTVNameRaterText04::
 	.string "A nickname that will nurture the caring\n"
-	.string "and compassionate side of [Pokémon].\p"
-	.string "If raised properly, this [Pokémon] will\n"
+	.string "and compassionate side of D★Frag.\p"
+	.string "If raised properly, this D★Frag will\n"
 	.string "come to exhibit real warmth!$"
 
 gTVNameRaterText05::
 	.string "A very fine nickname that hints at\n"
 	.string "greatness to come.\p"
 	.string "I am intrigued about what the future\n"
-	.string "holds in store for this [Pokémon].$"
+	.string "holds in store for this D★Frag.$"
 
 gTVNameRaterText06::
 	.string "A good nickname that should make the\n"
-	.string "[Pokémon] hale and hearty!\p"
-	.string "That [Pokémon] should remain fit and\n"
+	.string "D★Frag hale and hearty!\p"
+	.string "That D★Frag should remain fit and\n"
 	.string "robust for a long, long time.$"
 
 gTVNameRaterText07::
 	.string "A good nickname that should make the\n"
-	.string "[Pokémon] very active!\p"
-	.string "I should think that this [Pokémon] will be\n"
+	.string "D★Frag very active!\p"
+	.string "I should think that this D★Frag will be\n"
 	.string "a strong performer in battles.$"
 
 gTVNameRaterText08::
 	.string "An appealing nickname that should make\n"
-	.string "the [Pokémon] very charming!\p"
-	.string "I don't doubt that this [Pokémon] will be\n"
-	.string "quite the charmer in [Pokémon Contests].$"
+	.string "the D★Frag very charming!\p"
+	.string "I don't doubt that this D★Frag will be\n"
+	.string "quite the charmer in D★Frag [Contests].$"
 
 gTVNameRaterText09::
 	.string "The nickname {STR_VAR_1} is rooted by\n"
@@ -800,7 +800,7 @@ gTVNameRaterText14::
 	.string "quite well.$"
 
 gTVNameRaterText15::
-	.string "The [Pokémon]'s species name of\n"
+	.string "The D★Frag's species name of\n"
 	.string "{STR_VAR_2} could be used as the basis\l"
 	.string "for making the nickname {STR_VAR_1}{STR_VAR_3}.$"
 
@@ -810,7 +810,7 @@ gTVNameRaterText16::
 
 gTVNameRaterText17::
 	.string "What should always be avoided is using\n"
-	.string "another [Pokémon] species name.\p"
+	.string "another D★Frag species name.\p"
 	.string "For instance, avoid taking the name of\n"
 	.string "{STR_VAR_2} to make the nickname {STR_VAR_1}{STR_VAR_3}.\l"
 	.string "That is unacceptable.$"
@@ -835,7 +835,7 @@ gTVPokemonAnglerText00::
 	.string "Do you see {STR_VAR_1} over there?\n"
 	.string "That [Trainer] makes a good example.\p"
 	.string "That [Trainer]'s already had\n"
-	.string "{STR_VAR_3} [Pokémon] get away.\p"
+	.string "{STR_VAR_3} D★Frag get away.\p"
 	.string "But there {STR_VAR_1} waits. No giving up.\n"
 	.string "That's the law for catching {STR_VAR_2}.\p"
 	.string "[Announcer]: I see…\p"
@@ -874,11 +874,11 @@ gTVPokemonAnglerText01::
 
 gTVPokemonTodayFailedText00::
 	.string "Hello!\p"
-	.string "It's time for [Pokémon Today]!\p"
+	.string "It's time for D★Frag [Today]!\p"
 	.string "[Big Sis]: Hi! Is everyone peachy and\n"
 	.string "perky today?\p"
 	.string "Today, we're going to look at {STR_VAR_1}'s\n"
-	.string "[Pokémon] {STR_VAR_2}!\p"
+	.string "D★Frag {STR_VAR_2}!\p"
 	.string "[Big Bro]: Yeah! That's what we're going\n"
 	.string "to do!$"
 
@@ -892,24 +892,24 @@ gTVPokemonTodayFailedText01::
 	.string "{STR_VAR_2}.\p"
 	.string "That's when I happened to come across\n"
 	.string "{STR_VAR_1}, who was trying to catch the\l"
-	.string "[Pokémon] {STR_VAR_3}, but…$"
+	.string "D★Frag {STR_VAR_3}, but…$"
 
 gTVPokemonTodayFailedText02::
-	.string "The [Pokémon] managed to get away!\p"
+	.string "The D★Frag managed to get away!\p"
 	.string "It ended up wasting this many\n"
 	.string "[Poké Balls]: {STR_VAR_2}!\p"
 	.string "You should have seen the expression\n"
 	.string "of frustration on {STR_VAR_1}'s face when\l"
-	.string "the [Pokémon] took off!$"
+	.string "the D★Frag took off!$"
 
 gTVPokemonTodayFailedText03::
 	.string "But {STR_VAR_1} goofed and made the\n"
-	.string "[Pokémon] faint!\p"
+	.string "D★Frag faint!\p"
 	.string "It ended up wasting this many\n"
 	.string "[Poké Balls]: {STR_VAR_2}!\p"
 	.string "You should have seen the expression\n"
 	.string "of stunned dismay on {STR_VAR_1}'s face\l"
-	.string "when the [Pokémon] fainted!$"
+	.string "when the D★Frag fainted!$"
 
 gTVPokemonTodayFailedText04::
 	.string "[Big Sis]: Hey, there!\n"
@@ -934,22 +934,22 @@ gTVPokemonTodayFailedText05::
 
 gTVPokemonTodayFailedText06::
 	.string "[Big Sis]: That's enough silliness!\n"
-	.string "Let's look at today's [Pokémon]…\p"
+	.string "Let's look at today's D★Frag…\p"
 	.string "Huh?\n"
 	.string "We're out of time already?\p"
 	.string "Aww!\n"
-	.string "We couldn't profile a [Pokémon] today!\p"
+	.string "We couldn't profile a D★Frag today!\p"
 	.string "[Big Bro]: See you again next time!\p"
 	.string "[Big Sis]: Hey, don't end the show\n"
 	.string "without me!$"
 
 gTVPokemonTodaySuccessfulText00::
 	.string "Hello!\p"
-	.string "It's time for [Pokémon Today]!\p"
+	.string "It's time for D★Frag [Today]!\p"
 	.string "[Big Sis]: Hi! Is everyone peachy and\n"
 	.string "perky today?\p"
 	.string "Today, we're going to look at {STR_VAR_1}'s\n"
-	.string "[Pokémon] {STR_VAR_2}!\p"
+	.string "D★Frag {STR_VAR_2}!\p"
 	.string "[Big Bro]: Yeah! That's what we're going\n"
 	.string "to do!$"
 
@@ -972,13 +972,13 @@ gTVPokemonTodaySuccessfulText03::
 
 gTVPokemonTodaySuccessfulText04::
 	.string "[Big Sis]: Wow! That's so neat!\p"
-	.string "But you know what they say, a [Pokémon]\n"
+	.string "But you know what they say, a D★Frag\n"
 	.string "that takes a lot of effort to catch\l"
 	.string "earns the love of its [Trainer]!$"
 
 gTVPokemonTodaySuccessfulText05::
 	.string "[Big Sis]: {STR_VAR_1}'s {STR_VAR_2} is a\n"
-	.string "memorable [Pokémon] because it took an\l"
+	.string "memorable D★Frag because it took an\l"
 	.string "invaluable [Master Ball] to catch!\p"
 	.string "[Big Bro]: Wow! That's mega-awesome!\p"
 	.string "[Big Sis]: {STR_VAR_1} must have really\n"
@@ -1001,7 +1001,7 @@ gTVPokemonTodaySuccessfulText08::
 	.string "{STR_VAR_2} the {STR_VAR_1}?\n"
 	.string "Doesn't that sound perfect?\p"
 	.string "The letters and everything--they\n"
-	.string "sound just right for the [Pokémon]\l"
+	.string "sound just right for the D★Frag\l"
 	.string "{STR_VAR_1}!\p"
 	.string "[Big Bro]: Yeah, true, that!$"
 
@@ -1014,7 +1014,7 @@ gTVPokemonTodaySuccessfulText09::
 	.string "nicknames!$"
 
 gTVPokemonTodaySuccessfulText10::
-	.string "The next time I catch a [Pokémon],\n"
+	.string "The next time I catch a D★Frag,\n"
 	.string "I should give it the name {STR_VAR_2}.\p"
 	.string "[Big Bro]: Huh? Me, too!\n"
 	.string "I'll use the nickname {STR_VAR_2}, too!$"
@@ -1025,7 +1025,7 @@ gTVPokemonTodaySuccessfulText11::
 	.string "Well, gang, this is it for today.\n"
 	.string "See you again next time!\p"
 	.string "[Big Bro]: Remember, it could be your\n"
-	.string "[Pokémon] in the spotlight next time!$"
+	.string "D★Frag in the spotlight next time!$"
 
 SmartShopper_Text_Intro::
 	.string "Hello!\p"
@@ -1144,12 +1144,12 @@ gTVWorldOfMastersText00::
 	.string "Perhaps you are aware of a [Trainer]\n"
 	.string "named {STR_VAR_1}.\p"
 	.string "{STR_VAR_1} is famous as a master at\n"
-	.string "catching [Pokémon].\p"
-	.string "{STR_VAR_1}'s quest for [Pokémon] depends\n"
+	.string "catching D★Frag.\p"
+	.string "{STR_VAR_1}'s quest for D★Frag depends\n"
 	.string "entirely on a careful search on foot.\p"
 	.string "On one memorable day, the [Trainer]\n"
 	.string "walked some {STR_VAR_2} steps.\p"
-	.string "The total number of [Pokémon] caught\n"
+	.string "The total number of D★Frag caught\n"
 	.string "that day reached an impressive {STR_VAR_3}!$"
 
 gTVWorldOfMastersText01::
@@ -1160,7 +1160,7 @@ gTVWorldOfMastersText01::
 gTVWorldOfMastersText02::
 	.string "The master caught the day's last\n"
 	.string "{STR_VAR_3} near {STR_VAR_2}.\p"
-	.string "That [Pokémon] apparently enjoys\n"
+	.string "That D★Frag apparently enjoys\n"
 	.string "a special status as a record holder.\p"
 	.string "Skilled [Trainers] should be encouraged\n"
 	.string "to challenge this fine record.\p"
@@ -1169,7 +1169,7 @@ gTVWorldOfMastersText02::
 
 gTVTodaysRivalTrainerText00::
 	.string "[Today's Rival Trainer]!\p"
-	.string "Hello, fellow [Pokémon Trainers]!\n"
+	.string "Hello, fellow D★Frag [Trainers]!\n"
 	.string "How are we all doing today?\p"
 	.string "Today, like every other day,\n"
 	.string "we'll examine one of our rivals!$"
@@ -1178,24 +1178,24 @@ gTVTodaysRivalTrainerText07::
 	.string "Today's rival [Trainer] is {STR_VAR_1},\n"
 	.string "who's around {STR_VAR_3} now.\p"
 	.string "{STR_VAR_1} has so far registered\n"
-	.string "{STR_VAR_2} [Pokémon] in the [Pokédex].$"
+	.string "{STR_VAR_2} D★Frag in the NCꕤPDA.$"
 
 gTVTodaysRivalTrainerText08::
 	.string "Today's rival [Trainer] is {STR_VAR_1},\n"
 	.string "who's in a [Secret Base] now.\p"
 	.string "{STR_VAR_1} has so far registered\n"
-	.string "{STR_VAR_2} [Pokémon] in the [Pokédex].$"
+	.string "{STR_VAR_2} D★Frag in the NCꕤPDA.$"
 
 gTVTodaysRivalTrainerText09::
 	.string "Today's rival [Trainer] is {STR_VAR_1}.\p"
 	.string "So far, {STR_VAR_1} has registered\n"
-	.string "{STR_VAR_2} [Pokémon] in the [Pokédex].$"
+	.string "{STR_VAR_2} D★Frag in the NCꕤPDA.$"
 
 gTVTodaysRivalTrainerText10::
 	.string "Today's rival [Trainer] is {STR_VAR_1},\n"
 	.string "who's on a ferry now.\p"
 	.string "{STR_VAR_1} has so far registered\n"
-	.string "{STR_VAR_2} [Pokémon] in the [Pokédex].$"
+	.string "{STR_VAR_2} D★Frag in the NCꕤPDA.$"
 
 	.string "$"
 
@@ -1384,12 +1384,12 @@ gTVBreakingNewsText01::
 gTVBreakingNewsText02::
 	.string "When {STR_VAR_1} encountered the rare\n"
 	.string "{STR_VAR_2}, the [Trainer] sent out\l"
-	.string "the [Pokémon] {STR_VAR_3}.$"
+	.string "the D★Frag {STR_VAR_3}.$"
 
 gTVBreakingNewsText03::
 	.string "In the battle, the number of [Poké]\n"
 	.string "[Balls] thrown by the [Trainer] was {STR_VAR_1}.\p"
-	.string "Ultimately, the rare [Pokémon] was\n"
+	.string "Ultimately, the rare D★Frag was\n"
 	.string "caught by the {STR_VAR_2} used last.$"
 
 gTVBreakingNewsText04::
@@ -1412,13 +1412,13 @@ gTVBreakingNewsText05::
 gTVBreakingNewsText06::
 	.string "When {STR_VAR_1} encountered the rare\n"
 	.string "{STR_VAR_2}, the [Trainer] sent out\l"
-	.string "the [Pokémon] {STR_VAR_3}.$"
+	.string "the D★Frag {STR_VAR_3}.$"
 
 gTVBreakingNewsText07::
 	.string "The [Trainer] made the {STR_VAR_2}\n"
 	.string "use the move {STR_VAR_1}.\p"
 	.string "Without meaning to, the [Trainer]\n"
-	.string "made the rare [Pokémon] faint…$"
+	.string "made the rare D★Frag faint…$"
 
 gTVBreakingNewsText12::
 	.string "However, {STR_VAR_1} panicked at\n"
@@ -1426,7 +1426,7 @@ gTVBreakingNewsText12::
 	.string "In confusion, the [Trainer] ordered\n"
 	.string "{STR_VAR_3} to attack.\p"
 	.string "Without meaning to, the [Trainer]\n"
-	.string "made the rare [Pokémon] faint.$"
+	.string "made the rare D★Frag faint.$"
 
 gTVBreakingNewsText08::
 	.string "In that instant, {STR_VAR_2}\n"
@@ -1528,7 +1528,7 @@ gTVSecretBaseVisitText08::
 gTVSecretBaseVisitText09::
 	.string "Sigh…\n"
 	.string "I've got to hand it to {STR_VAR_1}.\p"
-	.string "The [Trainer]'s [Pokémon] were truly\n"
+	.string "The [Trainer]'s D★Frag were truly\n"
 	.string "worthy of the [Champion]'s title.\p"
 	.string "They gave ample proof of {STR_VAR_1}'s\n"
 	.string "toughness as a [Trainer].\p"
@@ -1541,7 +1541,7 @@ gTVSecretBaseVisitText09::
 gTVSecretBaseVisitText10::
 	.string "Aiyeeh!\n"
 	.string "I've got to hand it to {STR_VAR_1}.\p"
-	.string "The [Trainer]'s [Pokémon] were\n"
+	.string "The [Trainer]'s D★Frag were\n"
 	.string "monstrously tough!\p"
 	.string "They gave ample proof of {STR_VAR_1}'s\n"
 	.string "tenacity as a [Trainer].\p"
@@ -1554,7 +1554,7 @@ gTVSecretBaseVisitText10::
 gTVSecretBaseVisitText11::
 	.string "Wheeew!\n"
 	.string "I've got to hand it to {STR_VAR_1}.\p"
-	.string "The [Trainer]'s [Pokémon] were clearly\n"
+	.string "The [Trainer]'s D★Frag were clearly\n"
 	.string "raised in a well-balanced manner.\p"
 	.string "They gave ample proof of {STR_VAR_1}'s\n"
 	.string "thoughtfulness as a [Trainer].\p"
@@ -1567,7 +1567,7 @@ gTVSecretBaseVisitText11::
 gTVSecretBaseVisitText12::
 	.string "Well, well!\n"
 	.string "I've got to hand it to {STR_VAR_1}.\p"
-	.string "The [Trainer]'s [Pokémon] showed\n"
+	.string "The [Trainer]'s D★Frag showed\n"
 	.string "great promise for future growth.\p"
 	.string "They represented {STR_VAR_1}'s\n"
 	.string "hopes and dreams.\p"
@@ -1587,10 +1587,10 @@ gTVSecretBaseVisitText13::
 gTVPokemonLotteryWinnerFlashReportText00::
 	.string "It's exciting!\n"
 	.string "It's dramatic!\p"
-	.string "It's the [Pokémon Lottery]\n"
+	.string "It's the D★Frag [Lottery]\n"
 	.string "[Winner Flash Report]!\p"
 	.string "Hello! We're coming at you live from\n"
-	.string "the [Pokémon Lottery Corner] on\l"
+	.string "the D★Frag [Lottery Corner] on\l"
 	.string "the ground floor of the [Lilycove]\l"
 	.string "[Department Store]!\p"
 	.string "Like it always happens, another\n"
@@ -1678,11 +1678,11 @@ gTVTrainerFanClubText03::
 
 gTVTrainerFanClubText04::
 	.string "[Fans]: The [Trainer]'s knowledge of\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 gTVTrainerFanClubText05::
 	.string "[Fans]: The [Trainer]'s kindness toward\n"
-	.string "all [Pokémon]!$"
+	.string "all D★Frag!$"
 
 gTVTrainerFanClubText06::
 	.string "[Fans]: The [Trainer]'s amazing\n"
@@ -1694,7 +1694,7 @@ gTVTrainerFanClubText07::
 
 gTVTrainerFanClubText08::
 	.string "[Fans]: The [Trainer]'s charming way\n"
-	.string "of nicknaming [Pokémon]!$"
+	.string "of nicknaming D★Frag!$"
 
 gTVTrainerFanClubText09::
 	.string "[Fans]: The [Trainer]'s nifty style of\n"
@@ -1740,27 +1740,27 @@ gTVTrainerFanClubText11::
 
 TVSpotTheCuties_Text_Intro::
 	.string "[Spot The Cuties]!\n"
-	.string "[Pokémon In Ribbons]!\p"
+	.string "D★Frag [In Ribbons]!\p"
 	.string "Hello, my sweet viewers!\p"
-	.string "I just know you'll agree, but a [Pokémon]\n"
+	.string "I just know you'll agree, but a D★Frag\n"
 	.string "wearing [Ribbons] is simply divine!\p"
 	.string "Today, I want to share with you\n"
-	.string "a lovely [Pokémon] I spotted while\l"
+	.string "a lovely D★Frag I spotted while\l"
 	.string "out on a stroll in town.\p"
-	.string "Today's featured pretty [Pokémon]\n"
+	.string "Today's featured pretty D★Frag\n"
 	.string "is {STR_VAR_1}'s {STR_VAR_2}.$"
 
 TVSpotTheCuties_Text_RibbonsLow::
 	.string "The number of [Ribbons] that\n"
 	.string "{STR_VAR_2} wears is {STR_VAR_3}.\p"
 	.string "It says a lot about how much\n"
-	.string "{STR_VAR_1} adores the [Pokémon].$"
+	.string "{STR_VAR_1} adores the D★Frag.$"
 
 TVSpotTheCuties_Text_RibbonsMid::
 	.string "{STR_VAR_2} wears an amazing\n"
 	.string "{STR_VAR_3} [Ribbons]!\p"
 	.string "It speaks volumes about {STR_VAR_1}'s\n"
-	.string "commitment to the [Pokémon]!$"
+	.string "commitment to the D★Frag!$"
 
 TVSpotTheCuties_Text_RibbonsHigh::
 	.string "{STR_VAR_2} wears an incredible\n"
@@ -1874,14 +1874,14 @@ TVSpotTheCuties_Text_RibbonEffort::
 
 TVSpotTheCuties_Text_Outro::
 	.string "…Sigh…\p"
-	.string "[Ribbons] and [Pokémon]…\n"
+	.string "[Ribbons] and D★Frag…\n"
 	.string "They go so wonderfully together!\p"
 	.string "Before I swoon,\n"
 	.string "I bid you all farewell!$"
 
 gTVPokemonNewsBattleFrontierText00::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "We've got some uplifting news from\n"
 	.string "the [Battle Frontier].$"
 
@@ -1977,19 +1977,19 @@ gTVPokemonNewsBattleFrontierText13::
 	.string "Here's to {STR_VAR_1}!$"
 
 gTVPokemonNewsBattleFrontierText14::
-	.string "And to the three [Pokémon], {STR_VAR_1},\n"
+	.string "And to the three D★Frag, {STR_VAR_1},\n"
 	.string "{STR_VAR_2}, and {STR_VAR_3}!\p"
 	.string "Congratulations for your\n"
 	.string "record-breaking performance!$"
 
 gTVPokemonNewsBattleFrontierText15::
-	.string "And to the two [Pokémon], {STR_VAR_1}\n"
+	.string "And to the two D★Frag, {STR_VAR_1}\n"
 	.string "and {STR_VAR_2}!\p"
 	.string "Congratulations for your\n"
 	.string "record-breaking performance!$"
 
 gTVPokemonNewsBattleFrontierText16::
-	.string "And to the four [Pokémon]: {STR_VAR_1}!\p"
+	.string "And to the four D★Frag: {STR_VAR_1}!\p"
 	.string "{STR_VAR_2}!\p"
 	.string "{STR_VAR_3}!$"
 
@@ -2001,8 +2001,8 @@ gTVPokemonNewsBattleFrontierText17::
 gTVPokemonNewsBattleFrontierText18::
 	.string "Let's hope for more record-setting\n"
 	.string "feats from {STR_VAR_1} and the loyal\l"
-	.string "[Pokémon]!\p"
-	.string "That's the news on [Pokémon News]!$"
+	.string "D★Frag!\p"
+	.string "That's the news on D★Frag [News]!$"
 
 gTVWhatsNo1InHoennTodayText00::
 	.string "[What's No. 1 In Hoenn Today]?\n"
@@ -2033,8 +2033,8 @@ gTVWhatsNo1InHoennTodayText02::
 
 gTVWhatsNo1InHoennTodayText03::
 	.string "In one day, {STR_VAR_1} battled\n"
-	.string "wild [Pokémon] {STR_VAR_2} times!\p"
-	.string "Apparently, {STR_VAR_1}'s [Pokémon]\n"
+	.string "wild D★Frag {STR_VAR_2} times!\p"
+	.string "Apparently, {STR_VAR_1}'s D★Frag\n"
 	.string "have grown incomparably stronger.\p"
 	.string "They appear eager to battle anywhere,\n"
 	.string "anytime, and anyhow!$"
@@ -2370,7 +2370,7 @@ gTVSafariFanClubText00::
 	.string "[Reporter]: All right, mates!\n"
 	.string "Tossing them [Safari Balls], are you?\p"
 	.string "You can bet I am here in the [Safari]\n"
-	.string "[Zone] chock-full of amazing [Pokémon]!\p"
+	.string "[Zone] chock-full of amazing D★Frag!\p"
 	.string "Let's get with it and have a chat with\n"
 	.string "this good fellow of a [Safari Guide]!\p"
 	.string "All right, mate, how are the visiting\n"
@@ -2381,7 +2381,7 @@ gTVSafariFanClubText01::
 	.string "hard at it.\p"
 	.string "{STR_VAR_1} is doing especially well.\p"
 	.string "Why, before, {STR_VAR_1} caught\n"
-	.string "{STR_VAR_2} [Pokémon].$"
+	.string "{STR_VAR_2} D★Frag.$"
 
 gTVSafariFanClubText02::
 	.string "The [Trainer] is clever with {POKEBLOCK}S.\n"
@@ -2404,14 +2404,14 @@ gTVSafariFanClubText05::
 	.string "very well.\p"
 	.string "{STR_VAR_1} had it especially bad.\p"
 	.string "Why, before, the [Trainer] only\n"
-	.string "managed to catch {STR_VAR_2} [Pokémon].$"
+	.string "managed to catch {STR_VAR_2} D★Frag.$"
 
 gTVSafariFanClubText06::
 	.string "[Guide]: No one seems to be doing\n"
 	.string "very well.\p"
 	.string "{STR_VAR_1} had it especially bad.\p"
 	.string "Why, before, the [Trainer] didn't\n"
-	.string "catch one [Pokémon]. Not a one!$"
+	.string "catch one D★Frag. Not a one!$"
 
 gTVSafariFanClubText07::
 	.string "The [Trainer] does use {POKEBLOCK}S.\n"
@@ -2439,7 +2439,7 @@ gTVSafariFanClubText10::
 	.string "Until next time, cheerio!$"
 
 ContestLiveUpdates_Text_Intro::
-	.string "“[Pokémon Contest Live Updates]!”\p"
+	.string "“D★Frag [Contest Live Updates]!”\p"
 	.string "MC: Thanks for joining us!\p"
 	.string "We're live from the just-ended\n"
 	.string "{STR_VAR_1} site.\p"
@@ -2448,7 +2448,7 @@ ContestLiveUpdates_Text_Intro::
 	.string "Spectator: {STR_VAR_2}!\p"
 	.string "Spectator: {STR_VAR_3}!\p"
 	.string "MC: As you've just heard, the [Contest]\n"
-	.string "was won by the [Pokémon] {STR_VAR_2}\l"
+	.string "was won by the D★Frag {STR_VAR_2}\l"
 	.string "of {STR_VAR_3}.\p"
 	.string "Spectator: {STR_VAR_2}!\n"
 	.string "You're the best!\p"
@@ -2555,7 +2555,7 @@ ContestLiveUpdates_Text_TookBreak::
 
 ContestLiveUpdates_Text_GotStartled::
 	.string "Spectator: When the {STR_VAR_2} was\n"
-	.string "startled by another [Pokémon]'s appeal,\l"
+	.string "startled by another D★Frag's appeal,\l"
 	.string "I was close to tears.\p"
 	.string "{STR_VAR_2}, you were resilient!\n"
 	.string "Way to go!$"
@@ -2571,7 +2571,7 @@ ContestLiveUpdates_Text_TalkAboutAnotherMon::
 	.string "MC: Well, there you have it. This place\n"
 	.string "is full of the {STR_VAR_1}'s fans!\p"
 	.string "I should also mention that another\n"
-	.string "[Pokémon], {STR_VAR_2}'s {STR_VAR_3}, \l"
+	.string "D★Frag, {STR_VAR_2}'s {STR_VAR_3}, \l"
 	.string "caught my eye.\p"
 	.string "{STR_VAR_2}'s {STR_VAR_3}…$"
 
@@ -2609,7 +2609,7 @@ ContestLiveUpdates_Text_NeverExciting::
 	.string "The audience never got excited by its\n"
 	.string "appeals during the secondary judging.\p"
 	.string "We hope it will stop worrying about\n"
-	.string "other [Pokémon] and learn to pitch\l"
+	.string "other D★Frag and learn to pitch\l"
 	.string "its appeals to the audience more.$"
 
 ContestLiveUpdates_Text_LostBySmallMargin::
@@ -2624,7 +2624,7 @@ ContestLiveUpdates_Text_RepeatedAppeals::
 	.string "It disappointed the [Judge] by\n"
 	.string "repeating the same appeals.\p"
 	.string "It's an unforgivable error in any\n"
-	.string "[Contest], and the [Pokémon] paid.\p"
+	.string "[Contest], and the D★Frag paid.\p"
 	.string "{STR_VAR_1} should feel guilty for\n"
 	.string "this sorry showing.$"
 
@@ -2647,8 +2647,8 @@ ContestLiveUpdates_Text_Outro::
 	.string "You're the [Contest] winner!$"
 
 gTVPokemonBattleUpdateText00::
-	.string "“[Pokémon Battle Update]!”\p"
-	.string "Bringing you the results of [Pokémon]\n"
+	.string "“D★Frag [Battle Update]!”\p"
+	.string "Bringing you the results of D★Frag\n"
 	.string "battles as they come in!$"
 
 gTVPokemonBattleUpdateText01::
@@ -2673,7 +2673,7 @@ gTVPokemonBattleUpdateText04::
 	.string "And for the defeated {STR_VAR_2},\n"
 	.string "we hope for a better result next time!\p"
 	.string "This concludes this episode of\n"
-	.string "“[Pokémon Battle Update]!”$"
+	.string "“D★Frag [Battle Update]!”$"
 
 gTVPokemonBattleUpdateText05::
 	.string "The teams of [Trainers] {STR_VAR_1} and\n"
@@ -2694,7 +2694,7 @@ gTVPokemonBattleUpdateText07::
 	.string "As for the defeated {STR_VAR_2}'s team,\n"
 	.string "we hope for a better result next time!\p"
 	.string "This concludes this episode of\n"
-	.string "“[Pokémon Battle Update]!”$"
+	.string "“D★Frag [Battle Update]!”$"
 
 GabbyAndTy_Text_GabbyPreFirstBattle:
 	.string "[Gabby]: Oh! We've just spotted a tough-\n"
@@ -2787,7 +2787,7 @@ GabbyAndTy_Text_KeepingAnEyeOutForYou:
 
 GabbyAndTy_Text_GabbyNotEnoughMons:
 	.string "[Gabby]: Is there a strong [Trainer]\n"
-	.string "anywhere with a lot of [Pokémon]?$"
+	.string "anywhere with a lot of D★Frag?$"
 
 GabbyAndTy_Text_GiveUsAnInterviewThisTime:
 	.string "[Gabby]: Wow, you are something!\p"
@@ -2819,9 +2819,9 @@ GabbyAndTy_Text_TyPostBattle:
 	.string "Got me some prime footage right here!$"
 
 GabbyAndTy_Text_TyNotEnoughMons:
-	.string "[Ty]: Do you only have the one [Pokémon]\n"
+	.string "[Ty]: Do you only have the one D★Frag\n"
 	.string "and that's it?\p"
-	.string "If you had more [Pokémon], it'd make for\n"
+	.string "If you had more D★Frag, it'd make for\n"
 	.string "better footage, but…$"
 
 GabbyAndTy_Text_TyDefeatFirstTime:
@@ -2915,7 +2915,7 @@ gTVInSearchOfTrainersText08::
 	.string "After our battle, we asked {PLAYER} for\n"
 	.string "a succinct summary.\p"
 	.string "The [Trainer] replied, “{STR_VAR_1}.”\p"
-	.string "{PLAYER}'s [Pokémon] {STR_VAR_2} and\n"
+	.string "{PLAYER}'s D★Frag {STR_VAR_2} and\n"
 	.string "{STR_VAR_3}…\l"
 	.string "And “{STR_VAR_1}”…\p"
 	.string "Mmm! That's deep! There's deep\n"
@@ -2926,7 +2926,7 @@ gTVInSearchOfTrainersText08::
 	.string "See you again on our next broadcast!$"
 
 ContestLadyShow_Text_Intro::
-	.string "“[Pokémon Contest Live Updates]!”\p"
+	.string "“D★Frag [Contest Live Updates]!”\p"
 	.string "MC: Sorry to interrupt the regular\n"
 	.string "programming, and thanks for joining us!\p"
 	.string "We bring you this live from\n"
@@ -2968,7 +2968,7 @@ ContestLadyShow_Text_Lost::
 	.string "My {STR_VAR_2} and I, we did our best…\p"
 	.string "But I feel like I've let down everyone\n"
 	.string "who has supported us through this.\p"
-	.string "MC: I hate to say it, but the [Pokémon]'s\n"
+	.string "MC: I hate to say it, but the D★Frag's\n"
 	.string "coloration is a little wanting.\p"
 	.string "[Beauty]: {STR_VAR_3}, I'm so sorry…\n"
 	.string "I'll do better next time, I swear…\l"
@@ -2986,7 +2986,7 @@ ContestLadyShow_Text_LostBadly::
 	.string "[Beauty]: Nothing went right…\n"
 	.string "For some reason, my {STR_VAR_2}\l"
 	.string "couldn't attract any popularity.\p"
-	.string "MC: I hate to say it, but the [Pokémon]'s\n"
+	.string "MC: I hate to say it, but the D★Frag's\n"
 	.string "coloration is a little wanting.\p"
 	.string "[Beauty]: … … … … … …\n"
 	.string "…Sniff… Waaaaah!\p"

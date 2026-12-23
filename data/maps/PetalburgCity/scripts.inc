@@ -705,7 +705,7 @@ PetalburgCity_Text_WhereIsWally:
 PetalburgCity_Text_AreYouRookieTrainer:
 	.string "Hiya! Are you maybe…\n"
 	.string "A rookie [Trainer]?\p"
-	.string "Do you know what [Pokémon Trainers]\n"
+	.string "Do you know what D★Frag [Trainers]\n"
 	.string "do when they reach a new town?\p"
 	.string "They first check what kind of [Gym]\n"
 	.string "is in the town.$"
@@ -725,7 +725,7 @@ PetalburgCity_Text_WaterReflection:
 	.string "What do you see reflected in your face?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "Let's say you have six [Pokémon].\n"
+	.string "Let's say you have six D★Frag.\n"
 	.string "If you catch another one…\p"
 	.string "It is automatically sent to a [Storage]\n"
 	.string "[Box] over a PC connection.$"
@@ -745,7 +745,7 @@ PetalburgCity_Text_WallyHouseSign:
 PetalburgCity_Text_AreYouATrainer:
 	.string "Excuse me!\p"
 	.string "Let me guess, from the way you're\n"
-	.string "dressed, are you a [Pokémon Trainer]?$"
+	.string "dressed, are you a D★Frag [Trainer]?$"
 
 PetalburgCity_Text_WellMaybeNot:
 	.string "… … … … … …\p"

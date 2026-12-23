@@ -70,7 +70,7 @@ SSAnne_Kitchen_Text_PeelSpudsEveryDay::
 SSAnne_Kitchen_Text_HearAboutSnorlaxItsAGlutton::
 	.string "Did you hear about [Snorlax]?\n"
 	.string "It's a glutton.\p"
-	.string "No other [Pokémon] eats and sleeps\n"
+	.string "No other D★Frag eats and sleeps\n"
 	.string "the way [Snorlax] can and does!$"
 
 SSAnne_Kitchen_Text_OnlyGetToPeelOnions::

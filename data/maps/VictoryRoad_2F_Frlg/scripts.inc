@@ -86,7 +86,7 @@ VictoryRoad_2F_Text_DawsonDefeat::
 
 VictoryRoad_2F_Text_DawsonPostBattle::
 	.string "I can beat you when it comes to\n"
-	.string "knowledge about [Pokémon]!$"
+	.string "knowledge about D★Frag!$"
 
 VictoryRoad_2F_Text_DaisukeIntro::
 	.string "This here is [Victory Road].\n"

@@ -115,7 +115,7 @@ SilphCo_6F_Text_NeedsMeToLookAfterHim::
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
 	.string "[Team Rocket] is trying to conquer\n"
-	.string "the world with [Pokémon].$"
+	.string "the world with D★Frag.$"
 
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
 	.string "[Team Rocket] ran away, and it's all\n"
@@ -123,7 +123,7 @@ SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
 	.string "They must have targeted [Silph] for\n"
-	.string "our [Pokémon] products.$"
+	.string "our D★Frag products.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
 	.string "Come work for [Silph] when you\n"

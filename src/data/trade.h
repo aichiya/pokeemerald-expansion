@@ -42,7 +42,7 @@ static const u8 sText_FourQuestionMarks[] = _("????");
 static const u8 sText_UnusedEmpty[] = _("");
 static const u8 sText_IsThisTradeOkay[] = _("Is this trade okay?");
 static const u8 sText_Cancel[] = _("[Cancel]");
-static const u8 sText_ChooseAPkmn[] = _("Choose a [Pokémon].");
+static const u8 sText_ChooseAPkmn[] = _("Choose a D★Frag.");
 static const u8 sText_Summary[] = _("[Summary]");
 static const u8 sText_Trade[] = _("[Trade]");
 static const u8 sText_CancelTrade[] = _("Cancel trade?");
@@ -51,9 +51,9 @@ static const u8 sText_Summary2[] = _("[Summary]");
 static const u8 sText_Trade2[] = _("[Trade]");
 static const u8 sText_CommunicationStandby[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}Communication standby…\nPlease wait.");
 static const u8 sText_TheTradeHasBeenCanceled[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}The trade has\nbeen canceled.");
-static const u8 sText_OnlyPkmnForBattle[] = _("That's your only\n[Pokémon] for battle.");
+static const u8 sText_OnlyPkmnForBattle[] = _("That's your only\nD★Frag for battle.");
 static const u8 sText_WaitingForYourFriend[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}Waiting for your friend\nto finish…");
-static const u8 sText_YourFriendWantsToTrade[] = _("Your friend wants\nto trade [Pokémon].");
+static const u8 sText_YourFriendWantsToTrade[] = _("Your friend wants\nto trade D★Frag.");
 
 static const struct OamData sOamData_MenuText =
 {

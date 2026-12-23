@@ -233,13 +233,13 @@ Route22_EventScript_LeagueGateSign::
 
 Route22_Text_EarlyRivalIntro::
 	.string "{RIVAL}: Hey! {PLAYER}!\p"
-	.string "You're off to the [Pokémon League]?\n"
+	.string "You're off to the D★Frag [League]?\n"
 	.string "Forget about it!\p"
 	.string "You probably don't have any\n"
 	.string "[Badges], do you?\p"
 	.string "The guard won't let you through\n"
 	.string "without them.\p"
-	.string "By the way, did your [Pokémon] get\n"
+	.string "By the way, did your D★Frag get\n"
 	.string "any stronger?$"
 
 Route22_Text_EarlyRivalDefeat::
@@ -247,7 +247,7 @@ Route22_Text_EarlyRivalDefeat::
 	.string "You just lucked out!$"
 
 Route22_Text_EarlyRivalPostBattle::
-	.string "I heard the [Pokémon League] is\n"
+	.string "I heard the D★Frag [League] is\n"
 	.string "crawling with tough [Trainers].\p"
 	.string "I have to figure out how to get\n"
 	.string "past them.\p"
@@ -265,12 +265,12 @@ Route22_Text_RivalShouldCatchSomeMons::
 Route22_Text_LateRivalIntro::
 	.string "{RIVAL}: What? {PLAYER}!\n"
 	.string "What a surprise to see you here!\p"
-	.string "So you're going to the [Pokémon]\n"
+	.string "So you're going to the D★Frag\n"
 	.string "[League]?\p"
 	.string "You collected all the [Badges], too?\n"
 	.string "That's cool!\p"
 	.string "Then I'll whip you, {PLAYER}, as a\n"
-	.string "warm-up for the [Pokémon League]!\p"
+	.string "warm-up for the D★Frag [League]!\p"
 	.string "Come on!$"
 
 Route22_Text_LateRivalDefeat::
@@ -279,7 +279,7 @@ Route22_Text_LateRivalDefeat::
 
 Route22_Text_LateRivalPostBattle::
 	.string "That loosened me up.\n"
-	.string "I'm ready for the [Pokémon League]!\p"
+	.string "I'm ready for the D★Frag [League]!\p"
 	.string "{PLAYER}, you need more practice.\p"
 	.string "But hey, you know that!\n"
 	.string "I'm out of here. Smell ya!$"
@@ -294,5 +294,5 @@ Route22_Text_LateRivalVictory::
 	.string "あははーッ！$"
 
 Route22_Text_LeagueGateSign::
-	.string "[Pokémon League]\n"
+	.string "D★Frag [League]\n"
 	.string "Front Gate$"

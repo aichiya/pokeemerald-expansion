@@ -3,25 +3,25 @@ MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
 	.string "once. Is that okay?$"
 
 MoveTutor_Text_SwaggerTeach:
-	.string "Heh! My [Pokémon] totally rules!\n"
-	.string "It's cooler than any [Pokémon]!\p"
+	.string "Heh! My D★Frag totally rules!\n"
+	.string "It's cooler than any D★Frag!\p"
 	.string "I was lipping off with a swagger in\n"
 	.string "my step like that when the [Chairman]\l"
 	.string "chewed me out.\p"
 	.string "That took the swagger out of my step.\p"
 	.string "If you'd like, I'll teach the move\n"
-	.string "[Swagger] to a [Pokémon] of yours.$"
+	.string "[Swagger] to a D★Frag of yours.$"
 
 MoveTutor_Text_SwaggerDeclined:
 	.string "What, no? Can't you get into\n"
 	.string "the spirit of things?$"
 
 MoveTutor_Text_SwaggerWhichMon:
-	.string "All right, which [Pokémon] wants to\n"
+	.string "All right, which D★Frag wants to\n"
 	.string "learn how to [Swagger]?$"
 
 MoveTutor_Text_SwaggerTaught:
-	.string "I'll just praise my [Pokémon] from now\n"
+	.string "I'll just praise my D★Frag from now\n"
 	.string "on without the swagger.$"
 
 MoveTutor_Text_RolloutTeach:
@@ -30,7 +30,7 @@ MoveTutor_Text_RolloutTeach:
 	.string "without changing direction?\p"
 	.string "I might even be able to roll\n"
 	.string "that way.\p"
-	.string "Do you think your [Pokémon] will\n"
+	.string "Do you think your D★Frag will\n"
 	.string "want to roll, too?\p"
 	.string "I can teach one the move [Rollout]\n"
 	.string "if you'd like.$"
@@ -41,7 +41,7 @@ MoveTutor_Text_RolloutDeclined:
 
 MoveTutor_Text_RolloutWhichMon:
 	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the [Pokémon] looked like me.$"
+	.string "the D★Frag looked like me.$"
 
 MoveTutor_Text_RolloutTaught:
 	.string "Rolling around in the grass makes me\n"
@@ -53,14 +53,14 @@ MoveTutor_Text_FuryCutterTeach:
 	.string "It's a [Bug]-type move, and it is\n"
 	.string "wickedly cool.\p"
 	.string "It's called [Fury Cutter].\n"
-	.string "Want me to teach it to a [Pokémon]?$"
+	.string "Want me to teach it to a D★Frag?$"
 
 MoveTutor_Text_FuryCutterDeclined:
 	.string "We're not on the same wavelength.$"
 
 MoveTutor_Text_FuryCutterWhichMon:
 	.string "Yay!\n"
-	.string "Show me which [Pokémon] I should teach.$"
+	.string "Show me which D★Frag I should teach.$"
 
 MoveTutor_Text_FuryCutterTaught:
 	.string "I get a thrill watching to see if\n"
@@ -77,11 +77,11 @@ MoveTutor_MimicTeach:
 
 MoveTutor_MimicDeclined:
 	.string "Oh, boo! I wanted to teach [Mimic]\n"
-	.string "to your [Pokémon]!$"
+	.string "to your D★Frag!$"
 
 MoveTutor_Text_MimicWhichMon:
 	.string "Fwofwo! And so I shall!\n"
-	.string "Let me see the [Pokémon]\l"
+	.string "Let me see the D★Frag\l"
 	.string "you wish me to teach.$"
 
 MoveTutor_Text_MimicTaught:
@@ -95,9 +95,9 @@ MoveTutor_Text_MetronomeTeach:
 	.string "Wouldn't it be nice if there were\n"
 	.string "a spell that made money appear when\l"
 	.string "you waggle a finger?\p"
-	.string "If you want, I can teach your [Pokémon]\n"
+	.string "If you want, I can teach your D★Frag\n"
 	.string "the move [Metronome].\p"
-	.string "Money won't appear, but your [Pokémon]\n"
+	.string "Money won't appear, but your D★Frag\n"
 	.string "will waggle a finger. Yes?$"
 
 MoveTutor_Text_MetronomeDeclined:
@@ -106,10 +106,10 @@ MoveTutor_Text_MetronomeDeclined:
 
 MoveTutor_Text_MetronomeWhichMon:
 	.string "Okay! I'll teach it!\n"
-	.string "Which [Pokémon] should I teach?$"
+	.string "Which D★Frag should I teach?$"
 
 MoveTutor_Text_MetronomeTaught:
-	.string "When a [Pokémon] waggles its finger\n"
+	.string "When a D★Frag waggles its finger\n"
 	.string "like a [Metronome], all sorts of nice\l"
 	.string "things happen.\p"
 	.string "Wouldn't it be nice if we could\n"
@@ -120,7 +120,7 @@ MoveTutor_Text_SleepTalkTeach:
 	.string "[Power] to stay awake.\p"
 	.string "She should just take a nap like I do,\n"
 	.string "and [Sleep Talk].\p"
-	.string "I can teach your [Pokémon] how to\n"
+	.string "I can teach your D★Frag how to\n"
 	.string "[Sleep Talk] instead. Interested?$"
 
 MoveTutor_Text_SleepTalkDeclined:
@@ -129,7 +129,7 @@ MoveTutor_Text_SleepTalkDeclined:
 
 MoveTutor_Text_SleepTalkWhichMon:
 	.string "Ah, an appreciative child!\n"
-	.string "Which [Pokémon] should I teach?$"
+	.string "Which D★Frag should I teach?$"
 
 MoveTutor_Text_SleepTalkTaught:
 	.string "I've never once gotten my wife's\n"
@@ -146,16 +146,16 @@ MoveTutor_Text_SubstituteTeach:
 	.string "Of course it's not possible.\n"
 	.string "Giggle…\p"
 	.string "I know! Would you be interested in\n"
-	.string "having a [Pokémon] learn [Substitute]?$"
+	.string "having a D★Frag learn [Substitute]?$"
 
 MoveTutor_Text_SubstituteDeclined:
 	.string "Oh, no?\p"
-	.string "A [Pokémon] can make a copy of\n"
+	.string "A D★Frag can make a copy of\n"
 	.string "itself using it, you know.$"
 
 MoveTutor_Text_SubstituteWhichMon:
 	.string "Giggle…\n"
-	.string "Which [Pokémon] do you want me to\l"
+	.string "Which D★Frag do you want me to\l"
 	.string "teach [Substitute]?$"
 
 MoveTutor_Text_SubstituteTaught:
@@ -174,7 +174,7 @@ MoveTutor_Text_DynamicPunchTeach:
 	.string "What, don't look at me that way!\n"
 	.string "I'm only hitting the ground!\p"
 	.string "Or do you want me to teach your\n"
-	.string "[Pokémon Dynamic Punch]?$"
+	.string "D★Frag [Dynamic Punch]?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
 	.string "Darn! You're even making fun of me?\n"
@@ -182,7 +182,7 @@ MoveTutor_Text_DynamicPunchDeclined:
 
 MoveTutor_Text_DynamicPunchWhichMon:
 	.string "What? You do? You're a good person!\n"
-	.string "Which [Pokémon] should I teach?$"
+	.string "Which D★Frag should I teach?$"
 
 MoveTutor_Text_DynamicPunchTaught:
 	.string "I want you to win at the [Mossdeep Gym]\n"
@@ -196,7 +196,7 @@ MoveTutor_Text_DoubleEdgeTeach:
 	.string "rivals for his attention.\p"
 	.string "He's got appeal with a [Double-Edge].\n"
 	.string "I couldn't even catch his eye.\p"
-	.string "Please, let me teach your [Pokémon]\n"
+	.string "Please, let me teach your D★Frag\n"
 	.string "the move [Double-Edge]!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
@@ -204,7 +204,7 @@ MoveTutor_Text_DoubleEdgeDeclined:
 	.string "Even you rejected me…$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
-	.string "Okay, which [Pokémon] should I teach\n"
+	.string "Okay, which D★Frag should I teach\n"
 	.string "[Double-Edge]?$"
 
 MoveTutor_Text_DoubleEdgeTaught:
@@ -219,7 +219,7 @@ MoveTutor_Text_ExplosionTeach:
 	.string "Seriously, I'm going to cause\n"
 	.string "a huge [Explosion] of popularity!\p"
 	.string "If you overheard that, I'll happily\n"
-	.string "teach [Explosion] to your [Pokémon]!$"
+	.string "teach [Explosion] to your D★Frag!$"
 
 MoveTutor_Text_ExplosionDeclined:
 	.string "Gaah! You're turning me down because\n"
@@ -227,10 +227,10 @@ MoveTutor_Text_ExplosionDeclined:
 
 MoveTutor_Text_ExplosionWhichMon:
 	.string "Fine! An [Explosion] it is!\n"
-	.string "Which [Pokémon] wants to blow up?$"
+	.string "Which D★Frag wants to blow up?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "For a long time, I've taught [Pokémon]\n"
+	.string "For a long time, I've taught D★Frag\n"
 	.string "how to use [Explosion], but I've yet\l"
 	.string "to ignite my own [Explosion]…\p"
 	.string "Maybe it's because deep down,\n"

@@ -18,7 +18,7 @@ SevenIsland_SevaultCanyon_Text_CyndyPostBattle::
 
 SevenIsland_SevaultCanyon_Text_EvanIntro::
 	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest [Pokémon]…\p"
+	.string "have the strongest D★Frag…\p"
 	.string "It doesn't mean a thing if you don't\n"
 	.string "know how to use them properly!$"
 
@@ -27,9 +27,9 @@ SevenIsland_SevaultCanyon_Text_EvanDefeat::
 
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
 	.string "You see them every so often,\n"
-	.string "[Trainers] with awesome [Pokémon]\l"
+	.string "[Trainers] with awesome D★Frag\l"
 	.string "who have no idea what to do.\p"
-	.string "Before training [Pokémon], [Trainers]\n"
+	.string "Before training D★Frag, [Trainers]\n"
 	.string "themselves need to grow up.$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::

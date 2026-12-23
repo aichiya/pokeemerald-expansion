@@ -41,18 +41,18 @@ Route2_EastBuilding_EventScript_Rocker::
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
 	.string "Hi! Remember me?\n"
 	.string "I'm one of [Prof. Oak]'s [Aides].\p"
-	.string "If your [Pokédex] has complete data\n"
+	.string "If your NCꕤPDA has complete data\n"
 	.string "on ten species, I'm supposed to\l"
 	.string "give you a reward.\p"
 	.string "[Prof. Oak] entrusted me with\n"
 	.string "HM05 for you.\p"
 	.string "So, {PLAYER}, let me ask you.\p"
 	.string "Have you gathered data on at least\n"
-	.string "ten kinds of [Pokémon]?$"
+	.string "ten kinds of D★Frag?$"
 
 Route2_EastBuilding_Text_GreatHereYouGo::
 	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of [Pokémon]!\p"
+	.string "{STR_VAR_3} kinds of D★Frag!\p"
 	.string "Congratulations!\n"
 	.string "Here you go!$"
 
@@ -67,5 +67,5 @@ Route2_EastBuilding_Text_ExplainHM05::
 	.string "of caves and dungeons.$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
-	.string "Once a [Pokémon] learns [Flash], you\n"
+	.string "Once a D★Frag learns [Flash], you\n"
 	.string "can get through [Rock Tunnel].$"

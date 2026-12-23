@@ -140,14 +140,14 @@ FuchsiaCity_EventScript_OmanyteSign::
 
 FuchsiaCity_Text_DidYouTrySafariGame::
 	.string "Did you try the [Safari Game]?\p"
-	.string "There are some rare [Pokémon] that\n"
+	.string "There are some rare D★Frag that\n"
 	.string "can only be caught there.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
 	.string "The [Safari Zone] has a zoo in front\n"
 	.string "of the entrance.\p"
 	.string "Out back is the [Safari Game] for\n"
-	.string "catching [Pokémon].$"
+	.string "catching D★Frag.$"
 
 FuchsiaCity_Text_WheresSara::
 	.string "[Erik]: Where's [Sara]?\n"
@@ -157,14 +157,14 @@ FuchsiaCity_Text_ItemBallInThere::
 	.string "That item ball in there…\n"
 	.string "Were you wanting that?\p"
 	.string "Me, too!\n"
-	.string "…Huh? That's a [Pokémon]?$"
+	.string "…Huh? That's a D★Frag?$"
 
 FuchsiaCity_Text_CitySign::
 	.string "[Fuchsia City]\n"
 	.string "Behold! It's Passion Pink!$"
 
 FuchsiaCity_Text_SafariZoneSign::
-	.string "[Pokémon Paradise]\n"
+	.string "D★Frag [Paradise]\n"
 	.string "[Safari Zone]$"
 
 FuchsiaCity_Text_SafariGameSign::
@@ -176,7 +176,7 @@ FuchsiaCity_Text_WardensHomeSign::
 	.string "[Warden's Home]$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign::
-	.string "[Pokémon Paradise]!\n"
+	.string "D★Frag [Paradise]!\n"
 	.string "Welcome to the [Safari Zone]!\l"
 	.string "[Safari Zone Office]$"
 
@@ -195,7 +195,7 @@ FuchsiaCity_Text_VoltorbSign::
 
 FuchsiaCity_Text_KangaskhanSign::
 	.string "Name: [Kangaskhan]\p"
-	.string "A maternal [Pokémon] that raises its\n"
+	.string "A maternal D★Frag that raises its\n"
 	.string "young in a pouch on its belly.$"
 
 FuchsiaCity_Text_SlowpokeSign::
@@ -208,12 +208,12 @@ FuchsiaCity_Text_LaprasSign::
 
 FuchsiaCity_Text_OmanyteSign::
 	.string "Name: [Omanyte]\n"
-	.string "An extremely rare [Pokémon] that was\l"
+	.string "An extremely rare D★Frag that was\l"
 	.string "regenerated from a fossil.$"
 
 FuchsiaCity_Text_KabutoSign::
 	.string "Name: [Kabuto]\n"
-	.string "An extremely rare [Pokémon] that was\l"
+	.string "An extremely rare D★Frag that was\l"
 	.string "regenerated from a fossil.$"
 
 @ Unused. May have been meant to be the placeholder text for the zoo mons, similar to RB's "!" text
@@ -227,17 +227,17 @@ Text_SubstituteTeach::
 	.string "baby…\p"
 	.string "And snuggle in the mother\n"
 	.string "[Kangaskhan]'s belly pouch.\p"
-	.string "But only [Pokémon] can use the\n"
+	.string "But only D★Frag can use the\n"
 	.string "technique [Substitute]…\p"
 	.string "Want me to teach [Substitute] to\n"
-	.string "one of your [Pokémon]?$"
+	.string "one of your D★Frag?$"
 
 Text_SubstituteDeclined::
 	.string "Oh, really?\n"
 	.string "[Substitute] seems so fun…$"
 
 Text_SubstituteWhichMon::
-	.string "Which [Pokémon] wants to learn\n"
+	.string "Which D★Frag wants to learn\n"
 	.string "[Substitute]?$"
 
 Text_SubstituteTaught::
@@ -247,5 +247,5 @@ Text_SubstituteTaught::
 FuchsiaCity_Text_MyFatherIsGymLeader::
 	.string "My father is the [Gym Leader] of\n"
 	.string "this town.\p"
-	.string "I'm training to use [Poison Pokémon]\n"
+	.string "I'm training to use [Poison] D★Frag\n"
 	.string "as well as my father.$"

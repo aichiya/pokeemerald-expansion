@@ -72,7 +72,7 @@ EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 	.string "That's good! Looking real good!\p"
 	.string "All right! You and me, let's enjoy\n"
 	.string "a battle that can only be staged\l"
-	.string "here in the [Pokémon League]!$"
+	.string "here in the D★Frag [League]!$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
 	.string "Well, how do you like that? I lost!\n"

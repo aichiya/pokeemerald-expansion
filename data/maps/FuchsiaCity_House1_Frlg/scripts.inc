@@ -30,6 +30,6 @@ FuchsiaCity_House1_Text_BillIsMyGrandson::
 	.string "even as a child!$"
 
 FuchsiaCity_House1_Text_BillFilesHisOwnMonData::
-	.string "[Bill] files his own [Pokémon] data on\n"
+	.string "[Bill] files his own D★Frag data on\n"
 	.string "his PC.\p"
 	.string "Did he show you?$"

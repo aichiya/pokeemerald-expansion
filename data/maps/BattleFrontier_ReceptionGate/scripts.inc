@@ -298,7 +298,7 @@ BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay:
 	.string "Please step this way!$"
 
 BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier:
-	.string "The front lines of [Pokémon] battling!\n"
+	.string "The front lines of D★Frag battling!\n"
 	.string "Welcome to the [Battle Frontier]!$"
 
 BattleFrontier_ReceptionGate_Text_IssueFrontierPass:
@@ -385,7 +385,7 @@ BattleFrontier_ReceptionGate_Text_BattleFactoryInfo:
 
 BattleFrontier_ReceptionGate_Text_BattlePikeInfo:
 	.string "The [Battle Pike] is the building shaped\n"
-	.string "like a [Pokémon] at the center-left of\l"
+	.string "like a D★Frag at the center-left of\l"
 	.string "the [Battle Frontier].\p"
 	.string "An event called the Battle Choice\n"
 	.string "is conducted there.$"
@@ -426,11 +426,11 @@ BattleFrontier_ReceptionGate_Text_LevelModeInfo:
 	.string "two courses--Level 50 and Open Level.$"
 
 BattleFrontier_ReceptionGate_Text_Level50Info:
-	.string "The Level 50 course is open to [Pokémon]\n"
+	.string "The Level 50 course is open to D★Frag\n"
 	.string "up to and including Level 50.\p"
 	.string "Please keep in mind, however, that\n"
 	.string "no [Trainer] you face will have any\l"
-	.string "[Pokémon] below Level 50.\p"
+	.string "D★Frag below Level 50.\p"
 	.string "This course is the entry level for\n"
 	.string "battles at the [Battle Frontier].\p"
 	.string "To begin, we hope you will challenge\n"
@@ -438,30 +438,30 @@ BattleFrontier_ReceptionGate_Text_Level50Info:
 
 BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
 	.string "The Open Level course places no limit\n"
-	.string "on the levels of [Pokémon] entering\l"
+	.string "on the levels of D★Frag entering\l"
 	.string "challenges.\p"
 	.string "The levels of your opponents will\n"
 	.string "be adjusted to match the levels of\l"
-	.string "your [Pokémon].\p"
+	.string "your D★Frag.\p"
 	.string "However, no [Trainer] you face will\n"
-	.string "have any [Pokémon] below Level 60.$"
+	.string "have any D★Frag below Level 60.$"
 
 BattleFrontier_ReceptionGate_Text_MonEntryInfo:
-	.string "Virtually any kind of [Pokémon] may take\n"
+	.string "Virtually any kind of D★Frag may take\n"
 	.string "on the challenges at all facilities.\p"
-	.string "[Eggs] and certain kinds of [Pokémon],\n"
+	.string "[Eggs] and certain kinds of D★Frag,\n"
 	.string "however, are not permitted.\p"
-	.string "The numbers of [Pokémon] required for\n"
+	.string "The numbers of D★Frag required for\n"
 	.string "challenges will depend on the facility.\p"
 	.string "At all facilities, however, two or more\n"
-	.string "of the same kind of [Pokémon] are not\l"
+	.string "of the same kind of D★Frag are not\l"
 	.string "permitted.$"
 
 BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
 	.string "When entering a challenge at a [Battle]\n"
-	.string "[Frontier] facility, [Pokémon] may not\l"
+	.string "[Frontier] facility, D★Frag may not\l"
 	.string "be holding the same kind of item.\p"
-	.string "Please make sure that all [Pokémon]\n"
+	.string "Please make sure that all D★Frag\n"
 	.string "entering a challenge are holding\l"
 	.string "different items.$"
 

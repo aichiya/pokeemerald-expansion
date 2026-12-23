@@ -21,7 +21,7 @@ CeladonCity_House1_Text_SlotsReelInTheDough::
 CeladonCity_House1_Text_ShippedMonsAsSlotPrizes::
 	.string "[Chief]!\p"
 	.string "We just shipped two thousand\n"
-	.string "more [Pokémon] as slot prizes\l"
+	.string "more D★Frag as slot prizes\l"
 	.string "again today!$"
 
 CeladonCity_House1_Text_DontTouchGameCornerPoster::

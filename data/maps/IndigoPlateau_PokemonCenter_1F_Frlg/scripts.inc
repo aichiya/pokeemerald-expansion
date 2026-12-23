@@ -71,7 +71,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
 	.string "Yo!\n"
 	.string "Champ in the making!\p"
-	.string "At the [Pokémon League], you will\n"
+	.string "At the D★Frag [League], you will\n"
 	.string "face the [Elite Four] all in a row.\p"
 	.string "If you lose, you have to start all\n"
 	.string "over again!\p"
@@ -89,13 +89,13 @@ IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
 	.string "your time coming here.\p"
 	.string "[Lorelei] of the [Elite Four] is\n"
 	.string "absent, you see.\p"
-	.string "As a result, the [Pokémon League] is\n"
+	.string "As a result, the D★Frag [League] is\n"
 	.string "closed for the time being.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
-	.string "[Agatha]'s [Ghost]-type [Pokémon] are\n"
+	.string "[Agatha]'s [Ghost]-type D★Frag are\n"
 	.string "horrifically terrifying in toughness.\p"
-	.string "I took my [Fighting]-type [Pokémon]\n"
+	.string "I took my [Fighting]-type D★Frag\n"
 	.string "and raised them to the max.\p"
 	.string "I went at [Agatha] feeling pretty\n"
 	.string "confident, but she whupped us.\p"

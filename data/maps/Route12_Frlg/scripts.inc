@@ -57,7 +57,7 @@ Route12_EventScript_FishingSign::
 	end
 
 Route12_Text_MonSprawledOutInSlumber::
-	.string "A [Pokémon] is sprawled out in\n"
+	.string "A D★Frag is sprawled out in\n"
 	.string "a deep and comfortable slumber.$"
 
 Text_SnorlaxWokeUp::
@@ -96,7 +96,7 @@ Route12_Text_ChipDefeat::
 
 Route12_Text_ChipPostBattle::
 	.string "With a better [Rod], I could catch\n"
-	.string "better [Pokémon]…$"
+	.string "better D★Frag…$"
 
 Route12_Text_JustinIntro::
 	.string "I'm searching for a [Moon Stone].\n"
@@ -106,13 +106,13 @@ Route12_Text_JustinDefeat::
 	.string "Oww!$"
 
 Route12_Text_JustinPostBattle::
-	.string "I could have made my [Pokémon]\n"
+	.string "I could have made my D★Frag\n"
 	.string "evolve with a [Moon Stone].\p"
 	.string "I would have won then, I bet.$"
 
 Route12_Text_LucaIntro::
 	.string "Electricity is my specialty.\p"
-	.string "I don't know a thing about [Pokémon]\n"
+	.string "I don't know a thing about D★Frag\n"
 	.string "of the sea, though.$"
 
 Route12_Text_LucaDefeat::
@@ -120,10 +120,10 @@ Route12_Text_LucaDefeat::
 
 Route12_Text_LucaPostBattle::
 	.string "Water conducts electricity, so you\n"
-	.string "should zap sea [Pokémon].$"
+	.string "should zap sea D★Frag.$"
 
 Route12_Text_HankIntro::
-	.string "The [Fishing Fool] versus [Pokémon]\n"
+	.string "The [Fishing Fool] versus D★Frag\n"
 	.string "[Kid]!$"
 
 Route12_Text_HankDefeat::
@@ -132,7 +132,7 @@ Route12_Text_HankDefeat::
 Route12_Text_HankPostBattle::
 	.string "I guess you get to be good at\n"
 	.string "what you like.\p"
-	.string "Well, you beat me at [Pokémon],\n"
+	.string "Well, you beat me at D★Frag,\n"
 	.string "but you can't top me at fishing.$"
 
 Route12_Text_ElliotIntro::
@@ -183,7 +183,7 @@ Route12_Text_JesNotEnoughMons::
 	.string "[Jes]: [Gia] and I, we'll be\n"
 	.string "together forever.\p"
 	.string "We won't battle unless you have\n"
-	.string "two [Pokémon] of your own.$"
+	.string "two D★Frag of your own.$"
 
 Route12_Text_GiaIntro::
 	.string "[Gia]: Hey, [Jes]…\p"
@@ -199,4 +199,4 @@ Route12_Text_GiaPostBattle::
 Route12_Text_GiaNotEnoughMons::
 	.string "[Gia]: I can't bear to battle\n"
 	.string "without my [Jes]!\p"
-	.string "Don't you have one more [Pokémon]?$"
+	.string "Don't you have one more D★Frag?$"

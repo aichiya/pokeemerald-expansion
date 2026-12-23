@@ -1,7 +1,7 @@
 
 gPokeNewsTextSlateport_Upcoming::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "[Slateport]'s most popular kind of guy,\n"
 	.string "the [Energy Guru], is in the news again!\p"
 	.string "He promises to, “Stupendously go for\n"
@@ -12,11 +12,11 @@ gPokeNewsTextSlateport_Upcoming::
 	.string "money. That'll be good…”\p"
 	.string "It sounds like a trip to [Slateport]\n"
 	.string "would be well worth your while that day.\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextSlateport_Ongoing::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "This is the news you've all been\n"
 	.string "waiting for!\p"
 	.string "[Slateport's Energy Guru] is going\n"
@@ -26,11 +26,11 @@ gPokeNewsTextSlateport_Ongoing::
 	.string "A trip to [Slateport City] sounds\n"
 	.string "worthwhile. Why not visit and shop\l"
 	.string "to your heart's content?\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextSlateport_Ending::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "This is the news you've all been\n"
 	.string "waiting for!\p"
 	.string "[Slateport's Energy Guru] is going\n"
@@ -41,22 +41,22 @@ gPokeNewsTextSlateport_Ending::
 	.string "still has ample merchandise left.\p"
 	.string "Why not visit [Slateport City] for\n"
 	.string "a most enjoyable shopping trip?\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextGameCorner_Upcoming::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "It's approaching!\n"
 	.string "It's finally coming!\p"
 	.string "The [Game Corner]'s service day will be\n"
 	.string "here in just this many days: {STR_VAR_1}!\p"
 	.string "Even those who are usually unlucky\n"
 	.string "may be lucky on this particular day!\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextGameCorner_Ongoing::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "It's here!\n"
 	.string "It's finally arrived!\p"
 	.string "[Game Corner]'s service day has finally\n"
@@ -65,11 +65,11 @@ gPokeNewsTextGameCorner_Ongoing::
 	.string "and [Roulette]?\p"
 	.string "The location is [Mauville City].\n"
 	.string "This is the place!\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextGameCorner_Ending::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "It's here!\n"
 	.string "It's finally arrived!\p"
 	.string "[Game Corner]'s service day has finally\n"
@@ -78,22 +78,22 @@ gPokeNewsTextGameCorner_Ending::
 	.string "and [Roulette]?\p"
 	.string "Time is limited and has almost run out.\n"
 	.string "The location is [Mauville City].\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextLilycove_Upcoming::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "We've just received wonderful news\n"
 	.string "from [Lilycove Department Store].\p"
 	.string "The [Department Store]'s clear-out sale\n"
 	.string "will be in just this many days: {STR_VAR_1}!\p"
 	.string "That thingamajig or that doodad that\n"
 	.string "you've always wanted could be yours!\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextLilycove_Ongoing::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "This is the news you've all been\n"
 	.string "waiting for!\p"
 	.string "[Lilycove Department Store]'s clear-out\n"
@@ -102,11 +102,11 @@ gPokeNewsTextLilycove_Ongoing::
 	.string "you've always dreamt about…\p"
 	.string "You may be in for fateful encounters\n"
 	.string "with them all!\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextLilycove_Ending::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "This is the news you've all been\n"
 	.string "waiting for!\p"
 	.string "[Lilycove Department Store]'s clear-out\n"
@@ -115,11 +115,11 @@ gPokeNewsTextLilycove_Ending::
 	.string "you've always dreamt about…\p"
 	.string "You may be in for fateful encounters\n"
 	.string "with them all!\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextBlendMaster_Upcoming::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "We have big news for everyone\n"
 	.string "involved in the making of {POKEBLOCK}S.\p"
 	.string "The legendary [Blend Master] will be\n"
@@ -131,11 +131,11 @@ gPokeNewsTextBlendMaster_Upcoming::
 	.string "Those people who want to make great\n"
 	.string "{POKEBLOCK}S or see the [Master] in action\l"
 	.string "are urged to save their [Berries].\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextBlendMaster_Ongoing::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "We have big news for everyone\n"
 	.string "involved in the making of {POKEBLOCK}S.\p"
 	.string "The legendary [Blend Master] has\n"
@@ -146,11 +146,11 @@ gPokeNewsTextBlendMaster_Ongoing::
 	.string "Those people who want to make great\n"
 	.string "{POKEBLOCK}S or see the [Master] in action\l"
 	.string "should hurry to [Lilycove].\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"
 
 gPokeNewsTextBlendMaster_Ending::
 	.string "Greetings!\n"
-	.string "It's time for [Pokémon News].\p"
+	.string "It's time for D★Frag [News].\p"
 	.string "It's incredible!\n"
 	.string "Too incredible, even!\p"
 	.string "The [Berry Blender] is spinning at\n"
@@ -162,4 +162,4 @@ gPokeNewsTextBlendMaster_Ending::
 	.string "If you haven't seen the [Master] in\n"
 	.string "action, don't waste this chance!\l"
 	.string "Head to [Lilycove] right now!\p"
-	.string "That's the news on [Pokémon News].$"
+	.string "That's the news on D★Frag [News].$"

@@ -309,7 +309,7 @@ TrainerTower_Lobby_Text_HereAreTheResults::
 TrainerTower_Lobby_Text_NeedTwoMonsForDouble::
 	.string "This is a two-on-two battle.\p"
 	.string "You may not battle unless you have\n"
-	.string "at least two [Pokémon].$"
+	.string "at least two D★Frag.$"
 
 TrainerTower_Lobby_Text_ExplainTrainerTower::
 	.string "Here at [Trainer Tower], there is an\n"

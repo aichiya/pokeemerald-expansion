@@ -288,13 +288,13 @@ TwoIsland_Text_BuyRareItemsHere::
 TwoIsland_Text_OldWomanLivesOutOnCape::
 	.string "There's an old woman who lives in\n"
 	.string "a cottage out on the cape.\p"
-	.string "She gives the eye to [Pokémon].\n"
+	.string "She gives the eye to D★Frag.\n"
 	.string "It's a bit unnerving.$"
 
 TwoIsland_Text_HaveYouTriedJumpingGame::
 	.string "Boing! Boing!\n"
 	.string "Have you tried the jumping game?\p"
-	.string "The [Pokémon] you can enter…\n"
+	.string "The D★Frag you can enter…\n"
 	.string "Boing!\p"
 	.string "Some go boing!\p"
 	.string "And some go boooooooing!\p"

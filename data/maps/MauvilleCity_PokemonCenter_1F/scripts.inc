@@ -48,6 +48,6 @@ MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
 	.string "A [Record Corner] opened upstairs in\n"
-	.string "the [Pokémon Center].\p"
+	.string "the D★Frag [Center].\p"
 	.string "I don't know what it's about, but it\n"
 	.string "sounds fun. I'll go check it out!$"

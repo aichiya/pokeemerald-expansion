@@ -113,18 +113,18 @@ SilphCo_5F_Text_Grunt2PostBattle::
 	.string "[Koffing] evolves into [Weezing]!$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
-	.string "It's a [Pokémon Report]!\p"
-	.string "[Pokémon Lab] created [Porygon],\n"
-	.string "the first virtual-reality [Pokémon].$"
+	.string "It's a D★Frag [Report]!\p"
+	.string "D★Frag [Lab] created [Porygon],\n"
+	.string "the first virtual-reality D★Frag.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
-	.string "It's a [Pokémon Report]!\p"
-	.string "Over 350 [Pokémon] techniques have\n"
+	.string "It's a D★Frag [Report]!\p"
+	.string "Over 350 D★Frag techniques have\n"
 	.string "been confirmed.$"
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
-	.string "It's a [Pokémon Report]!\p"
-	.string "Some [Pokémon] have been confirmed\n"
+	.string "It's a D★Frag [Report]!\p"
+	.string "Some D★Frag have been confirmed\n"
 	.string "to evolve when they are traded.$"
 
 SilphCo_5F_Text_FloorSign::
@@ -135,6 +135,6 @@ SilphCo_5F_Text_RocketBossLookingForStrongMons::
 	.string "Those thugs that took over our\n"
 	.string "building…\p"
 	.string "Their [Boss] said he was looking for\n"
-	.string "strong [Pokémon].\p"
+	.string "strong D★Frag.\p"
 	.string "I hope our [President] managed to\n"
 	.string "avoid trouble…$"

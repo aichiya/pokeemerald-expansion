@@ -272,24 +272,24 @@ Route101_Text_DontLeaveMe:
 Route101_Text_YouSavedMe:
 	.string "[Prof. Birch]: Whew…\p"
 	.string "I was in the tall grass studying wild\n"
-	.string "[Pokémon] when I was jumped.\p"
+	.string "D★Frag when I was jumped.\p"
 	.string "You saved me.\n"
 	.string "Thanks a lot!\p"
 	.string "Oh?\p"
 	.string "Hi, you're {PLAYER}{KUN}!\p"
 	.string "This is not the place to chat, so come\n"
-	.string "by my [Pokémon Lab] later, okay?$"
+	.string "by my D★Frag [Lab] later, okay?$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "If [Pokémon] get tired, take them to\n"
-	.string "a [Pokémon Center].\p"
-	.string "There's a [Pokémon Center] in [Oldale]\n"
+	.string "If D★Frag get tired, take them to\n"
+	.string "a D★Frag [Center].\p"
+	.string "There's a D★Frag [Center] in [Oldale]\n"
 	.string "[Town] right close by.$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "Wild [Pokémon] will jump out at you in\n"
+	.string "Wild D★Frag will jump out at you in\n"
 	.string "tall grass.\p"
-	.string "If you want to catch [Pokémon], you have\n"
+	.string "If you want to catch D★Frag, you have\n"
 	.string "to go into the tall grass and search.$"
 
 Route101_Text_RouteSign:

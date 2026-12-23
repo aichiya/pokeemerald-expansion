@@ -848,14 +848,14 @@ Text_DreamEaterTeach::
 	.string "And…\n"
 	.string "I learned how to eat dreams…\p"
 	.string "Oogh, this is too spooky!\p"
-	.string "Let me teach it to a [Pokémon] so\n"
+	.string "Let me teach it to a D★Frag so\n"
 	.string "I can forget about it!$"
 
 Text_DreamEaterDeclined::
 	.string "…Snore…$"
 
 Text_DreamEaterWhichMon::
-	.string "Which [Pokémon] wants to learn\n"
+	.string "Which D★Frag wants to learn\n"
 	.string "[Dream Eater]?$"
 
 Text_DreamEaterTaught::
@@ -869,7 +869,7 @@ PewterCity_Text_ClefairyCameFromMoon::
 	.string "fell on [Mt. Moon].$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-	.string "There aren't many serious [Pokémon]\n"
+	.string "There aren't many serious D★Frag\n"
 	.string "[Trainers] here.\p"
 	.string "They're all like [Bug Catchers],\n"
 	.string "you know, just hobbyists.\p"
@@ -902,7 +902,7 @@ PewterCity_Text_ThatsRightItsHardWork::
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
 	.string "I'm spraying [Repel] to keep wild\n"
-	.string "[Pokémon] out of my garden!$"
+	.string "D★Frag out of my garden!$"
 
 PewterCity_Text_BrocksLookingForChallengersFollowMe::
 	.string "You're a [Trainer], right?\p"
@@ -915,12 +915,12 @@ PewterCity_Text_GoTakeOnBrock::
 
 PewterCity_Text_TrainerTipsEarningEXP::
 	.string "[Trainer Tips]\p"
-	.string "All [Pokémon] that appear in battle,\n"
+	.string "All D★Frag that appear in battle,\n"
 	.string "however briefly, earn [Exp] Points.$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
 	.string "[Notice]!\p"
-	.string "Thieves have been stealing [Pokémon]\n"
+	.string "Thieves have been stealing D★Frag\n"
 	.string "fossils from [Mt. Moon].\p"
 	.string "Please call the [Pewter Police] if\n"
 	.string "you have any information.$"
@@ -931,7 +931,7 @@ PewterCity_Text_MuseumOfScience::
 PewterCity_Text_GymSign::
 	.string "[Pewter City Pokémon Gym]\n"
 	.string "[Leader]: [Brock]\l"
-	.string "The Rock-Solid [Pokémon Trainer]!$"
+	.string "The Rock-Solid D★Frag [Trainer]!$"
 
 PewterCity_Text_CitySign::
 	.string "[Pewter City]\n"

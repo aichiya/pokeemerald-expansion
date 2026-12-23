@@ -37,7 +37,7 @@ CeruleanCity_PokemonCenter_1F_EventScript_Lass::
 CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons::
 	.string "That [Bill]!\p"
 	.string "I heard that he'll do whatever it\n"
-	.string "takes to get rare [Pokémon].\p"
+	.string "takes to get rare D★Frag.\p"
 	.string "He's not above doing all sorts\n"
 	.string "of things, I've heard.$"
 
@@ -47,16 +47,16 @@ CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac::
 	.string "I think people are just jealous of\n"
 	.string "[Bill], though.\p"
 	.string "Who wouldn't want to boast about\n"
-	.string "their [Pokémon]?$"
+	.string "their D★Frag?$"
 
 CeruleanCity_PokemonCenter_1F_Text_BillCollectsRareMons::
-	.string "[Bill] has lots of [Pokémon]!\n"
+	.string "[Bill] has lots of D★Frag!\n"
 	.string "He collects rare ones, too!$"
 
 CeruleanCity_PokemonCenter_1F_Text_TryTradingUpstairs::
 	.string "Why don't you go upstairs and try\n"
-	.string "trading [Pokémon] with your friends?\p"
+	.string "trading D★Frag with your friends?\p"
 	.string "You could get a lot more variety\n"
 	.string "by trading.\p"
-	.string "The [Pokémon] you get in trades grow\n"
+	.string "The D★Frag you get in trades grow\n"
 	.string "quickly, too.$"

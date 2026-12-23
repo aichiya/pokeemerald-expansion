@@ -276,7 +276,7 @@ static const u8 gText_MysteryEventsCantUse[] = _("[Mystery Events] can't be used
 
 static const u8 gText_ContinueMenuPlayer[] = _("[Player]");
 static const u8 gText_ContinueMenuTime[] = _("[Time]");
-static const u8 gText_ContinueMenuPokedex[] = _("NC{EMOJI_IRRITATED}PDA");
+static const u8 gText_ContinueMenuPokedex[] = _("NCꕤPDA");
 static const u8 gText_ContinueMenuBadges[] = _("[Badges]");
 
 #define MENU_LEFT 2

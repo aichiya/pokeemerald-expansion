@@ -1,6 +1,6 @@
 Route102_Text_CalvinIntro:
-	.string "If you have [Pokémon] with you, then\n"
-	.string "you're an official [Pokémon Trainer]!\l"
+	.string "If you have D★Frag with you, then\n"
+	.string "you're an official D★Frag [Trainer]!\l"
 	.string "You can't say no to my challenge!$"
 
 Route102_Text_CalvinDefeated:
@@ -23,7 +23,7 @@ Route102_Text_CalvinRegisterShort:
 
 Route102_Text_CalvinRematchIntro:
 	.string "Ever since I lost to you, I desperately\n"
-	.string "trained my [Pokémon].\l"
+	.string "trained my D★Frag.\l"
 	.string "You can't say no to my challenge!$"
 
 Route102_Text_CalvinRematchDefeated:
@@ -48,7 +48,7 @@ Route102_Text_AllenPostBattle:
 
 Route102_Text_RickIntro:
 	.string "Hahah! Our eyes met!\n"
-	.string "I'll take you on with my [Bug Pokémon]!$"
+	.string "I'll take you on with my [Bug] D★Frag!$"
 
 Route102_Text_RickDefeated:
 	.string "Ow! Down and out!$"
@@ -67,7 +67,7 @@ Route102_Text_TianaDefeated:
 
 Route102_Text_TianaPostBattle:
 	.string "To keep winning my way up, I see that\n"
-	.string "I have to catch more [Pokémon].$"
+	.string "I have to catch more D★Frag.$"
 
 Route103_Text_DaisyIntro:
 	.string "Did you feel the tug of our\n"
@@ -95,7 +95,7 @@ Route103_Text_AmyPostBattle:
 
 Route103_Text_AmyNotEnoughPokemon:
 	.string "[Amy]: Uh-oh, you have only one\n"
-	.string "[Pokémon] with you.\l"
+	.string "D★Frag with you.\l"
 	.string "You can't battle us like that.$"
 
 Route103_Text_LivIntro:
@@ -116,7 +116,7 @@ Route103_Text_AmyLivRegister:
 
 Route103_Text_LivNotEnoughPokemon:
 	.string "[Liv]: If you want to battle us,\n"
-	.string "you have to have two [Pokémon]!\l"
+	.string "you have to have two D★Frag!\l"
 	.string "It's not fair if you don't!$"
 
 Route103_Text_AmyRematchIntro:
@@ -135,7 +135,7 @@ Route103_Text_AmyRematchPostBattle:
 
 Route103_Text_AmyRematchNotEnoughPokemon:
 	.string "[Amy]: Uh-oh, you have only one\n"
-	.string "[Pokémon] with you.\l"
+	.string "D★Frag with you.\l"
 	.string "You can't battle us like that.$"
 
 Route103_Text_LivRematchIntro:
@@ -153,7 +153,7 @@ Route103_Text_LivRematchPostBattle:
 
 Route103_Text_LivRematchNotEnoughPokemon:
 	.string "[Liv]: If you want to battle us, you\n"
-	.string "have to have two [Pokémon]!\l"
+	.string "have to have two D★Frag!\l"
 	.string "It's not fair if you don't!$"
 
 Route103_Text_AndrewIntro:
@@ -170,32 +170,32 @@ Route103_Text_AndrewPostBattle:
 	.string "Grrrrr…$"
 
 Route103_Text_MiguelIntro:
-	.string "My [Pokémon] is delightfully adorable!\n"
+	.string "My D★Frag is delightfully adorable!\n"
 	.string "Don't be shy--I'll show you!$"
 
 Route103_Text_MiguelDefeated:
 	.string "Oh, my gosh!\n"
-	.string "My darling [Pokémon]!$"
+	.string "My darling D★Frag!$"
 
 Route103_Text_MiguelPostBattle:
-	.string "My delightful [Pokémon] looks darling\n"
+	.string "My delightful D★Frag looks darling\n"
 	.string "even when it's fainted!$"
 
 Route103_Text_MiguelRegister:
 	.string "I'll get you to come out and look in\n"
-	.string "on my delightful [Pokémon] again!$"
+	.string "on my delightful D★Frag again!$"
 
 Route103_Text_MiguelRematchIntro:
 	.string "Hi, you! My delightfully adorable\n"
-	.string "[Pokémon] has become more darling!$"
+	.string "D★Frag has become more darling!$"
 
 Route103_Text_MiguelRematchDefeated:
 	.string "Oh!\n"
-	.string "My darling [Pokémon]!$"
+	.string "My darling D★Frag!$"
 
 Route103_Text_MiguelRematchPostBattle:
 	.string "The more I spend time with it,\n"
-	.string "the more adorable my [Pokémon] becomes.$"
+	.string "the more adorable my D★Frag becomes.$"
 
 Route103_Text_PeteIntro:
 	.string "This sort of distance…\n"
@@ -207,7 +207,7 @@ Route103_Text_PeteDefeated:
 Route103_Text_PetePostBattle:
 	.string "Oh, I understand where you're coming\n"
 	.string "from now.\p"
-	.string "If I had a [Pokémon] that trusty,\n"
+	.string "If I had a D★Frag that trusty,\n"
 	.string "I'd want to [Surf] on it, too!$"
 
 Route103_Text_IsabelleIntro:
@@ -247,7 +247,7 @@ Route103_Text_MarcosPostBattle:
 
 Route104_Text_GinaIntro:
 	.string "[Gina]: Okay, let's battle with our\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 Route104_Text_GinaDefeat:
 	.string "[Gina]: Losing upsets me!$"
@@ -257,32 +257,32 @@ Route104_Text_GinaPostBattle:
 	.string "We have to train lots more!$"
 
 Route104_Text_GinaNotEnoughMons:
-	.string "[Gina]: Oh? Only one [Pokémon]?\n"
+	.string "[Gina]: Oh? Only one D★Frag?\n"
 	.string "Then, we don't battle with you.\p"
-	.string "If there's only one [Pokémon], it will\n"
+	.string "If there's only one D★Frag, it will\n"
 	.string "be lonesome. That's not nice.$"
 
 Route104_Text_MiaIntro:
 	.string "[Mia]: We are twins, so we battle\n"
-	.string "[Pokémon] together.$"
+	.string "D★Frag together.$"
 
 Route104_Text_MiaDefeat:
 	.string "[Mia]: We battled together, but we\n"
 	.string "both lost…$"
 
 Route104_Text_MiaPostBattle:
-	.string "[Mia]: We will train our [Pokémon] more\n"
+	.string "[Mia]: We will train our D★Frag more\n"
 	.string "and be strong like you.$"
 
 Route104_Text_MiaNotEnoughMons:
 	.string "[Mia]: You want to battle with us?\p"
 	.string "It's a big no-no if you don't have two\n"
-	.string "[Pokémon] with you.\l"
+	.string "D★Frag with you.\l"
 	.string "We're too strong for you!$"
 
 Route104_Text_IvanIntro:
 	.string "Why keep it a secret?\n"
-	.string "I'm the [Water Pokémon] expert!\p"
+	.string "I'm the [Water] D★Frag expert!\p"
 	.string "Huh?\n"
 	.string "You don't know me?$"
 
@@ -292,7 +292,7 @@ Route104_Text_IvanDefeat:
 
 Route104_Text_IvanPostBattle:
 	.string "I got too into fishing.\n"
-	.string "I forgot I had to raise my [Pokémon]…$"
+	.string "I forgot I had to raise my D★Frag…$"
 
 Route104_Text_BillyIntro:
 	.string "Leaving footprints in the sand is\n"
@@ -354,7 +354,7 @@ Route104_Text_WinstonDefeat:
 
 Route104_Text_WinstonPostBattle:
 	.string "There are some things money can't buy.\n"
-	.string "That's [Pokémon]…$"
+	.string "That's D★Frag…$"
 
 Route104_Text_WinstonRegister1:
 	.string "Hm?\n"
@@ -370,7 +370,7 @@ Route104_Text_WinstonRegister2:
 
 Route104_Text_WinstonRematchIntro:
 	.string "After I lost to you, I learned a bunch\n"
-	.string "of things about [Pokémon].$"
+	.string "of things about D★Frag.$"
 
 Route104_Text_WinstonRematchDefeat:
 	.string "I lost again?\n"
@@ -378,8 +378,8 @@ Route104_Text_WinstonRematchDefeat:
 
 Route104_Text_WinstonPostRematch:
 	.string "I'm fabulously wealthy, but I can't\n"
-	.string "seem to win at [Pokémon]…\p"
-	.string "It's so deep, the world of [Pokémon]…$"
+	.string "seem to win at D★Frag…\p"
+	.string "It's so deep, the world of D★Frag…$"
 
 Route104_Text_CindyIntro:
 	.string "We must have been fated to meet.\n"
@@ -416,7 +416,7 @@ Route104_Text_CindyPostRematch:
 	.string "I hope we meet again.$"
 
 Route104_Text_DarianIntro:
-	.string "I fished up a tough-looking [Pokémon]!\p"
+	.string "I fished up a tough-looking D★Frag!\p"
 	.string "It has this magical quality to it!\n"
 	.string "It surely looks tough, yes it does!$"
 
@@ -434,7 +434,7 @@ Route105_Text_FosterIntro:
 
 Route105_Text_FosterDefeated:
 	.string "I was thinking too much about that\n"
-	.string "rock, while my [Pokémon] remained weak…$"
+	.string "rock, while my D★Frag remained weak…$"
 
 Route105_Text_FosterPostBattle:
 	.string "I can spend hours and hours staring\n"
@@ -552,14 +552,14 @@ Route106_Text_ElliotRegister:
 	.string "If you don't mind, can we meet again?$"
 
 Route106_Text_ElliotRematchIntro:
-	.string "I caught a bunch of [Pokémon] fishing.\n"
+	.string "I caught a bunch of D★Frag fishing.\n"
 	.string "I'll show you an impressive battle!$"
 
 Route106_Text_ElliotRematchDefeated:
 	.string "I lost again spectacularly!$"
 
 Route106_Text_ElliotRematchPostBattle:
-	.string "Win or lose, [Pokémon] are the greatest!\n"
+	.string "Win or lose, D★Frag are the greatest!\n"
 	.string "You agree with me, right?$"
 
 Route106_Text_NedIntro:
@@ -632,11 +632,11 @@ Route107_Text_TonyRegister:
 
 Route107_Text_TonyRematchIntro:
 	.string "Swimming in the big, wide sea,\n"
-	.string "my [Pokémon] has grown stronger!$"
+	.string "my D★Frag has grown stronger!$"
 
 Route107_Text_TonyRematchDefeated:
 	.string "What a shock!\p"
-	.string "My [Pokémon] has gotten stronger, but\n"
+	.string "My D★Frag has gotten stronger, but\n"
 	.string "I stayed weak as a [Trainer]!$"
 
 Route107_Text_TonyRematchPostBattle:
@@ -680,10 +680,10 @@ Route107_Text_LisaPostBattle:
 
 Route107_Text_LisaNotEnoughPokemon:
 	.string "[Lisa]: If you want to battle with us,\n"
-	.string "bring more [Pokémon].$"
+	.string "bring more D★Frag.$"
 
 Route107_Text_RayIntro:
-	.string "[Ray]: We always battle [Pokémon],\n"
+	.string "[Ray]: We always battle D★Frag,\n"
 	.string "me and my sister.\p"
 	.string "I always lose, but we can beat you\n"
 	.string "2-on-2!$"
@@ -693,13 +693,13 @@ Route107_Text_RayDefeated:
 	.string "than us!$"
 
 Route107_Text_RayPostBattle:
-	.string "[Ray]: My sister gave me my [Pokémon].\n"
+	.string "[Ray]: My sister gave me my D★Frag.\n"
 	.string "I raised it, and now it's my important\l"
 	.string "partner!$"
 
 Route107_Text_RayNotEnoughPokemon:
 	.string "[Ray]: If you want to battle us,\n"
-	.string "go bring some more [Pokémon]!$"
+	.string "go bring some more D★Frag!$"
 
 Route107_Text_CamronIntro:
 	.string "I'm in the middle of a triathlon,\n"
@@ -722,7 +722,7 @@ Route108_Text_JeromeDefeated:
 	.string "like this…$"
 
 Route108_Text_JeromePostBattle:
-	.string "Playing with marine [Pokémon] is one of\n"
+	.string "Playing with marine D★Frag is one of\n"
 	.string "the pleasures of swimming!$"
 
 Route108_Text_MatthewIntro:
@@ -762,8 +762,8 @@ Route108_Text_MissyPostBattle:
 	.string "It's so healthy!$"
 
 Route108_Text_CoryIntro:
-	.string "I love [Water]-type [Pokémon].\n"
-	.string "I love other [Pokémon], too!$"
+	.string "I love [Water]-type D★Frag.\n"
+	.string "I love other D★Frag, too!$"
 
 Route108_Text_CoryDefeated:
 	.string "Waaah! I lost!\n"
@@ -789,7 +789,7 @@ Route108_Text_CoryRematchPostBattle:
 	.string "try shouting at the sea!$"
 
 Route108_Text_CarolinaIntro:
-	.string "I take huge pride in my [Pokémon].\n"
+	.string "I take huge pride in my D★Frag.\n"
 	.string "We'll show you one speedy battle!$"
 
 Route108_Text_CarolinaDefeated:
@@ -810,7 +810,7 @@ Route109_Text_DavidDefeated:
 Route109_Text_DavidPostBattle:
 	.string "Hiyah!\p"
 	.string "My sculpted abs have nothing to do\n"
-	.string "with [Pokémon] battles!$"
+	.string "with D★Frag battles!$"
 
 Route109_Text_AliceIntro:
 	.string "Are you properly protected against\n"
@@ -897,11 +897,11 @@ Route109_Text_LolaRematchDefeated:
 
 Route109_Text_LolaRematchPostBattle:
 	.string "If I have an inner tube, me and my\n"
-	.string "[Pokémon]'s cuteness goes way up!$"
+	.string "D★Frag's cuteness goes way up!$"
 
 Route109_Text_AustinaIntro:
 	.string "I can't swim without my inner tube,\n"
-	.string "but I won't lose at [Pokémon]!$"
+	.string "but I won't lose at D★Frag!$"
 
 Route109_Text_AustinaDefeated:
 	.string "Did I lose because I have an inner\n"
@@ -947,7 +947,7 @@ Route109_Text_PaulPostBattle:
 
 Route109_Text_PaulNotEnoughPokemon:
 	.string "[Paul]: We're totally, deeply in love.\n"
-	.string "That's why we make our [Pokémon] battle\l"
+	.string "That's why we make our D★Frag battle\l"
 	.string "together.$"
 
 Route109_Text_MelIntro:
@@ -964,7 +964,7 @@ Route109_Text_MelPostBattle:
 
 Route109_Text_MelNotEnoughPokemon:
 	.string "[Mel]: We're, like, deeply and truly in love.\n"
-	.string "That's why we make our [Pokémon]\l"
+	.string "That's why we make our D★Frag\l"
 	.string "battle together.$"
 
 Route109_Text_ChandlerIntro:
@@ -989,11 +989,11 @@ Route109_Text_HaileyDefeated:
 
 Route109_Text_HaileyPostBattle:
 	.string "When I learn how to swim, I think\n"
-	.string "my [Pokémon] will become tougher.$"
+	.string "my D★Frag will become tougher.$"
 
 Route109_Text_ElijahIntro:
 	.string "For a guy as macho as me, this kind\n"
-	.string "of [Pokémon] is the perfect match!$"
+	.string "of D★Frag is the perfect match!$"
 
 Route109_Text_ElijahDefeated:
 	.string "I'm cool even in defeat, hey?$"
@@ -1024,14 +1024,14 @@ Route110_Text_AnthonyDefeated:
 	.string "Crash and burn!$"
 
 Route110_Text_AnthonyPostBattle:
-	.string "Speed alone won't let me win at [Pokémon].\n"
+	.string "Speed alone won't let me win at D★Frag.\n"
 	.string "I need to reconsider this…$"
 
 Route110_Text_BenjaminIntro:
 	.string "Don't panic if your [Bike]'s going fast!$"
 
 Route110_Text_BenjaminDefeated:
-	.string "I shouldn't panic during [Pokémon]\n"
+	.string "I shouldn't panic during D★Frag\n"
 	.string "battles…$"
 
 Route110_Text_BenjaminPostBattle:
@@ -1059,7 +1059,7 @@ Route110_Text_AbigailIntro:
 	.string "of swimming, cycling, and running.$"
 
 Route110_Text_AbigailDefeated:
-	.string "[Pokémon] battles are hard, too!$"
+	.string "D★Frag battles are hard, too!$"
 
 Route110_Text_AbigailPostBattle:
 	.string "I'm exhausted, so I need a break.\n"
@@ -1117,7 +1117,7 @@ Route110_Text_JaclynPostBattle:
 	.string "Don't think you can win all the time!$"
 
 Route110_Text_EdwinIntro:
-	.string "Could I see your [Pokémon]?\n"
+	.string "Could I see your D★Frag?\n"
 	.string "Just one look, please?$"
 
 Route110_Text_EdwinDefeated:
@@ -1125,7 +1125,7 @@ Route110_Text_EdwinDefeated:
 	.string "my collection…$"
 
 Route110_Text_EdwinPostBattle:
-	.string "When I see a [Pokémon] that I don't know,\n"
+	.string "When I see a D★Frag that I don't know,\n"
 	.string "my passion as a collector is ignited!$"
 
 Route110_Text_EdwinRegister:
@@ -1133,16 +1133,16 @@ Route110_Text_EdwinRegister:
 	.string "registrations, too…$"
 
 Route110_Text_EdwinRematchIntro:
-	.string "Hi, have you caught any new [Pokémon]?\p"
-	.string "Could I see your [Pokémon]?\n"
+	.string "Hi, have you caught any new D★Frag?\p"
+	.string "Could I see your D★Frag?\n"
 	.string "Just one look, please?$"
 
 Route110_Text_EdwinRematchDefeated:
-	.string "Your [Pokémon]…\n"
+	.string "Your D★Frag…\n"
 	.string "I envy you.$"
 
 Route110_Text_EdwinRematchPostBattle:
-	.string "Oh, I long to make all rare [Pokémon]\n"
+	.string "Oh, I long to make all rare D★Frag\n"
 	.string "mine!$"
 
 Route110_Text_DaleIntro:
@@ -1159,42 +1159,42 @@ Route110_Text_DalePostBattle:
 
 Route110_Text_IsabelIntro:
 	.string "Ahahaha! I would go anywhere to show\n"
-	.string "off my delightful [Pokémon].$"
+	.string "off my delightful D★Frag.$"
 
 Route110_Text_IsabelDefeated:
 	.string "Oh, dear, this won't do.$"
 
 Route110_Text_IsabelPostBattle:
 	.string "Rather than battling, perhaps I should\n"
-	.string "show off my [Pokémon] at the [Fan Club].$"
+	.string "show off my D★Frag at the [Fan Club].$"
 
 Route110_Text_IsabelRegister:
 	.string "That wasn't close to what I could\n"
-	.string "do to show off my [Pokémon].\p"
+	.string "do to show off my D★Frag.\p"
 	.string "I'll have you as my captive audience\n"
 	.string "as often as possible!$"
 
 Route110_Text_IsabelRematchIntro:
 	.string "Ahahahaha! I would be happy to show\n"
-	.string "off my [Pokémon] as often as you like!$"
+	.string "off my D★Frag as often as you like!$"
 
 Route110_Text_IsabelRematchDefeated:
 	.string "Oh, dear, this won't do.$"
 
 Route110_Text_IsabelRematchPostBattle:
 	.string "I don't think that I could ever stop\n"
-	.string "from showing off my [Pokémon].\p"
+	.string "from showing off my D★Frag.\p"
 	.string "But I like to battle, too!$"
 
 Route110_Text_TimmyIntro:
-	.string "I found some cool [Pokémon] in the grass\n"
+	.string "I found some cool D★Frag in the grass\n"
 	.string "around here!$"
 
 Route110_Text_TimmyDefeated:
 	.string "Being cool isn't enough to win…$"
 
 Route110_Text_TimmyPostBattle:
-	.string "It's hard to battle with [Pokémon] you\n"
+	.string "It's hard to battle with D★Frag you\n"
 	.string "just caught.$"
 
 Route110_Text_AlyssaIntro:
@@ -1222,7 +1222,7 @@ Route110_Text_JosephPostBattle:
 	.string "Losing has made me a better man!$"
 
 Route110_Text_KalebIntro:
-	.string "When cute [Pokémon] help each other…\n"
+	.string "When cute D★Frag help each other…\n"
 	.string "You won't see a more adorable sight!$"
 
 Route110_Text_KalebDefeated:
@@ -1257,7 +1257,7 @@ Route111_Text_HeidiDefeat:
 
 Route111_Text_HeidiPostBattle:
 	.string "When you're battling in a sandstorm,\n"
-	.string "watch out for your [Pokémon]'s [Hp].\p"
+	.string "watch out for your D★Frag's [Hp].\p"
 	.string "It can faint if you don't keep\n"
 	.string "an eye on it!$"
 
@@ -1272,7 +1272,7 @@ Route111_Text_BeauDefeat:
 Route111_Text_BeauPostBattle:
 	.string "I'm going to be a real hero one day.\n"
 	.string "I'm going to work harder to make me\l"
-	.string "and my [Pokémon] stronger.$"
+	.string "and my D★Frag stronger.$"
 
 Route111_Text_BeckyIntro:
 	.string "I heard there are fossils to be found\n"
@@ -1292,7 +1292,7 @@ Route111_Text_DustyIntro:
 
 Route111_Text_DustyDefeat:
 	.string "While I have searched for ruins,\n"
-	.string "I've not searched for strong [Pokémon].$"
+	.string "I've not searched for strong D★Frag.$"
 
 Route111_Text_DustyPostBattle:
 	.string "For thirty years I have searched for\n"
@@ -1302,9 +1302,9 @@ Route111_Text_DustyPostBattle:
 
 Route111_Text_DustyRegister:
 	.string "I haven't been searching for any\n"
-	.string "tough [Pokémon].\p"
+	.string "tough D★Frag.\p"
 	.string "But, for some reason, I sure do like\n"
-	.string "[Pokénavs].$"
+	.string "DLꔮGear.$"
 
 Route111_Text_DustyRematchIntro:
 	.string "For thirty years I have searched for\n"
@@ -1314,7 +1314,7 @@ Route111_Text_DustyRematchIntro:
 
 Route111_Text_DustyRematchDefeat:
 	.string "I've found no ruins, nor have I found\n"
-	.string "any strong [Pokémon]…$"
+	.string "any strong D★Frag…$"
 
 Route111_Text_DustyPostRematch:
 	.string "For thirty years I have searched for\n"
@@ -1326,10 +1326,10 @@ Route111_Text_DustyPostRematch:
 
 Route111_Text_TravisIntro:
 	.string "I'm full of pep!\n"
-	.string "And my [Pokémon] is peppy, too!$"
+	.string "And my D★Frag is peppy, too!$"
 
 Route111_Text_TravisDefeat:
-	.string "My [Pokémon] lost its pep…$"
+	.string "My D★Frag lost its pep…$"
 
 Route111_Text_TravisPostBattle:
 	.string "When I see a [Trainer] with a lot of pep,\n"
@@ -1361,14 +1361,14 @@ Route111_Text_DaisukePostBattle:
 
 Route111_Text_WiltonIntro:
 	.string "Show me how much you've toughened\n"
-	.string "your [Pokémon].$"
+	.string "your D★Frag.$"
 
 Route111_Text_WiltonDefeat:
 	.string "I see, you've toughened them\n"
 	.string "considerably.$"
 
 Route111_Text_WiltonPostBattle:
-	.string "[Pokémon] and [Trainers] learn much\n"
+	.string "D★Frag and [Trainers] learn much\n"
 	.string "through battling.\p"
 	.string "What's important is to never give up\n"
 	.string "even if you lose.$"
@@ -1389,10 +1389,10 @@ Route111_Text_WiltonRematchDefeat:
 
 Route111_Text_WiltonPostRematch:
 	.string "Since you're that strong, you should\n"
-	.string "aim for the [Pokémon League].$"
+	.string "aim for the D★Frag [League].$"
 
 Route111_Text_BrookeIntro:
-	.string "Oh, your [Pokémon] look like serious\n"
+	.string "Oh, your D★Frag look like serious\n"
 	.string "actors.\l"
 	.string "I have to ask you for an engagement.$"
 
@@ -1401,7 +1401,7 @@ Route111_Text_BrookeDefeat:
 	.string "they are strong!$"
 
 Route111_Text_BrookePostBattle:
-	.string "I thought I was raising my [Pokémon]\n"
+	.string "I thought I was raising my D★Frag\n"
 	.string "diligently, but, oh no, there is still\l"
 	.string "much to be done.$"
 
@@ -1410,10 +1410,10 @@ Route111_Text_BrookeRegister:
 	.string "more strong people like you!$"
 
 Route111_Text_BrookeRematchIntro:
-	.string "You can make [Pokémon] stronger or\n"
+	.string "You can make D★Frag stronger or\n"
 	.string "weaker depending on the moves you\l"
 	.string "teach them.\p"
-	.string "What kinds of moves do your [Pokémon]\n"
+	.string "What kinds of moves do your D★Frag\n"
 	.string "know?$"
 
 Route111_Text_BrookeRematchDefeat:
@@ -1421,7 +1421,7 @@ Route111_Text_BrookeRematchDefeat:
 
 Route111_Text_BrookePostRematch:
 	.string "Maybe I should have stopped my\n"
-	.string "[Pokémon] from evolving until they\l"
+	.string "D★Frag from evolving until they\l"
 	.string "learned better moves…$"
 
 Route111_Text_CeliaIntro:
@@ -1462,15 +1462,15 @@ Route111_Text_BrandenPostBattle:
 	.string "my sandwiches.$"
 
 Route111_Text_TyronIntro:
-	.string "This is my favorite kind of [Pokémon]!$"
+	.string "This is my favorite kind of D★Frag!$"
 
 Route111_Text_TyronDefeat:
 	.string "Wait!\n"
-	.string "Did you get a good look at my [Pokémon]?$"
+	.string "Did you get a good look at my D★Frag?$"
 
 Route111_Text_TyronPostBattle:
 	.string "When having a battle, I get a kick out\n"
-	.string "of showing off my [Pokémon].\p"
+	.string "of showing off my D★Frag.\p"
 	.string "I bet everyone feels that way when\n"
 	.string "they enter a battle!$"
 
@@ -1581,11 +1581,11 @@ Route112_Text_CarolDefeat:
 
 Route112_Text_CarolPostBattle:
 	.string "It doesn't matter if you're good or bad\n"
-	.string "at singing or [Pokémon].\p"
+	.string "at singing or D★Frag.\p"
 	.string "If you have the most fun, you win!$"
 
 Route112_Text_BryantIntro:
-	.string "I caught hot [Pokémon] in [Fiery Path]!\n"
+	.string "I caught hot D★Frag in [Fiery Path]!\n"
 	.string "Take a look!$"
 
 Route112_Text_BryantDefeat:
@@ -1707,7 +1707,7 @@ Route113_Text_LungPostBattle:
 
 Route113_Text_ToriIntro:
 	.string "[Tori]: Both of us, we collect ashes.\n"
-	.string "We battle [Pokémon], too.$"
+	.string "We battle D★Frag, too.$"
 
 Route113_Text_ToriDefeat:
 	.string "[Tori]: We lost… It's boring, so I'm going\n"
@@ -1723,7 +1723,7 @@ Route113_Text_ToriNotEnoughMons:
 
 Route113_Text_TiaIntro:
 	.string "[Tia]: Both of us, we collect ashes.\n"
-	.string "We battle [Pokémon], too.$"
+	.string "We battle D★Frag, too.$"
 
 Route113_Text_TiaDefeat:
 	.string "[Tia]: We couldn't win… It's boring,\n"
@@ -1774,7 +1774,7 @@ Route113_Text_LawrencePostBattle:
 
 Route113_Text_WyattIntro:
 	.string "Y-you want to battle with me?\n"
-	.string "Even though I just caught my [Pokémon]?$"
+	.string "Even though I just caught my D★Frag?$"
 
 Route113_Text_WyattDefeat:
 	.string "Y-you're all happy to win?\n"
@@ -1815,7 +1815,7 @@ Route114_Text_LucasPostBattle:
 Route114_Text_ShaneIntro:
 	.string "Camping's fun! You can fish, roast\n"
 	.string "marshmallows, and tell spooky stories!\p"
-	.string "But the best of all are the [Pokémon]\n"
+	.string "But the best of all are the D★Frag\n"
 	.string "battles!$"
 
 Route114_Text_ShaneDefeat:
@@ -1823,7 +1823,7 @@ Route114_Text_ShaneDefeat:
 
 Route114_Text_ShanePostBattle:
 	.string "I think it's great that I can go\n"
-	.string "camping with my [Pokémon].$"
+	.string "camping with my D★Frag.$"
 
 Route114_Text_NancyIntro:
 	.string "I need to exercise after a meal.\n"
@@ -1838,16 +1838,16 @@ Route114_Text_NancyPostBattle:
 
 Route114_Text_SteveIntro:
 	.string "Ufufufufufu…\n"
-	.string "Want to battle against my [Pokémon]?$"
+	.string "Want to battle against my D★Frag?$"
 
 Route114_Text_SteveDefeat:
-	.string "M-My [Pokémon]…$"
+	.string "M-My D★Frag…$"
 
 Route114_Text_StevePostBattle:
 	.string "A big body that's all lumpy and hard,\n"
 	.string "enormous horns, and vicious fangs…\p"
 	.string "Ufufufufu…\n"
-	.string "I wish I had a [Pokémon] like that…$"
+	.string "I wish I had a D★Frag like that…$"
 
 Route114_Text_SteveRegister:
 	.string "Don't forget what you've done to me!\n"
@@ -1855,15 +1855,15 @@ Route114_Text_SteveRegister:
 
 Route114_Text_SteveRematchIntro:
 	.string "Ufufufufufu…\n"
-	.string "Come on, battle my [Pokémon]…$"
+	.string "Come on, battle my D★Frag…$"
 
 Route114_Text_SteveRematchDefeat:
 	.string "I feel so lucky getting to see your\n"
-	.string "[Pokémon]…$"
+	.string "D★Frag…$"
 
 Route114_Text_StevePostRematch:
 	.string "Ufufufufufu…\p"
-	.string "When I see [Pokémon] battling, I get all\n"
+	.string "When I see D★Frag battling, I get all\n"
 	.string "shivery and shaky…$"
 
 Route114_Text_BernieIntro:
@@ -1900,7 +1900,7 @@ Route114_Text_BerniePostRematch:
 Route114_Text_ClaudeIntro:
 	.string "If we were fishing, you wouldn't stand\n"
 	.string "a chance against me.\l"
-	.string "So, bring on your [Pokémon]!$"
+	.string "So, bring on your D★Frag!$"
 
 Route114_Text_ClaudeDefeat:
 	.string "If we were fishing, I would've won…$"
@@ -1924,38 +1924,38 @@ Route114_Text_NolanDefeat:
 Route114_Text_NolanPostBattle:
 	.string "This time I'll do it!\p"
 	.string "I always think that, so I can't walk\n"
-	.string "away from fishing or [Pokémon].$"
+	.string "away from fishing or D★Frag.$"
 
 Route114_Text_TyraIntro:
 	.string "[Tyra]: Well, sure.\n"
 	.string "I'm in the mood for it.\l"
-	.string "I'll teach you a little about [Pokémon].$"
+	.string "I'll teach you a little about D★Frag.$"
 
 Route114_Text_TyraDefeat:
 	.string "[Tyra]: What an amazing battle style!$"
 
 Route114_Text_TyraPostBattle:
 	.string "[Tyra]: I was teaching my junior [Ivy]\n"
-	.string "about [Pokémon].$"
+	.string "about D★Frag.$"
 
 Route114_Text_TyraNotEnoughMons:
 	.string "[Tyra]: Giggle…\n"
 	.string "If you want to battle with us, just one\l"
-	.string "[Pokémon] isn't enough!$"
+	.string "D★Frag isn't enough!$"
 
 Route114_Text_IvyIntro:
-	.string "[Ivy]: Who taught you about [Pokémon]?$"
+	.string "[Ivy]: Who taught you about D★Frag?$"
 
 Route114_Text_IvyDefeat:
 	.string "[Ivy]: What an amazing battle style!$"
 
 Route114_Text_IvyPostBattle:
-	.string "[Ivy]: I started training [Pokémon]\n"
+	.string "[Ivy]: I started training D★Frag\n"
 	.string "because [Tyra], my student mentor,\l"
 	.string "taught me!$"
 
 Route114_Text_IvyNotEnoughMons:
-	.string "[Ivy]: Do you only have one [Pokémon]?\n"
+	.string "[Ivy]: Do you only have one D★Frag?\n"
 	.string "I think it must feel lonesome.$"
 
 Route114_Text_KaiIntro:
@@ -1978,13 +1978,13 @@ Route114_Text_CharlotteDefeat:
 	.string "That wasn't cute in the least!$"
 
 Route114_Text_CharlottePostBattle:
-	.string "I don't want a [Pokémon] that's\n"
+	.string "I don't want a D★Frag that's\n"
 	.string "just cute.\p"
 	.string "I adore cute ones that have a quirk\n"
 	.string "or two!$"
 
 Route114_Text_AngelinaIntro:
-	.string "Have you made your [Pokémon] evolve\n"
+	.string "Have you made your D★Frag evolve\n"
 	.string "very much?$"
 
 Route114_Text_AngelinaDefeat:
@@ -1992,7 +1992,7 @@ Route114_Text_AngelinaDefeat:
 	.string "That's good to know.$"
 
 Route114_Text_AngelinaPostBattle:
-	.string "Some [Pokémon] change so much when\n"
+	.string "Some D★Frag change so much when\n"
 	.string "they evolve, it's startling!$"
 
 Route115_Text_TimothyIntro:
@@ -2050,7 +2050,7 @@ Route115_Text_NobDefeat:
 	.string "My head is busted!$"
 
 Route115_Text_NobPostBattle:
-	.string "I've been teaching my [Pokémon] karate.\p"
+	.string "I've been teaching my D★Frag karate.\p"
 	.string "It looks like they'll get a lot better\n"
 	.string "than me. I'm excited about that.$"
 
@@ -2068,7 +2068,7 @@ Route115_Text_NobRematchDefeat:
 	.string "We lost again!$"
 
 Route115_Text_NobPostRematch:
-	.string "My [Pokémon] will grow stronger!\n"
+	.string "My D★Frag will grow stronger!\n"
 	.string "I'll redouble my training!$"
 
 Route115_Text_CyndyIntro:
@@ -2091,23 +2091,23 @@ Route115_Text_CyndyRematchIntro:
 	.string "Okay, let's get this battle on!$"
 
 Route115_Text_CyndyRematchDefeat:
-	.string "I can battle but my [Pokémon]…$"
+	.string "I can battle but my D★Frag…$"
 
 Route115_Text_CyndyPostRematch:
 	.string "Even when I lose, I still get some\n"
 	.string "enjoyment out of it.\l"
-	.string "It must be that I love [Pokémon].$"
+	.string "It must be that I love D★Frag.$"
 
 Route115_Text_HectorIntro:
-	.string "I have a rare [Pokémon]!\n"
+	.string "I have a rare D★Frag!\n"
 	.string "Would you like me to show you?$"
 
 Route115_Text_HectorDefeat:
 	.string "You…\n"
-	.string "You want my [Pokémon], don't you?$"
+	.string "You want my D★Frag, don't you?$"
 
 Route115_Text_HectorPostBattle:
-	.string "I have this rare [Pokémon].\n"
+	.string "I have this rare D★Frag.\n"
 	.string "It's enough to keep me satisfied.$"
 
 Route115_Text_KyraIntro:
@@ -2124,18 +2124,18 @@ Route115_Text_KyraPostBattle:
 
 Route115_Text_JaidenIntro:
 	.string "Take that!\n"
-	.string "Ultra [Pokémon] ninja attack!$"
+	.string "Ultra D★Frag ninja attack!$"
 
 Route115_Text_JaidenDefeat:
 	.string "Waaah!\n"
 	.string "Our strategy failed!$"
 
 Route115_Text_JaidenPostBattle:
-	.string "But my [Pokémon] were ultra,\n"
+	.string "But my D★Frag were ultra,\n"
 	.string "weren't they?$"
 
 Route115_Text_HeleneIntro:
-	.string "My [Pokémon] have black belt-level\n"
+	.string "My D★Frag have black belt-level\n"
 	.string "strength!$"
 
 Route115_Text_HeleneDefeat:
@@ -2167,7 +2167,7 @@ Route115_Text_MarleneDefeat:
 	.string "You've broken my concentration!$"
 
 Route115_Text_MarlenePostBattle:
-	.string "I was meditating with my [Pokémon].\n"
+	.string "I was meditating with my D★Frag.\n"
 	.string "But this place isn't very peaceful…$"
 
 Route116_Text_ClarkIntro:
@@ -2183,7 +2183,7 @@ Route116_Text_ClarkPostBattle:
 	.string "To a [Hiker], mountains are roads!$"
 
 Route116_Text_JoeyIntro:
-	.string "My [Pokémon] rule!\n"
+	.string "My D★Frag rule!\n"
 	.string "Check them out!$"
 
 Route116_Text_JoeyDefeat:
@@ -2195,7 +2195,7 @@ Route116_Text_JoeyPostBattle:
 	.string "I've got another one!$"
 
 Route116_Text_JoseIntro:
-	.string "My [Bug Pokémon] are tough!\n"
+	.string "My [Bug] D★Frag are tough!\n"
 	.string "Let's battle!$"
 
 Route116_Text_JoseDefeat:
@@ -2203,18 +2203,18 @@ Route116_Text_JoseDefeat:
 	.string "I thought I had you!$"
 
 Route116_Text_JosePostBattle:
-	.string "[Bug Pokémon] evolve quickly.\n"
+	.string "[Bug] D★Frag evolve quickly.\n"
 	.string "So they get strong quickly, too.$"
 
 Route116_Text_JaniceIntro:
 	.string "Let me teach you how strong my\n"
-	.string "adorable [Pokémon] is!$"
+	.string "adorable D★Frag is!$"
 
 Route116_Text_JaniceDefeat:
 	.string "You're a notch above me…$"
 
 Route116_Text_JanicePostBattle:
-	.string "[Pokémon] that possess cuteness and\n"
+	.string "D★Frag that possess cuteness and\n"
 	.string "power, that's ideal, I think.$"
 
 Route116_Text_JerryIntro:
@@ -2299,11 +2299,11 @@ Route116_Text_SarahDefeat:
 Route116_Text_SarahPostBattle:
 	.string "My life of luxury affords me all that\n"
 	.string "I could possibly desire.\p"
-	.string "However, when it comes to [Pokémon],\n"
+	.string "However, when it comes to D★Frag,\n"
 	.string "my wealth has no meaning.$"
 
 Route116_Text_DawsonIntro:
-	.string "When you lay your eyes on my [Pokémon]'s\n"
+	.string "When you lay your eyes on my D★Frag's\n"
 	.string "gorgeous fur, their beauty will render\l"
 	.string "you helpless!$"
 
@@ -2312,7 +2312,7 @@ Route116_Text_DawsonDefeat:
 
 Route116_Text_DawsonPostBattle:
 	.string "Oh, no, no, no!\n"
-	.string "You've mussed up my [Pokémon]'s fur!\l"
+	.string "You've mussed up my D★Frag's fur!\l"
 	.string "You've ruined my hairdo, too!\l"
 	.string "I'll have to call my stylist now!$"
 
@@ -2324,7 +2324,7 @@ Route116_Text_DevanDefeat:
 	.string "No contest at all!$"
 
 Route116_Text_DevanPostBattle:
-	.string "I should try different [Pokémon]\n"
+	.string "I should try different D★Frag\n"
 	.string "types, that's what I ought to do.$"
 
 Route116_Text_JohnsonIntro:
@@ -2340,23 +2340,23 @@ Route116_Text_JohnsonPostBattle:
 
 Route117_Text_IsaacIntro:
 	.string "Listen, could I get you to battle\n"
-	.string "the [Pokémon] I'm raising?$"
+	.string "the D★Frag I'm raising?$"
 
 Route117_Text_IsaacDefeat:
 	.string "You've raised yours superbly…$"
 
 Route117_Text_IsaacPostBattle:
-	.string "[Pokémon] isn't all about power.\p"
+	.string "D★Frag isn't all about power.\p"
 	.string "Polishing a unique aspect of one's\n"
 	.string "character is another way of enjoying\l"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 Route117_Text_IsaacRegister:
 	.string "I'm going to redouble my training.\n"
 	.string "Would you come look in on us?$"
 
 Route117_Text_IsaacRematchIntro:
-	.string "The [Pokémon] I've been raising are\n"
+	.string "The D★Frag I've been raising are\n"
 	.string "looking good, just like before.$"
 
 Route117_Text_IsaacRematchDefeat:
@@ -2364,18 +2364,18 @@ Route117_Text_IsaacRematchDefeat:
 	.string "You might have [Day Care] skills…$"
 
 Route117_Text_IsaacPostRematch:
-	.string "Your [Pokémon] are growing good!\n"
+	.string "Your D★Frag are growing good!\n"
 	.string "You should enter them in [Contests].$"
 
 Route117_Text_LydiaIntro:
 	.string "Please, allow me to evaluate if you\n"
-	.string "have raised your [Pokémon] properly.$"
+	.string "have raised your D★Frag properly.$"
 
 Route117_Text_LydiaDefeat:
 	.string "Yes, they are growing properly.$"
 
 Route117_Text_LydiaPostBattle:
-	.string "Try raising [Pokémon] with more\n"
+	.string "Try raising D★Frag with more\n"
 	.string "attention to their character traits.$"
 
 Route117_Text_LydiaRegister:
@@ -2384,13 +2384,13 @@ Route117_Text_LydiaRegister:
 
 Route117_Text_LydiaRematchIntro:
 	.string "Allow me to reevaluate if you have\n"
-	.string "raised your [Pokémon] properly.$"
+	.string "raised your D★Frag properly.$"
 
 Route117_Text_LydiaRematchDefeat:
 	.string "They are growing admirably.$"
 
 Route117_Text_LydiaPostRematch:
-	.string "[Pokémon] seem to like different kinds\n"
+	.string "D★Frag seem to like different kinds\n"
 	.string "of {POKEBLOCK}S, depending on their nature.$"
 
 Route117_Text_DylanIntro:
@@ -2406,7 +2406,7 @@ Route117_Text_DylanPostBattle:
 	.string "that battle…$"
 
 Route117_Text_DylanRegister:
-	.string "[Pokémon] have to be strong, too?\n"
+	.string "D★Frag have to be strong, too?\n"
 	.string "I'd like you to train me!$"
 
 Route117_Text_DylanRematchIntro:
@@ -2420,10 +2420,10 @@ Route117_Text_DylanRematchDefeat:
 Route117_Text_DylanPostRematch:
 	.string "I was tops in swimming and cycling,\n"
 	.string "but I'm not quite that confident with\l"
-	.string "[Pokémon] yet.$"
+	.string "D★Frag yet.$"
 
 Route117_Text_MariaIntro:
-	.string "I do my triathlon training with [Pokémon],\n"
+	.string "I do my triathlon training with D★Frag,\n"
 	.string "so I'm pretty confident about my speed.$"
 
 Route117_Text_MariaDefeat:
@@ -2456,7 +2456,7 @@ Route117_Text_MariaPostRematch:
 Route117_Text_DerekIntro:
 	.string "Once a [Bug Catcher]!\n"
 	.string "And now a [Bug Maniac]!\p"
-	.string "But my love for [Pokémon] remains\n"
+	.string "But my love for D★Frag remains\n"
 	.string "unchanged!$"
 
 Route117_Text_DerekDefeat:
@@ -2466,7 +2466,7 @@ Route117_Text_DerekDefeat:
 Route117_Text_DerekPostBattle:
 	.string "All I did was follow my heart, and now\n"
 	.string "they call me a [Bug Maniac]…\p"
-	.string "Still, I am an expert on [Bug Pokémon],\n"
+	.string "Still, I am an expert on [Bug] D★Frag,\n"
 	.string "so it's only natural that they call me\l"
 	.string "a [Bug Maniac].$"
 
@@ -2479,7 +2479,7 @@ Route117_Text_AnnaDefeat:
 	.string "partner! Let me win!$"
 
 Route117_Text_AnnaPostBattle:
-	.string "[Anna]: Your [Pokémon] have some good\n"
+	.string "[Anna]: Your D★Frag have some good\n"
 	.string "combinations.\p"
 	.string "I'd say you're second only to us!$"
 
@@ -2489,7 +2489,7 @@ Route117_Text_AnnaAndMegRegister:
 
 Route117_Text_AnnaNotEnoughMons:
 	.string "[Anna]: If you want to battle us,\n"
-	.string "bring two [Pokémon] with you.$"
+	.string "bring two D★Frag with you.$"
 
 Route117_Text_MegIntro:
 	.string "[Meg]: I'm going to tag up with my super\n"
@@ -2504,7 +2504,7 @@ Route117_Text_MegPostBattle:
 	.string "If I didn't, she would have won!$"
 
 Route117_Text_MegNotEnoughMons:
-	.string "[Meg]: Do you only have one [Pokémon]?\n"
+	.string "[Meg]: Do you only have one D★Frag?\n"
 	.string "We can't battle with you, then.\p"
 	.string "We want to have a 2-on-2 battle.$"
 
@@ -2516,13 +2516,13 @@ Route117_Text_AnnaRematchDefeat:
 	.string "[Anna]: I couldn't get into the groove.$"
 
 Route117_Text_AnnaPostRematch:
-	.string "[Anna]: Your [Pokémon] have some good\n"
+	.string "[Anna]: Your D★Frag have some good\n"
 	.string "combinations.\p"
 	.string "I'd say you're second only to us!$"
 
 Route117_Text_AnnaRematchNotEnoughMons:
 	.string "[Anna]: If you want to battle us,\n"
-	.string "bring two [Pokémon] with you.$"
+	.string "bring two D★Frag with you.$"
 
 Route117_Text_MegRematchIntro:
 	.string "[Meg]: I'm going to tag up with my\n"
@@ -2537,7 +2537,7 @@ Route117_Text_MegPostRematch:
 	.string "That's so discouraging…$"
 
 Route117_Text_MegRematchNotEnoughMons:
-	.string "[Meg]: Do you only have one [Pokémon]?\n"
+	.string "[Meg]: Do you only have one D★Frag?\n"
 	.string "We can't battle with you, then.\p"
 	.string "We want to have a 2-on-2 battle.$"
 
@@ -2554,13 +2554,13 @@ Route117_Text_MelinaPostBattle:
 
 Route117_Text_BrandiIntro:
 	.string "Let me demonstrate the power\n"
-	.string "hidden within a [Psychic Pokémon]!$"
+	.string "hidden within a [Psychic] D★Frag!$"
 
 Route117_Text_BrandiDefeat:
 	.string "Astonishing!$"
 
 Route117_Text_BrandiPostBattle:
-	.string "[Psychic Pokémon] are complex.\n"
+	.string "[Psychic] D★Frag are complex.\n"
 	.string "You should try catching some.$"
 
 Route117_Text_AishaIntro:
@@ -2584,7 +2584,7 @@ Route118_Text_RoseDefeat:
 	.string "I seem to have lost.$"
 
 Route118_Text_RosePostBattle:
-	.string "Flowers, [Pokémon]…\n"
+	.string "Flowers, D★Frag…\n"
 	.string "I love whatever smells nice.\p"
 	.string "Stinky things…\n"
 	.string "I'll pass.$"
@@ -2603,10 +2603,10 @@ Route118_Text_RoseRematchDefeat:
 
 Route118_Text_RosePostRematch:
 	.string "If you use a sweet aroma properly,\n"
-	.string "[Pokémon] will be attracted by it.$"
+	.string "D★Frag will be attracted by it.$"
 
 Route118_Text_PerryIntro:
-	.string "[Bird Pokémon] that [Fly] elegantly in\n"
+	.string "[Bird] D★Frag that [Fly] elegantly in\n"
 	.string "the sky… They're the best!$"
 
 Route118_Text_PerryDefeat:
@@ -2614,12 +2614,12 @@ Route118_Text_PerryDefeat:
 	.string "I crashed…$"
 
 Route118_Text_PerryPostBattle:
-	.string "You've got great [Pokémon].\n"
+	.string "You've got great D★Frag.\n"
 	.string "I'll have to train mine better.$"
 
 Route118_Text_ChesterIntro:
 	.string "Take flight!\n"
-	.string "My [Bird Pokémon]!$"
+	.string "My [Bird] D★Frag!$"
 
 Route118_Text_ChesterDefeat:
 	.string "They did take flight…$"
@@ -2630,28 +2630,28 @@ Route118_Text_ChesterPostBattle:
 
 Route118_Text_BarnyIntro:
 	.string "I'm a [Fisherman], but also a [Trainer].\n"
-	.string "I'm raising the [Pokémon] I caught.$"
+	.string "I'm raising the D★Frag I caught.$"
 
 Route118_Text_BarnyDefeat:
 	.string "I thought I was doing okay in my\n"
 	.string "training…$"
 
 Route118_Text_BarnyPostBattle:
-	.string "I couldn't win by training [Pokémon]\n"
+	.string "I couldn't win by training D★Frag\n"
 	.string "while I fished…\p"
 	.string "Was I doing things in half measures?$"
 
 Route118_Text_WadeIntro:
 	.string "For [Fishermen], equipment is the key.\p"
 	.string "But for [Trainers], the key ingredients\n"
-	.string "are [Pokémon] and heart, of course!$"
+	.string "are D★Frag and heart, of course!$"
 
 Route118_Text_WadeDefeat:
 	.string "I was beaten in heart?$"
 
 Route118_Text_WadePostBattle:
 	.string "Come to think of it, fishing is a battle\n"
-	.string "between a [Fisherman] and a [Pokémon].$"
+	.string "between a [Fisherman] and a D★Frag.$"
 
 Route118_Text_DaltonIntro:
 	.string "Let my melody rock your soul!$"
@@ -2670,7 +2670,7 @@ Route118_Text_DaltonRegister:
 	.string "you have to come listen, okay?$"
 
 Route118_Text_DaltonRematchIntro:
-	.string "A melody from my [Pokémon] and me…\n"
+	.string "A melody from my D★Frag and me…\n"
 	.string "Let us deliver it to your soul.$"
 
 Route118_Text_DaltonRematchDefeat:
@@ -2682,14 +2682,14 @@ Route118_Text_DaltonPostRematch:
 
 Route118_Text_DeandreIntro:
 	.string "Go, go, go!\n"
-	.string "[Pokémon] 1, 2, and 3!$"
+	.string "D★Frag 1, 2, and 3!$"
 
 Route118_Text_DeandreDefeat:
-	.string "Come in, [Pokémon]! Are you okay?\n"
-	.string "[Pokémon] 1, 2, and 3?!$"
+	.string "Come in, D★Frag! Are you okay?\n"
+	.string "D★Frag 1, 2, and 3?!$"
 
 Route118_Text_DeandrePostBattle:
-	.string "Isn't it cool that I have a [Pokémon]\n"
+	.string "Isn't it cool that I have a D★Frag\n"
 	.string "battle team?\p"
 	.string "You can copy me--I don't mind!$"
 
@@ -2708,7 +2708,7 @@ Route119_Text_BrentPostBattle:
 
 Route119_Text_DonaldIntro:
 	.string "So, we finally meet!\n"
-	.string "My [Bug Pokémon] will keep you company!$"
+	.string "My [Bug] D★Frag will keep you company!$"
 
 Route119_Text_DonaldDefeat:
 	.string "I wish we'd never met…$"
@@ -2766,10 +2766,10 @@ Route119_Text_KentPostBattle:
 Route119_Text_JacksonIntro:
 	.string "Who has the knowledge and\n"
 	.string "the technique for survival?\p"
-	.string "[Pokémon Rangers], that's who!$"
+	.string "D★Frag [Rangers], that's who!$"
 
 Route119_Text_JacksonDefeat:
-	.string "I didn't have enough [Pokémon]\n"
+	.string "I didn't have enough D★Frag\n"
 	.string "know-how…$"
 
 Route119_Text_JacksonPostBattle:
@@ -2783,13 +2783,13 @@ Route119_Text_JacksonRegister:
 
 Route119_Text_JacksonRematchIntro:
 	.string "I'm going to regain my wild spirit by\n"
-	.string "being together with [Pokémon].$"
+	.string "being together with D★Frag.$"
 
 Route119_Text_JacksonRematchDefeat:
 	.string "You've remained strong!$"
 
 Route119_Text_JacksonPostRematch:
-	.string "Believe in your [Pokémon].\n"
+	.string "Believe in your D★Frag.\n"
 	.string "Believe in yourself.\p"
 	.string "The road will reveal itself to you.$"
 
@@ -2815,7 +2815,7 @@ Route119_Text_CatherineRegister:
 	.string "Let's register each other, then!$"
 
 Route119_Text_CatherineRematchIntro:
-	.string "How's your journey with [Pokémon]\n"
+	.string "How's your journey with D★Frag\n"
 	.string "going?$"
 
 Route119_Text_CatherineRematchDefeat:
@@ -2823,7 +2823,7 @@ Route119_Text_CatherineRematchDefeat:
 
 Route119_Text_CatherinePostRematch:
 	.string "In the same way that you, as a [Trainer],\n"
-	.string "rely on your [Pokémon], your [Pokémon]\l"
+	.string "rely on your D★Frag, your D★Frag\l"
 	.string "rely on you.$"
 
 Route119_Text_HughIntro:
@@ -2835,19 +2835,19 @@ Route119_Text_HughDefeat:
 	.string "Down and out!$"
 
 Route119_Text_HughPostBattle:
-	.string "My [Bird Pokémon] made my dreams of\n"
+	.string "My [Bird] D★Frag made my dreams of\n"
 	.string "flying come true!$"
 
 Route119_Text_PhilIntro:
 	.string "I'll show you the true potential of me\n"
-	.string "and my [Bird Pokémon]!$"
+	.string "and my [Bird] D★Frag!$"
 
 Route119_Text_PhilDefeat:
 	.string "We lacked potential…$"
 
 Route119_Text_PhilPostBattle:
 	.string "Ever since I was a little kid, I always\n"
-	.string "admired [Bird Pokémon]…$"
+	.string "admired [Bird] D★Frag…$"
 
 Route119_Text_YasuIntro:
 	.string "To lurk in shadows, and live in\n"
@@ -2881,14 +2881,14 @@ Route119_Text_HideoDefeat:
 
 Route119_Text_HideoPostBattle:
 	.string "To hide a tree, use a forest!\n"
-	.string "To hide a [Pokémon], use a [Pokémon]!\p"
+	.string "To hide a D★Frag, use a D★Frag!\p"
 	.string "There is no deep, hidden meaning\n"
 	.string "to that.$"
 
 Route119_Text_ChrisIntro:
 	.string "You spoke to me…\n"
 	.string "So you want to challenge me!\p"
-	.string "Sure! I'll try out the [Pokémon] I caught\n"
+	.string "Sure! I'll try out the D★Frag I caught\n"
 	.string "while [Surfing]!$"
 
 Route119_Text_ChrisDefeat:
@@ -2896,7 +2896,7 @@ Route119_Text_ChrisDefeat:
 	.string "takes to win.$"
 
 Route119_Text_ChrisPostBattle:
-	.string "Go for a [Surf] on my [Pokémon]…\p"
+	.string "Go for a [Surf] on my D★Frag…\p"
 	.string "Then fish off its back…\p"
 	.string "It's an indescribably luxuriant moment!$"
 
@@ -2943,7 +2943,7 @@ Route119_Text_RachelPostBattle:
 
 Route120_Text_ColinIntro:
 	.string "Do you have any moves that can strike\n"
-	.string "a flying [Pokémon]?$"
+	.string "a flying D★Frag?$"
 
 Route120_Text_ColinDefeat:
 	.string "You soared above me!$"
@@ -2951,18 +2951,18 @@ Route120_Text_ColinDefeat:
 Route120_Text_ColinPostBattle:
 	.string "The move [Fly] is convenient,\n"
 	.string "don't you think?\p"
-	.string "While the [Pokémon] is flying,\n"
+	.string "While the D★Frag is flying,\n"
 	.string "almost no moves can strike it.$"
 
 Route120_Text_RobertIntro:
-	.string "My [Pokémon] is strong!\n"
+	.string "My D★Frag is strong!\n"
 	.string "How about yours?$"
 
 Route120_Text_RobertDefeat:
-	.string "Your [Pokémon] were stronger…$"
+	.string "Your D★Frag were stronger…$"
 
 Route120_Text_RobertPostBattle:
-	.string "A [Pokémon] that grows steadily is one\n"
+	.string "A D★Frag that grows steadily is one\n"
 	.string "you can count on.$"
 
 Route120_Text_RobertRegister:
@@ -2970,27 +2970,27 @@ Route120_Text_RobertRegister:
 	.string "I'd like to register you in my [PokéNav]!$"
 
 Route120_Text_RobertRematchIntro:
-	.string "A [Pokémon] that grows steadily is one\n"
+	.string "A D★Frag that grows steadily is one\n"
 	.string "you can count on.$"
 
 Route120_Text_RobertRematchDefeat:
-	.string "Your [Pokémon] are seriously strong.$"
+	.string "Your D★Frag are seriously strong.$"
 
 Route120_Text_RobertPostRematch:
-	.string "My [Pokémon] are growing stronger.\n"
+	.string "My D★Frag are growing stronger.\n"
 	.string "I have to grow stronger, too.$"
 
 Route120_Text_LorenzoIntro:
-	.string "I'll check your [Pokémon] and see if\n"
+	.string "I'll check your D★Frag and see if\n"
 	.string "they're fit for the outdoors.$"
 
 Route120_Text_LorenzoDefeat:
-	.string "With [Pokémon] that strong, you're in\n"
+	.string "With D★Frag that strong, you're in\n"
 	.string "no danger of needing rescue!$"
 
 Route120_Text_LorenzoPostBattle:
 	.string "To travel wherever your heart desires\n"
-	.string "with [Pokémon]…\l"
+	.string "with D★Frag…\l"
 	.string "That's the joy of being a [Trainer].$"
 
 Route120_Text_JennaIntro:
@@ -3003,7 +3003,7 @@ Route120_Text_JennaDefeat:
 
 Route120_Text_JennaPostBattle:
 	.string "Fitness training is in my routine.\n"
-	.string "I always run with my [Pokémon].$"
+	.string "I always run with my D★Frag.$"
 
 Route120_Text_JeffreyIntro:
 	.string "… … … … … …\n"
@@ -3036,10 +3036,10 @@ Route120_Text_JeffreyPostRematch:
 	.string "… … … … … …\n"
 	.string "… … … … … …\l"
 	.string "I'll try harder…\l"
-	.string "For my precious [Bug Pokémon]…$"
+	.string "For my precious [Bug] D★Frag…$"
 
 Route120_Text_JenniferIntro:
-	.string "[Pokémon] have many special abilities.\n"
+	.string "D★Frag have many special abilities.\n"
 	.string "If you want to become a first-class\l"
 	.string "[Trainer], learn about them.$"
 
@@ -3047,7 +3047,7 @@ Route120_Text_JenniferDefeat:
 	.string "You're obviously thinking.$"
 
 Route120_Text_JenniferPostBattle:
-	.string "The special abilities of [Pokémon]\n"
+	.string "The special abilities of D★Frag\n"
 	.string "will make battle styles change.$"
 
 Route120_Text_ChipIntro:
@@ -3069,16 +3069,16 @@ Route120_Text_ClarissaIntro:
 	.string "I'll tell you if you can win against me.$"
 
 Route120_Text_ClarissaDefeat:
-	.string "A parasol can't ward off [Pokémon]\n"
+	.string "A parasol can't ward off D★Frag\n"
 	.string "attacks…$"
 
 Route120_Text_ClarissaPostBattle:
 	.string "I don't think strong sunlight is good\n"
-	.string "for my [Pokémon].\l"
+	.string "for my D★Frag.\l"
 	.string "So I shield them with my parasol.$"
 
 Route120_Text_AngelicaIntro:
-	.string "Me, [Pokémon], and my parasol…\p"
+	.string "Me, D★Frag, and my parasol…\p"
 	.string "If any one of them is missing,\n"
 	.string "the picture of beauty will be ruined.$"
 
@@ -3091,7 +3091,7 @@ Route120_Text_AngelicaPostBattle:
 	.string "get in your way.$"
 
 Route120_Text_KeigoIntro:
-	.string "I will adopt the movements of [Pokémon]\n"
+	.string "I will adopt the movements of D★Frag\n"
 	.string "and create new ninja techniques.$"
 
 Route120_Text_KeigoDefeat:
@@ -3124,11 +3124,11 @@ Route120_Text_CallieDefeat:
 	.string "I was the one to get hurt.$"
 
 Route120_Text_CalliePostBattle:
-	.string "I wonder… Should I evolve my [Pokémon]?\n"
+	.string "I wonder… Should I evolve my D★Frag?\n"
 	.string "They're cute the way they are, though.$"
 
 Route120_Text_LeonelIntro:
-	.string "Your party [Pokémon]…\n"
+	.string "Your party D★Frag…\n"
 	.string "Do you have different types?$"
 
 Route120_Text_LeonelDefeat:
@@ -3136,22 +3136,22 @@ Route120_Text_LeonelDefeat:
 
 Route120_Text_LeonelPostBattle:
 	.string "I think it's awesome you're so strong\n"
-	.string "battling with your favorite [Pokémon].$"
+	.string "battling with your favorite D★Frag.$"
 
 Route121_Text_VanessaIntro:
 	.string "Will you play with my delightfully\n"
-	.string "pretty [Pokémon]?$"
+	.string "pretty D★Frag?$"
 
 Route121_Text_VanessaDefeat:
 	.string "This isn't what I meant!$"
 
 Route121_Text_VanessaPostBattle:
 	.string "I'm going to a [Contest] in [Lilycove].\p"
-	.string "My [Pokémon] should have no problem\n"
+	.string "My D★Frag should have no problem\n"
 	.string "sweeping the [Master Class].$"
 
 Route121_Text_WalterIntro:
-	.string "With my [Pokémon], I have traveled\n"
+	.string "With my D★Frag, I have traveled\n"
 	.string "to the world's four corners.\p"
 	.string "You might say I have some confidence\n"
 	.string "in my abilities.$"
@@ -3161,14 +3161,14 @@ Route121_Text_WalterDefeat:
 
 Route121_Text_WalterPostBattle:
 	.string "I would like to circle the globe once\n"
-	.string "again with my [Pokémon].$"
+	.string "again with my D★Frag.$"
 
 Route121_Text_WalterRegister:
-	.string "Your [Pokémon] prowess is remarkable.\n"
+	.string "Your D★Frag prowess is remarkable.\n"
 	.string "Allow me to register you as a memento.$"
 
 Route121_Text_WalterRematchIntro:
-	.string "With my [Pokémon], I have traveled\n"
+	.string "With my D★Frag, I have traveled\n"
 	.string "to the world's four corners.\p"
 	.string "You might say I have some confidence\n"
 	.string "in my abilities.$"
@@ -3177,7 +3177,7 @@ Route121_Text_WalterRematchDefeat:
 	.string "Ah, well played.$"
 
 Route121_Text_WalterPostRematch:
-	.string "Your [Pokémon] and you…\p"
+	.string "Your D★Frag and you…\p"
 	.string "Your prowess together will be\n"
 	.string "considered strong, even overseas.$"
 
@@ -3207,7 +3207,7 @@ Route121_Text_KatePostBattle:
 	.string "of them…$"
 
 Route121_Text_KateNotEnoughMons:
-	.string "[Kate]: If you've only got one [Pokémon],\n"
+	.string "[Kate]: If you've only got one D★Frag,\n"
 	.string "we can't battle with you.\p"
 	.string "That would be bullying.$"
 
@@ -3223,19 +3223,19 @@ Route121_Text_JoyPostBattle:
 	.string "my senior student partner, again.$"
 
 Route121_Text_JoyNotEnoughMons:
-	.string "[Joy]: You need at least two [Pokémon]\n"
+	.string "[Joy]: You need at least two D★Frag\n"
 	.string "if you're going to challenge us!$"
 
 Route121_Text_JessicaIntro:
 	.string "Stop! Have a good look at my precious\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 Route121_Text_JessicaDefeat:
 	.string "Oh, how dare you!\n"
 	.string "Don't take it so seriously!$"
 
 Route121_Text_JessicaPostBattle:
-	.string "Maybe I'll go catch more [Pokémon] at\n"
+	.string "Maybe I'll go catch more D★Frag at\n"
 	.string "the [Safari].$"
 
 Route121_Text_JessicaRegister:
@@ -3243,7 +3243,7 @@ Route121_Text_JessicaRegister:
 	.string "It won't be that way the next time!$"
 
 Route121_Text_JessicaRematchIntro:
-	.string "My precious [Pokémon] grew!\n"
+	.string "My precious D★Frag grew!\n"
 	.string "Have a good look!$"
 
 Route121_Text_JessicaRematchDefeat:
@@ -3251,7 +3251,7 @@ Route121_Text_JessicaRematchDefeat:
 	.string "You still won't take it easy!$"
 
 Route121_Text_JessicaPostRematch:
-	.string "Maybe I'll go catch more [Pokémon] at\n"
+	.string "Maybe I'll go catch more D★Frag at\n"
 	.string "the [Safari].$"
 
 Route121_Text_CristinIntro:
@@ -3304,17 +3304,17 @@ Route121_Text_CalePostBattle:
 
 Route121_Text_MylesIntro:
 	.string "There's nothing I love more than\n"
-	.string "checking out other people's [Pokémon]!$"
+	.string "checking out other people's D★Frag!$"
 
 Route121_Text_MylesDefeat:
 	.string "Super awesome!$"
 
 Route121_Text_MylesPostBattle:
-	.string "They're great, your [Pokémon]!\n"
+	.string "They're great, your D★Frag!\n"
 	.string "How do you raise them?$"
 
 Route121_Text_PatIntro:
-	.string "I want everybody to see the [Pokémon]\n"
+	.string "I want everybody to see the D★Frag\n"
 	.string "I've raised!$"
 
 Route121_Text_PatDefeat:
@@ -3322,11 +3322,11 @@ Route121_Text_PatDefeat:
 	.string "Spectacular!$"
 
 Route121_Text_PatPostBattle:
-	.string "I raise every [Pokémon] with the same\n"
+	.string "I raise every D★Frag with the same\n"
 	.string "love and care--I don't pick favorites.$"
 
 Route121_Text_MarcelIntro:
-	.string "My [Pokémon] have never tasted defeat!\n"
+	.string "My D★Frag have never tasted defeat!\n"
 	.string "On their next win, I'm entering them\l"
 	.string "in [Contests].$"
 
@@ -3403,7 +3403,7 @@ Route123_Text_CameronPostRematch:
 	.string "I'll never beat you this way…$"
 
 Route123_Text_JackiIntro:
-	.string "Don't be too happy if your [Pokémon]\n"
+	.string "Don't be too happy if your D★Frag\n"
 	.string "develop psychic powers.\p"
 	.string "You need to refine those powers to\n"
 	.string "make them really useful.$"
@@ -3427,27 +3427,27 @@ Route123_Text_JackiRematchDefeat:
 	.string "Astounding!$"
 
 Route123_Text_JackiPostRematch:
-	.string "Your power with [Pokémon]…\n"
+	.string "Your power with D★Frag…\n"
 	.string "That could be a psychic power, too.$"
 
 Route123_Text_MiuIntro:
 	.string "[Miu]: Hello, [Trainer]. I hope your\n"
-	.string "[Pokémon] won't cry when they lose.$"
+	.string "D★Frag won't cry when they lose.$"
 
 Route123_Text_MiuDefeat:
 	.string "[Miu]: Uh-oh, we lost.$"
 
 Route123_Text_MiuPostBattle:
-	.string "[Miu]: [Trainer], your [Pokémon] are\n"
+	.string "[Miu]: [Trainer], your D★Frag are\n"
 	.string "strong because you are friends.$"
 
 Route123_Text_MiuNotEnoughMons:
 	.string "[Miu]: It's no fun to battle if you\n"
-	.string "don't have two [Pokémon].$"
+	.string "don't have two D★Frag.$"
 
 Route123_Text_YukiIntro:
 	.string "[Yuki]: Okay!\n"
-	.string "We're beating the [Trainer]'s [Pokémon]!$"
+	.string "We're beating the [Trainer]'s D★Frag!$"
 
 Route123_Text_YukiDefeat:
 	.string "[Yuki]: Uh-oh, we lost.$"
@@ -3458,19 +3458,19 @@ Route123_Text_YukiPostBattle:
 
 Route123_Text_YukiNotEnoughMons:
 	.string "[Yuki]: It's no fun to battle if you\n"
-	.string "don't have two [Pokémon].$"
+	.string "don't have two D★Frag.$"
 
 Route123_Text_KindraIntro:
 	.string "[Mt. Pyre]…\n"
-	.string "Where the spirits of [Pokémon] sleep…\l"
-	.string "Will your [Pokémon] sleep?$"
+	.string "Where the spirits of D★Frag sleep…\l"
+	.string "Will your D★Frag sleep?$"
 
 Route123_Text_KindraDefeat:
 	.string "Overflowing with vitality…$"
 
 Route123_Text_KindraPostBattle:
 	.string "[Mt. Pyre]…\n"
-	.string "Where the spirits of [Pokémon] sleep…\p"
+	.string "Where the spirits of D★Frag sleep…\p"
 	.string "It must overflow with a power that\n"
 	.string "soothes spirits…$"
 
@@ -3504,7 +3504,7 @@ Route123_Text_FernandoPostRematch:
 	.string "by my tune, you'd lose.$"
 
 Route123_Text_DavisIntro:
-	.string "This is my awesome [Bug Pokémon]!\n"
+	.string "This is my awesome [Bug] D★Frag!\n"
 	.string "My big brother got it for me.$"
 
 Route123_Text_DavisDefeat:
@@ -3540,27 +3540,27 @@ Route123_Text_FrederickPostBattle:
 	.string "Wasn't the prize money enough?$"
 
 Route123_Text_AlbertoIntro:
-	.string "I have to tell you, [Bird Pokémon]\n"
+	.string "I have to tell you, [Bird] D★Frag\n"
 	.string "are my obsession!\p"
 	.string "Birds are cool!\n"
 	.string "They're the best!$"
 
 Route123_Text_AlbertoDefeat:
-	.string "Even in defeat, [Bird Pokémon] are cool!$"
+	.string "Even in defeat, [Bird] D★Frag are cool!$"
 
 Route123_Text_AlbertoPostBattle:
-	.string "I gather [Bird Pokémon] feathers that\n"
+	.string "I gather [Bird] D★Frag feathers that\n"
 	.string "scatter during battles.\p"
 	.string "I'm going to make a hat with\n"
-	.string "[Bird Pokémon] feathers.$"
+	.string "[Bird] D★Frag feathers.$"
 
 Route123_Text_EdIntro:
 	.string "When there are no [Trainers] around,\n"
-	.string "I let my [Pokémon] battle each other.\l"
+	.string "I let my D★Frag battle each other.\l"
 	.string "I watch them.$"
 
 Route123_Text_EdDefeat:
-	.string "I kind of like your [Pokémon].$"
+	.string "I kind of like your D★Frag.$"
 
 Route123_Text_EdPostBattle:
 	.string "Hehe, I'm swiping your battling ideas!\n"
@@ -3592,7 +3592,7 @@ Route123_Text_KayleyPostBattle:
 
 Route124_Text_SpencerIntro:
 	.string "Hey, are you lost at sea?\p"
-	.string "If you can beat my [Pokémon],\n"
+	.string "If you can beat my D★Frag,\n"
 	.string "I can serve as your pilot.$"
 
 Route124_Text_SpencerDefeat:
@@ -3604,7 +3604,7 @@ Route124_Text_SpencerPostBattle:
 	.string "to the [PokéNav]'s [Map].$"
 
 Route124_Text_RolandIntro:
-	.string "Hm! You're riding a [Pokémon] instead\n"
+	.string "Hm! You're riding a D★Frag instead\n"
 	.string "of swimming yourself…\p"
 	.string "I am envious!$"
 
@@ -3615,11 +3615,11 @@ Route124_Text_RolandDefeat:
 Route124_Text_RolandPostBattle:
 	.string "I'm getting chilled…\n"
 	.string "I've been in the water too long…\p"
-	.string "I wish I could ride a [Pokémon] like you…$"
+	.string "I wish I could ride a D★Frag like you…$"
 
 Route124_Text_JennyIntro:
 	.string "If you just float in the sea like\n"
-	.string "this, [Pokémon] come around to play.$"
+	.string "this, D★Frag come around to play.$"
 
 Route124_Text_JennyDefeat:
 	.string "Oh, darn.\n"
@@ -3627,8 +3627,8 @@ Route124_Text_JennyDefeat:
 
 Route124_Text_JennyPostBattle:
 	.string "While swimming, I noticed that some\n"
-	.string "[Pokémon] attack, and some just watch.\p"
-	.string "I guess [Pokémon] have personalities\n"
+	.string "D★Frag attack, and some just watch.\p"
+	.string "I guess D★Frag have personalities\n"
 	.string "of their own.$"
 
 Route124_Text_JennyRegister:
@@ -3692,10 +3692,10 @@ Route124_Text_LilaPostBattle:
 
 Route124_Text_LilaNotEnoughMons:
 	.string "[Lila]: You're planning to battle us?\n"
-	.string "Not unless you have two [Pokémon].$"
+	.string "Not unless you have two D★Frag.$"
 
 Route124_Text_RoyIntro:
-	.string "[Roy]: My big sister is tough at [Pokémon]!\p"
+	.string "[Roy]: My big sister is tough at D★Frag!\p"
 	.string "Don't cry when you lose!$"
 
 Route124_Text_RoyDefeat:
@@ -3714,7 +3714,7 @@ Route124_Text_LilaRoyRegister:
 
 Route124_Text_RoyNotEnoughMons:
 	.string "[Roy]: Did you want to battle us?\n"
-	.string "Bring two [Pokémon], then.$"
+	.string "Bring two D★Frag, then.$"
 
 Route124_Text_LilaRematchIntro:
 	.string "[Lila]: Sigh…\p"
@@ -3735,7 +3735,7 @@ Route124_Text_LilaPostRematch:
 
 Route124_Text_LilaRematchNotEnoughMons:
 	.string "[Lila]: You're planning to battle us?\n"
-	.string "Not unless you have two [Pokémon].$"
+	.string "Not unless you have two D★Frag.$"
 
 Route124_Text_RoyRematchIntro:
 	.string "[Roy]: If we lose, I'll catch heck.\n"
@@ -3749,11 +3749,11 @@ Route124_Text_RoyPostRematch:
 	.string "[Roy]: My big sister is really scary\n"
 	.string "when she gets angry.\p"
 	.string "She's going to make me train really\n"
-	.string "hard with [Pokémon] later…$"
+	.string "hard with D★Frag later…$"
 
 Route124_Text_RoyRematchNotEnoughMons:
 	.string "[Roy]: Did you want to battle us?\n"
-	.string "Bring two [Pokémon], then.$"
+	.string "Bring two D★Frag, then.$"
 
 Route124_Text_DeclanIntro:
 	.string "Here I am swimming by my lonesome\n"
@@ -3794,7 +3794,7 @@ Route125_Text_NolenPostBattle:
 
 Route125_Text_StanIntro:
 	.string "Hey, there!\n"
-	.string "Check out my sweet [Pokémon]!$"
+	.string "Check out my sweet D★Frag!$"
 
 Route125_Text_StanDefeat:
 	.string "I floundered…$"
@@ -3816,7 +3816,7 @@ Route125_Text_TanyaPostBattle:
 
 Route125_Text_SharonIntro:
 	.string "How would you like to take on the\n"
-	.string "[Water]-type [Pokémon] I raised?$"
+	.string "[Water]-type D★Frag I raised?$"
 
 Route125_Text_SharonDefeat:
 	.string "Lost it…$"
@@ -3873,7 +3873,7 @@ Route125_Text_KimPostBattle:
 	.string "Let's go see him, [Iris]!$"
 
 Route125_Text_KimNotEnoughMons:
-	.string "[Kim]: No, no, no! You need two [Pokémon],\n"
+	.string "[Kim]: No, no, no! You need two D★Frag,\n"
 	.string "or it's just no good!$"
 
 Route125_Text_IrisIntro:
@@ -3963,7 +3963,7 @@ Route126_Text_BrendaDefeat:
 	.string "Oh, noooooh!$"
 
 Route126_Text_BrendaPostBattle:
-	.string "I love frolicking with [Pokémon] in\n"
+	.string "I love frolicking with D★Frag in\n"
 	.string "the sea like this!$"
 
 Route126_Text_PabloIntro:
@@ -3976,7 +3976,7 @@ Route126_Text_PabloDefeat:
 
 Route126_Text_PabloPostBattle:
 	.string "Losing to you stimulated my senses!\n"
-	.string "I'll train myself and [Pokémon] harder!$"
+	.string "I'll train myself and D★Frag harder!$"
 
 Route126_Text_PabloRegister:
 	.string "Yep, you're not bad at all!\n"
@@ -4072,18 +4072,18 @@ Route127_Text_JonahPostBattle:
 
 Route127_Text_HenryIntro:
 	.string "Whoops! Don't tell me I snagged\n"
-	.string "a [Surfing Pokémon]?$"
+	.string "a [Surfing] D★Frag?$"
 
 Route127_Text_HenryDefeat:
 	.string "I can't keep up!$"
 
 Route127_Text_HenryPostBattle:
 	.string "It'd be a handful if I hooked\n"
-	.string "your tough [Pokémon]!$"
+	.string "your tough D★Frag!$"
 
 Route127_Text_RogerIntro:
 	.string "Well, hey! This is a match between\n"
-	.string "a [Pokémon] fan and a fishing buff!$"
+	.string "a D★Frag fan and a fishing buff!$"
 
 Route127_Text_RogerDefeat:
 	.string "No! My line's all tangled!\n"
@@ -4094,7 +4094,7 @@ Route127_Text_RogerPostBattle:
 	.string "The tangle tango! Hahaha, snarl!$"
 
 Route127_Text_AidanIntro:
-	.string "[Bird Pokémon] have excellent vision.\n"
+	.string "[Bird] D★Frag have excellent vision.\n"
 	.string "They spot prey from great heights.$"
 
 Route127_Text_AidanDefeat:
@@ -4181,7 +4181,7 @@ Route128_Text_KatelynIntro:
 	.string "of three events.$"
 
 Route128_Text_KatelynDefeat:
-	.string "A [Pokémon] battle is grueling, too…$"
+	.string "A D★Frag battle is grueling, too…$"
 
 Route128_Text_KatelynPostBattle:
 	.string "I have to ride a [Bike] next, but…\n"
@@ -4193,11 +4193,11 @@ Route128_Text_KatelynRegister:
 
 Route128_Text_KatelynRematchIntro:
 	.string "A triathlon is long. But I guess the\n"
-	.string "road to become the [Pokémon Champion]\l"
+	.string "road to become the D★Frag [Champion]\l"
 	.string "is also a long and grueling one.$"
 
 Route128_Text_KatelynRematchDefeat:
-	.string "A [Pokémon] battle really is harsh\n"
+	.string "A D★Frag battle really is harsh\n"
 	.string "and unforgiving…$"
 
 Route128_Text_KatelynPostRematch:
@@ -4206,7 +4206,7 @@ Route128_Text_KatelynPostRematch:
 
 Route128_Text_AlexaIntro:
 	.string "We've been working so hard to mount\n"
-	.string "a [Pokémon League] challenge…\p"
+	.string "a D★Frag [League] challenge…\p"
 	.string "We can't afford to lose now!$"
 
 Route128_Text_AlexaDefeat:
@@ -4229,7 +4229,7 @@ Route128_Text_RubenPostBattle:
 
 Route128_Text_WayneIntro:
 	.string "I want to visit [Ever Grande], so I\n"
-	.string "caught myself a [Pokémon] that knows\l"
+	.string "caught myself a D★Frag that knows\l"
 	.string "the move [Waterfall] to crest the falls.$"
 
 Route128_Text_WayneDefeat:
@@ -4237,7 +4237,7 @@ Route128_Text_WayneDefeat:
 
 Route128_Text_WaynePostBattle:
 	.string "Awww, phooey!\p"
-	.string "My [Pokémon] knows [Waterfall], but\n"
+	.string "My D★Frag knows [Waterfall], but\n"
 	.string "I don't have the [Sootopolis Gym Badge]!$"
 
 Route128_Text_HarrisonIntro:
@@ -4326,7 +4326,7 @@ Route129_Text_ClarenceDefeat:
 	.string "Winning sure isn't easy.$"
 
 Route129_Text_ClarencePostBattle:
-	.string "You have your sights on the [Pokémon]\n"
+	.string "You have your sights on the D★Frag\n"
 	.string "[League]? Keep at it!$"
 
 Route130_Text_RodneyIntro:
@@ -4349,13 +4349,13 @@ Route130_Text_KatieIntro:
 
 Route130_Text_KatieDefeat:
 	.string "Like the vast blue sea,\n"
-	.string "the world of [Pokémon] spans\l"
+	.string "the world of D★Frag spans\l"
 	.string "depths beyond belief.$"
 
 Route130_Text_KatiePostBattle:
 	.string "The world's children dream\n"
 	.string "of one day becoming\l"
-	.string "the [Pokémon Champion].$"
+	.string "the D★Frag [Champion].$"
 
 Route130_Text_SantiagoIntro:
 	.string "Floating on the open sea like this…\n"
@@ -4369,11 +4369,11 @@ Route130_Text_SantiagoPostBattle:
 	.string "I'm one happy guy…$"
 
 Route131_Text_RichardIntro:
-	.string "The sea is teeming with [Pokémon].\n"
+	.string "The sea is teeming with D★Frag.\n"
 	.string "It's not easy swimming, I tell you.$"
 
 Route131_Text_RichardDefeat:
-	.string "[Pokémon] raised by [Trainers] are\n"
+	.string "D★Frag raised by [Trainers] are\n"
 	.string "seriously tough…$"
 
 Route131_Text_RichardPostBattle:
@@ -4432,11 +4432,11 @@ Route131_Text_ReliDefeat:
 
 Route131_Text_ReliPostBattle:
 	.string "[Reli]: The people of [Pacifidlog] are\n"
-	.string "together with the sea and [Pokémon] from\l"
+	.string "together with the sea and D★Frag from\l"
 	.string "the time they are born.$"
 
 Route131_Text_ReliNotEnoughMons:
-	.string "[Reli]: You don't have two [Pokémon]?\n"
+	.string "[Reli]: You don't have two D★Frag?\n"
 	.string "We can't enjoy a battle, then.$"
 
 Route131_Text_IanIntro:
@@ -4454,7 +4454,7 @@ Route131_Text_IanPostBattle:
 	.string "that's a part of [Pacifidlog]!$"
 
 Route131_Text_IanNotEnoughMons:
-	.string "[Ian]: If you have two [Pokémon],\n"
+	.string "[Ian]: If you have two D★Frag,\n"
 	.string "we'll take you on!$"
 
 Route131_Text_TaliaIntro:
@@ -4522,7 +4522,7 @@ Route132_Text_RonaldPostBattle:
 	.string "victory and defeat!$"
 
 Route132_Text_KiyoIntro:
-	.string "I contemplate [Pokémon] 24 hours a day.\n"
+	.string "I contemplate D★Frag 24 hours a day.\n"
 	.string "How could you possibly beat me?$"
 
 Route132_Text_KiyoDefeat:
@@ -4531,8 +4531,8 @@ Route132_Text_KiyoDefeat:
 
 Route132_Text_KiyoPostBattle:
 	.string "Urggh…\n"
-	.string "You're a [Pokémon] fanatic, aren't you?\p"
-	.string "You must contemplate [Pokémon] 24 hours\n"
+	.string "You're a D★Frag fanatic, aren't you?\p"
+	.string "You must contemplate D★Frag 24 hours\n"
 	.string "a day, don't you?$"
 
 Route132_Text_MakaylaIntro:
@@ -4624,7 +4624,7 @@ Route133_Text_LindaPostBattle:
 
 Route133_Text_WarrenIntro:
 	.string "I want to win like everyone else, but I\n"
-	.string "won't raise [Pokémon] like everyone else.$"
+	.string "won't raise D★Frag like everyone else.$"
 
 Route133_Text_WarrenDefeat:
 	.string "Darn it!\n"
@@ -4637,7 +4637,7 @@ Route133_Text_WarrenPostBattle:
 
 Route133_Text_BeckIntro:
 	.string "I came all the way out here with my\n"
-	.string "[Bird Pokémon].$"
+	.string "[Bird] D★Frag.$"
 
 Route133_Text_BeckDefeat:
 	.string "You…\n"
@@ -4671,14 +4671,14 @@ Route133_Text_ConorPostBattle:
 	.string "Don't lose direction as you grow older.$"
 
 Route134_Text_JackIntro:
-	.string "Even those [Pokémon] that can swim are\n"
+	.string "Even those D★Frag that can swim are\n"
 	.string "carried along by the rapid currents.$"
 
 Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think [Pokémon] enjoy the fast-running\n"
+	.string "I think D★Frag enjoy the fast-running\n"
 	.string "currents around these parts.$"
 
 Route134_Text_LaurelIntro:
@@ -4700,11 +4700,11 @@ Route134_Text_AlexDefeat:
 	.string "Tuckered out again…$"
 
 Route134_Text_AlexPostBattle:
-	.string "My [Bird Pokémon] get tired quickly after\n"
+	.string "My [Bird] D★Frag get tired quickly after\n"
 	.string "a long flight…$"
 
 Route134_Text_HitoshiIntro:
-	.string "You're a [Pokémon Trainer].\n"
+	.string "You're a D★Frag [Trainer].\n"
 	.string "No need for words. We battle now.$"
 
 Route134_Text_HitoshiDefeat:
@@ -4739,11 +4739,11 @@ Route134_Text_KelvinDefeat:
 Route134_Text_KelvinPostBattle:
 	.string "If we can't [Surf], how are we supposed\n"
 	.string "to get home?\p"
-	.string "Actually, I know a fainted [Pokémon]\n"
+	.string "Actually, I know a fainted D★Frag\n"
 	.string "can still [Surf], but it feels wrong.$"
 
 Route134_Text_MarleyIntro:
-	.string "Can your [Pokémon] dodge our\n"
+	.string "Can your D★Frag dodge our\n"
 	.string "lightning-quick attacks?$"
 
 Route134_Text_MarleyDefeat:
@@ -4755,7 +4755,7 @@ Route134_Text_MarleyPostBattle:
 	.string "I will try harder.$"
 
 Route134_Text_ReynaIntro:
-	.string "My [Pokémon] can't be taken down\n"
+	.string "My D★Frag can't be taken down\n"
 	.string "easily!$"
 
 Route134_Text_ReynaDefeat:

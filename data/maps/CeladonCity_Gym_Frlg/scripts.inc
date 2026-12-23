@@ -93,7 +93,7 @@ CeladonCity_Gym_Text_ErikaIntro::
 	.string "I am the [Leader] of [Celadon Gym].\p"
 	.string "I am a student of the art of\n"
 	.string "flower arranging.\p"
-	.string "My [Pokémon] are solely of the\n"
+	.string "My D★Frag are solely of the\n"
 	.string "[Grass] type.\p"
 	.string "…Oh, I'm sorry, I had no idea that\n"
 	.string "you wished to challenge me.\p"
@@ -107,15 +107,15 @@ CeladonCity_Gym_Text_ErikaDefeat::
 	.string "[Rainbow Badge].$"
 
 CeladonCity_Gym_Text_ErikaPostBattle::
-	.string "You are cataloging [Pokémon]?\n"
+	.string "You are cataloging D★Frag?\n"
 	.string "I must say I'm impressed.\p"
-	.string "I would never collect [Pokémon] if\n"
+	.string "I would never collect D★Frag if\n"
 	.string "they were unattractive.$"
 
 CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::
 	.string "The [Rainbow Badge] will make\n"
-	.string "[Pokémon] up to Lv. 50 obey.\p"
-	.string "It also allows [Pokémon] to use\n"
+	.string "D★Frag up to Lv. 50 obey.\p"
+	.string "It also allows D★Frag to use\n"
 	.string "[Strength] in and out of battle.\p"
 	.string "Please also take this with you.$"
 
@@ -126,7 +126,7 @@ CeladonCity_Gym_Text_ReceivedTM19FromErika::
 CeladonCity_Gym_Text_ExplainTM19::
 	.string "TM19 contains [Giga Drain].\p"
 	.string "Half the damage it inflicts is\n"
-	.string "drained to heal your [Pokémon].\p"
+	.string "drained to heal your D★Frag.\p"
 	.string "Wouldn't you agree that it's a\n"
 	.string "wonderful move?$"
 
@@ -153,10 +153,10 @@ CeladonCity_Gym_Text_BridgetDefeat::
 	.string "My makeup!$"
 
 CeladonCity_Gym_Text_BridgetPostBattle::
-	.string "[Grass]-type [Pokémon] are tough\n"
+	.string "[Grass]-type D★Frag are tough\n"
 	.string "against the [Water] type.\p"
 	.string "They also have an edge on [Rock]-\n"
-	.string "and [Ground]-type [Pokémon].$"
+	.string "and [Ground]-type D★Frag.$"
 
 CeladonCity_Gym_Text_TinaIntro::
 	.string "…Weren't you peeking in here\n"
@@ -171,7 +171,7 @@ CeladonCity_Gym_Text_TinaPostBattle::
 
 CeladonCity_Gym_Text_TamiaIntro::
 	.string "Look, look!\n"
-	.string "See my [Pokémon]!\p"
+	.string "See my D★Frag!\p"
 	.string "I like the [Grass] type.\n"
 	.string "I like how they're easy to raise.$"
 
@@ -179,7 +179,7 @@ CeladonCity_Gym_Text_TamiaDefeat::
 	.string "No!$"
 
 CeladonCity_Gym_Text_TamiaPostBattle::
-	.string "We only use [Grass]-type [Pokémon] at\n"
+	.string "We only use [Grass]-type D★Frag at\n"
 	.string "our [Gym].\p"
 	.string "Why? We also use them for making\n"
 	.string "flower arrangements!$"
@@ -187,7 +187,7 @@ CeladonCity_Gym_Text_TamiaPostBattle::
 CeladonCity_Gym_Text_LisaIntro::
 	.string "Oh, hey!\p"
 	.string "We don't like [Bug]- or [Fire]-type\n"
-	.string "[Pokémon] in here!$"
+	.string "D★Frag in here!$"
 
 CeladonCity_Gym_Text_LisaDefeat::
 	.string "Oh!\n"
@@ -199,7 +199,7 @@ CeladonCity_Gym_Text_LisaPostBattle::
 
 CeladonCity_Gym_Text_LoriIntro::
 	.string "Pleased to meet you.\n"
-	.string "My hobby is [Pokémon] training.$"
+	.string "My hobby is D★Frag training.$"
 
 CeladonCity_Gym_Text_LoriDefeat::
 	.string "Oh!\n"
@@ -220,7 +220,7 @@ CeladonCity_Gym_Text_MaryDefeat::
 	.string "Beaten!$"
 
 CeladonCity_Gym_Text_MaryPostBattle::
-	.string "I didn't bring my best [Pokémon].\n"
+	.string "I didn't bring my best D★Frag.\n"
 	.string "Wait until next time!$"
 
 CeladonCity_Gym_Text_GymStatue::

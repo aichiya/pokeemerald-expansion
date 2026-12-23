@@ -112,7 +112,7 @@ Route24_Text_JoinTeamRocket::
 	.string "By the way, how would you like to\n"
 	.string "join [Team Rocket]?\p"
 	.string "We're a group of professional\n"
-	.string "criminals specializing in [Pokémon]!\p"
+	.string "criminals specializing in D★Frag!\p"
 	.string "Want to join?\p"
 	.string "Are you sure?\p"
 	.string "Come on, join us!\p"

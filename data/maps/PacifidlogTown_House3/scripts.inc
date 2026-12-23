@@ -62,7 +62,7 @@ PacifidlogTown_House3_Text_ReallyWantedToGetBagon:
 	.string "that another [Trainer] caught…$"
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
-	.string "Is that a [Pokédex]?\p"
+	.string "Is that a NCꕤPDA?\p"
 	.string "Did you get to meet a lot of different\n"
-	.string "[Pokémon]?\p"
+	.string "D★Frag?\p"
 	.string "I wish I was like you.$"

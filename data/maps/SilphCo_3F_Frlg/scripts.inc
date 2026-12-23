@@ -40,7 +40,7 @@ SilphCo_3F_Text_WhatAmIToDo::
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
 	.string "{PLAYER}!\n"
-	.string "You and your [Pokémon] saved us!$"
+	.string "You and your D★Frag saved us!$"
 
 SilphCo_3F_Text_GruntIntro::
 	.string "Quit messing with us, kid!$"
@@ -62,7 +62,7 @@ SilphCo_3F_Text_JoseDefeat::
 SilphCo_3F_Text_JosePostBattle::
 	.string "Humph…\p"
 	.string "[Team Rocket] said that if I helped\n"
-	.string "them, they'd let me study [Pokémon].$"
+	.string "them, they'd let me study D★Frag.$"
 
 SilphCo_3F_Text_FloorSign::
 	.string "[Silph Co. Head Office]\n"

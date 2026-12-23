@@ -33,7 +33,7 @@ SafariZone_North_Text_Area2::
 
 SafariZone_North_Text_ZigzagThroughTallGrass::
 	.string "[Trainer Tips]\p"
-	.string "[Pokémon] hide in tall grass.\p"
+	.string "D★Frag hide in tall grass.\p"
 	.string "Zigzag through grassy areas to\n"
 	.string "flush them out.$"
 

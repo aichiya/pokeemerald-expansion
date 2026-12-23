@@ -336,13 +336,13 @@ BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge:
 BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge:
 	.string "The Battle Swap Single Tournament\n"
 	.string "is a [Single Battle] competition using\l"
-	.string "only rental [Pokémon].\p"
+	.string "only rental D★Frag.\p"
 	.string "First, you will be loaned three\n"
-	.string "[Pokémon] specifically for this event.\p"
-	.string "Using the supplied rental [Pokémon],\n"
+	.string "D★Frag specifically for this event.\p"
+	.string "Using the supplied rental D★Frag,\n"
 	.string "you must conduct a [Single Battle].\p"
 	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental [Pokémon].\p"
+	.string "one of your rental D★Frag.\p"
 	.string "Repeat this cycle of battling and\n"
 	.string "trading--if you win seven times in\l"
 	.string "a row, you will earn Battle Points.\p"
@@ -364,7 +364,7 @@ BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping:
-	.string "Okay, I will hold your [Pokémon] for\n"
+	.string "Okay, I will hold your D★Frag for\n"
 	.string "safekeeping while you compete.$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
@@ -372,15 +372,15 @@ BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
 
 BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults:
 	.string "Thank you for participating!\p"
-	.string "I will return your [Pokémon] in exchange\n"
-	.string "for our rental [Pokémon].\p"
+	.string "I will return your D★Frag in exchange\n"
+	.string "for our rental D★Frag.\p"
 	.string "I must also save the event results.\n"
 	.string "Please wait.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons:
-	.string "I will return your [Pokémon] in exchange\n"
-	.string "for our rental [Pokémon].$"
+	.string "I will return your D★Frag in exchange\n"
+	.string "for our rental D★Frag.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
 	.string "Congratulations! You've won seven\n"
@@ -411,7 +411,7 @@ BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons:
-	.string "We'll return your personal [Pokémon].$"
+	.string "We'll return your personal D★Frag.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem:
@@ -432,13 +432,13 @@ BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge:
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge:
 	.string "The Battle Swap Double Tournament\n"
 	.string "is a [Double Battle] competition using\l"
-	.string "only rental [Pokémon].\p"
+	.string "only rental D★Frag.\p"
 	.string "First, you will be loaned three\n"
-	.string "[Pokémon] specifically for this event.\p"
-	.string "Using the supplied rental [Pokémon],\n"
+	.string "D★Frag specifically for this event.\p"
+	.string "Using the supplied rental D★Frag,\n"
 	.string "you must conduct a [Double Battle].\p"
 	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental [Pokémon].\p"
+	.string "one of your rental D★Frag.\p"
 	.string "Repeat this cycle of battling and\n"
 	.string "trading--if you win seven times in\l"
 	.string "a row, you will earn Battle Points.\p"
@@ -458,8 +458,8 @@ BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
 	.string "we award you these Battle Point(s).$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
-	.string "Let me exchange your [Pokémon]\n"
-	.string "for our rental [Pokémon].\p"
+	.string "Let me exchange your D★Frag\n"
+	.string "for our rental D★Frag.\p"
 	.string "I need to save the battle data,\n"
 	.string "so please wait.$"
 
@@ -473,15 +473,15 @@ BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
 	.string "You, there!\p"
 	.string "Are you thinking that the events here\n"
 	.string "are easy since you don't need to have\l"
-	.string "a raised team of [Pokémon]?\p"
+	.string "a raised team of D★Frag?\p"
 	.string "I wouldn't be too sure about winning\n"
 	.string "that easily.\p"
 	.string "If you don't have thorough knowledge\n"
-	.string "about [Pokémon] and their moves,\l"
+	.string "about D★Frag and their moves,\l"
 	.string "it will be tough to keep winning.$"
 
 BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon:
-	.string "I swapped for a weak [Pokémon]…\n"
+	.string "I swapped for a weak D★Frag…\n"
 	.string "I thought it was a good kind to have…\p"
 	.string "They wiped the floor with us…$"
 
@@ -489,7 +489,7 @@ BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons:
 	.string "Things haven't been going my way\n"
 	.string "at all.\p"
 	.string "You need to check your opponent's\n"
-	.string "[Pokémon] during battle to see if\l"
+	.string "D★Frag during battle to see if\l"
 	.string "they're any good.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
@@ -505,7 +505,7 @@ BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
 	.string "and battling over and over.\p"
 	.string "So anyway, when I kept entering\n"
 	.string "Battle Swap events, I noticed they\l"
-	.string "varied the rental [Pokémon].$"
+	.string "varied the rental D★Frag.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
 	.string "The Battle Swap rules are listed.$"
@@ -515,37 +515,37 @@ BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading:
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules:
 	.string "In a Battle Swap event, you may use\n"
-	.string "only three [Pokémon].\p"
+	.string "only three D★Frag.\p"
 	.string "Whether you are renting or swapping,\n"
 	.string "your team may not have two or more\l"
-	.string "of the same [Pokémon].$"
+	.string "of the same D★Frag.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap [Pokémon] only with\n"
+	.string "You may swap D★Frag only with\n"
 	.string "the [Trainer] you have just defeated.\p"
-	.string "You may swap for only those [Pokémon]\n"
+	.string "You may swap for only those D★Frag\n"
 	.string "used by the beaten [Trainer].$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
 	.string "After every battle you win, you may\n"
 	.string "swap for one of your defeated\l"
-	.string "opponent's [Pokémon].\p"
-	.string "You will not be able to swap [Pokémon]\n"
+	.string "opponent's D★Frag.\p"
+	.string "You will not be able to swap D★Frag\n"
 	.string "with the seventh [Trainer] in the event.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
 	.string "There are two key points to be aware\n"
-	.string "of when swapping [Pokémon].\p"
+	.string "of when swapping D★Frag.\p"
 	.string "First, when swapping, you can't check\n"
-	.string "the stats of the [Pokémon] you are\l"
+	.string "the stats of the D★Frag you are\l"
 	.string "about to receive.\p"
-	.string "Second, the [Pokémon] on your team\n"
+	.string "Second, the D★Frag on your team\n"
 	.string "are lined up in sequence, depending on\l"
 	.string "the order in which you rented them.\p"
 	.string "This sequence remains unchanged\n"
 	.string "even when swaps are made.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules:
-	.string "In the Open Level, the rental [Pokémon]\n"
-	.string "and the opposing [Trainers]' [Pokémon]\l"
+	.string "In the Open Level, the rental D★Frag\n"
+	.string "and the opposing [Trainers]' D★Frag\l"
 	.string "are all Level 100.$"

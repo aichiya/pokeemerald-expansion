@@ -95,12 +95,12 @@ SafariZone_Text_PokeblockWasPlaced:
 Route121_SafariZoneEntrance_Text_WelcomeToSafariZone:
 	.string "Welcome to the [Safari Zone]!\p"
 	.string "Here, you may witness many kinds of\n"
-	.string "[Pokémon] rarely seen in [Hoenn].\p"
+	.string "D★Frag rarely seen in [Hoenn].\p"
 	.string "And, you'll see them in their wild,\n"
 	.string "untamed state in natural habitats.\p"
 	.string "What's more, we've thrown open the\n"
-	.string "gates to [Pokémon Trainers].\p"
-	.string "You're encouraged to catch [Pokémon]\n"
+	.string "gates to D★Frag [Trainers].\p"
+	.string "You're encouraged to catch D★Frag\n"
 	.string "for keeps!\p"
 	.string "Come in and enjoy the [Safari Zone]!$"
 
@@ -114,7 +114,7 @@ Route121_SafariZoneEntrance_Text_ComeInAndEnjoy:
 Route121_SafariZoneEntrance_Text_FirstTimeInfo:
 	.string "When you enter the [Safari Zone], you\n"
 	.string "start with 30 [Safari Balls] for\l"
-	.string "catching [Pokémon].\p"
+	.string "catching D★Frag.\p"
 	.string "The [Safari] Game is over when you run\n"
 	.string "out of [Safari Balls], or when you've\l"
 	.string "walked 500 steps.\p"
@@ -184,44 +184,44 @@ SafariZone_South_Text_GoodLuck:
 SafariZone_South_Text_Boy:
 	.string "Did you know?\p"
 	.string "If you put a {POKEBLOCK} in that square box,\n"
-	.string "[Pokémon] gather around.$"
+	.string "D★Frag gather around.$"
 
 SafariZone_South_Text_Man:
 	.string "I want to keep going deeper, but I\n"
 	.string "forgot to bring a [Bike].\p"
-	.string "Something tells me that rare [Pokémon]\n"
+	.string "Something tells me that rare D★Frag\n"
 	.string "live in the outlying areas.$"
 
 SafariZone_Southwest_Text_Woman:
 	.string "Sometimes, when I toss a {POKEBLOCK} at \n"
-	.string "[Pokémon], it gets ignored.\p"
-	.string "Do [Pokémon] have likes and dislikes\n"
+	.string "D★Frag, it gets ignored.\p"
+	.string "Do D★Frag have likes and dislikes\n"
 	.string "about what they eat?$"
 
 SafariZone_Northwest_Text_Man:
 	.string "Gasp… Gasp…\n"
 	.string "I…made it out here…but…\p"
 	.string "I'm exhausted… I don't have the\n"
-	.string "energy to catch [Pokémon]…$"
+	.string "energy to catch D★Frag…$"
 
 SafariZone_North_Text_Fisherman:
-	.string "I'm on a mission to find [Water Pokémon]\n"
+	.string "I'm on a mission to find [Water] D★Frag\n"
 	.string "you don't see in [Hoenn].\p"
 	.string "Do you have any idea where the lake is?$"
 
 SafariZone_North_Text_Man:
-	.string "I'm going to catch a lot of rare [Pokémon]\n"
+	.string "I'm going to catch a lot of rare D★Frag\n"
 	.string "here and trade them with my friends!$"
 
 SafariZone_South_Text_Youngster:
 	.string "I put a {POKEBLOCK} on the {POKEBLOCK} [Feeder].\n"
 	.string "But it seems to have disappeared.\p"
-	.string "I guess [Pokémon] must have eaten it\n"
+	.string "I guess D★Frag must have eaten it\n"
 	.string "without me noticing.$"
 
 Route121_SafariZoneEntrance_Text_TrainerTip:
 	.string "[Safari Zone Trainer Tip]!\p"
-	.string "Throw {POKEBLOCK}S at wild [Pokémon] to make\n"
+	.string "Throw {POKEBLOCK}S at wild D★Frag to make\n"
 	.string "them less likely to flee.$"
 
 SafariZone_Southwest_Text_RestHouseSign:
@@ -230,21 +230,21 @@ SafariZone_Southwest_Text_RestHouseSign:
 
 SafariZone_RestHouse_Text_Youngster:
 	.string "I don't have any {POKEBLOCK}S, but I caught\n"
-	.string "a good number of [Pokémon].\p"
+	.string "a good number of D★Frag.\p"
 	.string "You can improve your chances of making\n"
 	.string "a catch by getting closer to them\l"
 	.string "before throwing a [Safari Ball].$"
 
 SafariZone_RestHouse_Text_PsychicM:
-	.string "If you use {POKEBLOCK}S, wild [Pokémon] won't\n"
+	.string "If you use {POKEBLOCK}S, wild D★Frag won't\n"
 	.string "be so quick to run away.\p"
 	.string "It's not much use to give {POKEBLOCK}S to\n"
-	.string "[Pokémon] that don't flee easily.$"
+	.string "D★Frag that don't flee easily.$"
 
 SafariZone_RestHouse_Text_FatMan:
 	.string "If you put a {POKEBLOCK} on the [Feeder],\n"
-	.string "[Pokémon] are attracted to it.\p"
-	.string "I think [Pokémon] with the same sort of\n"
+	.string "D★Frag are attracted to it.\p"
+	.string "I think D★Frag with the same sort of\n"
 	.string "nature are drawn by a certain {POKEBLOCK}.$"
 
 SafariZone_South_Text_AreaOffLimits1:
@@ -262,16 +262,16 @@ SafariZone_South_Text_AreaOffLimits2:
 
 SafariZone_Southeast_Text_LittleGirl:
 	.string "Wow! Whee! I haven't seen any of\n"
-	.string "these [Pokémon] before!$"
+	.string "these D★Frag before!$"
 
 SafariZone_Southeast_Text_FatMan:
-	.string "The [Pokémon] in this area are all\n"
+	.string "The D★Frag in this area are all\n"
 	.string "new to me.\p"
 	.string "And I'm allowed to catch these rare\n"
-	.string "[Pokémon]! Too cool!$"
+	.string "D★Frag! Too cool!$"
 
 SafariZone_Southeast_Text_RichBoy:
-	.string "The [Pokémon] around here seem to be\n"
+	.string "The D★Frag around here seem to be\n"
 	.string "from somewhere other than [Hoenn].$"
 
 SafariZone_Northeast_Text_Boy:

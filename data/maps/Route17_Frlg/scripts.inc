@@ -79,14 +79,14 @@ Route17_Text_NikolasPostBattle::
 	.string "[Power Plant].$"
 
 Route17_Text_ZeekIntro::
-	.string "I leveled up my [Pokémon], but it\n"
+	.string "I leveled up my D★Frag, but it\n"
 	.string "won't evolve. Why?$"
 
 Route17_Text_ZeekDefeat::
 	.string "Why, you!$"
 
 Route17_Text_ZeekPostBattle::
-	.string "Maybe some [Pokémon] need element\n"
+	.string "Maybe some D★Frag need element\n"
 	.string "[Stones] to evolve.$"
 
 Route17_Text_JamalIntro::
@@ -134,8 +134,8 @@ Route17_Text_WatchOutForDiscardedItems::
 
 Route17_Text_SameSpeciesGrowDifferentRates::
 	.string "[Trainer Tips]\p"
-	.string "All [Pokémon] are unique.\p"
-	.string "Even [Pokémon] of the same species\n"
+	.string "All D★Frag are unique.\p"
+	.string "Even D★Frag of the same species\n"
 	.string "and level grow at different rates.$"
 
 Route17_Text_PressBToStayInPlace::

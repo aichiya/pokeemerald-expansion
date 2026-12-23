@@ -454,21 +454,21 @@ PalletTown_Text_OakDontGoOut::
 
 PalletTown_Text_OakGrassUnsafeNeedMon::
 	.string "[Oak]: It's unsafe!\n"
-	.string "Wild [Pokémon] live in tall grass!\p"
-	.string "You need your own [Pokémon] for\n"
+	.string "Wild D★Frag live in tall grass!\p"
+	.string "You need your own D★Frag for\n"
 	.string "your protection.\p"
 	.string "I know!\n"
 	.string "Here, come with me!$"
 
 PalletTown_Text_RaisingMonsToo::
-	.string "I'm raising [Pokémon], too.\p"
+	.string "I'm raising D★Frag, too.\p"
 	.string "When they get strong, they can\n"
 	.string "protect me.$"
 
 PalletTown_Text_CanStoreItemsAndMonsInPC::
 	.string "Technology is incredible!\p"
 	.string "You can now store and recall items\n"
-	.string "and [Pokémon] as data via PC.$"
+	.string "and D★Frag as data via PC.$"
 
 PalletTown_Text_OakPokemonResearchLab::
 	.string "[Oak Pokémon Research Lab]$"
@@ -487,7 +487,7 @@ PalletTown_Text_OakLetMeSeePokedex::
 	.string "[Oak]: Ah, {PLAYER}!\n"
 	.string "You're back, are you?\p"
 	.string "How much have you filled in your\n"
-	.string "[Pokédex]?\p"
+	.string "NCꕤPDA?\p"
 	.string "May I see it?\p"
 	.string "Let's see…$"
 

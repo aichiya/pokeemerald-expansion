@@ -24,7 +24,7 @@ BattleFrontier_Lounge8_Text_WhatATrainerNeeds:
 	.string "And ability…\p"
 	.string "Well, I'm all set in every way!\n"
 	.string "I'll be unstoppable at every building!\p"
-	.string "Huh? [Pokémon]?\n"
+	.string "Huh? D★Frag?\n"
 	.string "What's that?$"
 
 BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains:
@@ -38,7 +38,7 @@ BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling:
 	.string "At the [Battle Tower], an older girl\n"
 	.string "told me that I have a lot of talent\l"
 	.string "for battling!\p"
-	.string "I like [Pokémon Contests] more!\p"
+	.string "I like D★Frag [Contests] more!\p"
 	.string "But I'm no good at [Contests]!\p"
 	.string "I guess having talent and liking\n"
 	.string "something aren't the same.$"

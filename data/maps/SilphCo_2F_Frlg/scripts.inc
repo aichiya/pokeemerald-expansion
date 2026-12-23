@@ -94,16 +94,16 @@ Text_ThunderWaveDeclined::
 	.string "But [Thunder Wave] is convenient…$"
 
 Text_ThunderWaveWhichMon::
-	.string "Which [Pokémon] should I teach\n"
+	.string "Which D★Frag should I teach\n"
 	.string "[Thunder Wave]?$"
 
 Text_ThunderWaveTaught::
 	.string "[Thunder Wave] causes paralysis in\n"
-	.string "the target [Pokémon].\p"
-	.string "A paralyzed [Pokémon] may be unable\n"
+	.string "the target D★Frag.\p"
+	.string "A paralyzed D★Frag may be unable\n"
 	.string "to move in battle.\p"
 	.string "It's an [Electric]-type move, so it\n"
-	.string "won't work on some [Pokémon].$"
+	.string "won't work on some D★Frag.$"
 
 SilphCo_2F_Text_FloorSign::
 	.string "[Silph Co. Head Office]\n"

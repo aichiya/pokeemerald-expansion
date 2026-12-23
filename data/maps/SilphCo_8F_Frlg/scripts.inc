@@ -83,7 +83,7 @@ SilphCo_8F_Text_FloorSign::
 SilphCo_8F_Text_ToRocketBossMonsAreTools::
 	.string "[Team Rocket]'s [Boss] is terribly\n"
 	.string "cruel!\p"
-	.string "To him, [Pokémon] are just tools to\n"
+	.string "To him, D★Frag are just tools to\n"
 	.string "be used.\p"
 	.string "What will happen if that tyrant\n"
 	.string "takes over our company…$"

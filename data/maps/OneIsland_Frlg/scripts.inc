@@ -156,8 +156,8 @@ OneIsland_Text_IslandSign::
 	.string "Friends Gather at Knot Island$"
 
 OneIsland_Text_PokemonNetCenterSign::
-	.string "Expanding the [Pokémon] World!\n"
-	.string "[Pokémon Net Center]$"
+	.string "Expanding the D★Frag World!\n"
+	.string "D★Frag [Net Center]$"
 
 @ Unused
 OneIsland_Text_ReturnToCinnabar::

@@ -206,7 +206,7 @@ Text_RockSlideDeclined::
 	.string "Oh, so you are scared after all.$"
 
 Text_RockSlideWhichMon::
-	.string "Which [Pokémon] should I teach\n"
+	.string "Which D★Frag should I teach\n"
 	.string "[Rock Slide]?$"
 
 Text_RockSlideTaught::

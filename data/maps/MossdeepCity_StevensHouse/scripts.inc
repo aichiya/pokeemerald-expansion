@@ -176,7 +176,7 @@ MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
 	.string "{PLAYER} checked the [Poké Ball].\p"
-	.string "It contained the [Pokémon]\n"
+	.string "It contained the D★Frag\n"
 	.string "[Beldum].\p"
 	.string "Take the [Poké Ball]?$"
 
@@ -185,7 +185,7 @@ MossdeepCity_StevensHouse_Text_ObtainedBeldum:
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "There is no space for another [Pokémon].$"
+	.string "There is no space for another D★Frag.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
 	.string "{PLAYER} left the [Poké Ball] where\n"
@@ -203,7 +203,7 @@ MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "I want you to take the [Pok]é [Ball] on\n"
 	.string "the desk.\p"
 	.string "Inside it is a [Beldum], my favorite\n"
-	.string "[Pokémon].\p"
+	.string "D★Frag.\p"
 	.string "I'm counting on you.\p"
 	.string "May our paths cross someday.\p"
 	.string "[Steven Stone]$"

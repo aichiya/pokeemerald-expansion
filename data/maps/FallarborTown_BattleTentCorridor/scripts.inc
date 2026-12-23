@@ -50,8 +50,8 @@ FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
 @ Unused
 FallarborTown_ContestHall_Text_MonAllTheseRibbons:
 	.string "See!\n"
-	.string "My [Pokémon] won all these [Ribbons]!\p"
-	.string "Have your [Pokémon] earned any [Ribbons]?\n"
+	.string "My D★Frag won all these [Ribbons]!\p"
+	.string "Have your D★Frag earned any [Ribbons]?\n"
 	.string "You can check them on your [PokéNav].$"
 
 @ Unused
@@ -63,5 +63,5 @@ FallarborTown_ContestHall_Text_CantWinEverywhere:
 
 @ Unused
 FallarborTown_ContestHall_Text_SuperRankStage:
-	.string "[Pokémon Contests]\n"
+	.string "D★Frag [Contests]\n"
 	.string "[Super Rank Stage]!$"

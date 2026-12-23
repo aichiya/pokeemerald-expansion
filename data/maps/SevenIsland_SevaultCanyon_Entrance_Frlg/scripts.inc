@@ -29,7 +29,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
 	.string "Lalalah…\n"
-	.string "My [Pokémon], I send them out,\l"
+	.string "My D★Frag, I send them out,\l"
 	.string "all the girls scream and shout!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
@@ -47,14 +47,14 @@ SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
 	.string "I punish people who abuse\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
 	.string "You don't seem to be a problem\n"
 	.string "[Trainer].$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
-	.string "If you treat your [Pokémon] with\n"
+	.string "If you treat your D★Frag with\n"
 	.string "kindness, they'll understand.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro::
@@ -72,7 +72,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle::
 SevenIsland_SevaultCanyon_Entrance_Text_EveNotEnoughMons::
 	.string "[Eve]: I want to team up with [Jon]\n"
 	.string "when I battle you.\p"
-	.string "Come back with two [Pokémon], okay?$"
+	.string "Come back with two D★Frag, okay?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonIntro::
 	.string "[Jon]: When I'm with [Eve], it feels\n"

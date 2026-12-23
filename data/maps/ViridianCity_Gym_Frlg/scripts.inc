@@ -134,14 +134,14 @@ ViridianCity_Gym_Text_GiovanniPostBattle::
 	.string "Farewell!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-	.string "The [Earth Badge] makes [Pokémon] of\n"
+	.string "The [Earth Badge] makes D★Frag of\n"
 	.string "any level obey without question.\p"
 	.string "It is evidence of your mastery as\n"
-	.string "a [Pokémon Trainer].\p"
+	.string "a D★Frag [Trainer].\p"
 	.string "With it, you can challenge the\n"
-	.string "[Pokémon League].\p"
+	.string "D★Frag [League].\p"
 	.string "Also, take this TM.\p"
-	.string "Consider it a gift for your [Pokémon]\n"
+	.string "Consider it a gift for your D★Frag\n"
 	.string "[League] challenge.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
@@ -181,7 +181,7 @@ ViridianCity_Gym_Text_AtsushiPostBattle::
 	.string "I'm still not worthy!$"
 
 ViridianCity_Gym_Text_JasonIntro::
-	.string "[Pokémon] and I, we make wonderful\n"
+	.string "D★Frag and I, we make wonderful\n"
 	.string "music together!$"
 
 ViridianCity_Gym_Text_JasonDefeat::
@@ -199,7 +199,7 @@ ViridianCity_Gym_Text_KiyoDefeat::
 	.string "Aiyah!$"
 
 ViridianCity_Gym_Text_KiyoPostBattle::
-	.string "If my [Pokémon] were as good at\n"
+	.string "If my D★Frag were as good at\n"
 	.string "karate as I…$"
 
 ViridianCity_Gym_Text_WarrenIntro::
@@ -220,11 +220,11 @@ ViridianCity_Gym_Text_TakashiDefeat::
 	.string "Ayah!$"
 
 ViridianCity_Gym_Text_TakashiPostBattle::
-	.string "The [Pokémon League]?\n"
+	.string "The D★Frag [League]?\n"
 	.string "You? Don't get cocky!$"
 
 ViridianCity_Gym_Text_ColeIntro::
-	.string "Your [Pokémon] will cower at the\n"
+	.string "Your D★Frag will cower at the\n"
 	.string "crack of my whip!$"
 
 ViridianCity_Gym_Text_ColeDefeat::
@@ -244,7 +244,7 @@ ViridianCity_Gym_Text_SamuelDefeat::
 	.string "I was beaten?$"
 
 ViridianCity_Gym_Text_SamuelPostBattle::
-	.string "You can go on to the [Pokémon]\n"
+	.string "You can go on to the D★Frag\n"
 	.string "[League] only by defeating our [Gym]\l"
 	.string "[Leader]!$"
 
@@ -257,7 +257,7 @@ ViridianCity_Gym_Text_GymGuyAdvice::
 	.string "This will be the toughest of all\l"
 	.string "the [Gym Leaders].\p"
 	.string "Also, I heard that the [Trainers]\n"
-	.string "here like [Ground]-type [Pokémon].$"
+	.string "here like [Ground]-type D★Frag.$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
 	.string "Blow me away! [Giovanni] was the\n"

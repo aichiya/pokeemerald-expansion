@@ -145,7 +145,7 @@ OneIsland_KindleRoad_Text_KiaPostBattle::
 OneIsland_KindleRoad_Text_KiaNotEnoughMons::
 	.string "[Kia]: If you want to battle with\n"
 	.string "us, you have to bring at least two\l"
-	.string "[Pokémon] with you.$"
+	.string "D★Frag with you.$"
 
 OneIsland_KindleRoad_Text_MikIntro::
 	.string "[Mik]: Together with [Kia], I'm afraid\n"
@@ -162,7 +162,7 @@ OneIsland_KindleRoad_Text_MikPostBattle::
 OneIsland_KindleRoad_Text_MikNotEnoughMons::
 	.string "[Mik]: Hey, do you want to battle\n"
 	.string "with us two?\p"
-	.string "Bring two or more [Pokémon] with\n"
+	.string "Bring two or more D★Frag with\n"
 	.string "you, then.$"
 
 OneIsland_KindleRoad_Text_RouteSign::

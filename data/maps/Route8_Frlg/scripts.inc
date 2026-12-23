@@ -6,7 +6,7 @@ Route8_EventScript_UndergroundPathSign::
 	end
 
 Route8_Text_AidanIntro::
-	.string "You look good at [Pokémon], but how\n"
+	.string "You look good at D★Frag, but how\n"
 	.string "is your chemistry grade?$"
 
 Route8_Text_AidanDefeat::
@@ -46,11 +46,11 @@ Route8_Text_PaigeDefeat::
 	.string "Why??$"
 
 Route8_Text_PaigePostBattle::
-	.string "When [Pokémon] grow up, they get\n"
+	.string "When D★Frag grow up, they get\n"
 	.string "ugly! They shouldn't evolve.$"
 
 Route8_Text_LeslieIntro::
-	.string "School is fun, but so are [Pokémon].$"
+	.string "School is fun, but so are D★Frag.$"
 
 Route8_Text_LeslieDefeat::
 	.string "You made it clear to me that\n"
@@ -79,7 +79,7 @@ Route8_Text_MeganIntro::
 
 Route8_Text_MeganDefeat::
 	.string "Look what you did to my poor, cute\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 Route8_Text_MeganPostBattle::
 	.string "[Saffron]'s gatekeeper won't let us\n"
@@ -94,12 +94,12 @@ Route8_Text_RichDefeat::
 	.string "Missed the big chance!$"
 
 Route8_Text_RichPostBattle::
-	.string "Playing games and [Pokémon] are like\n"
+	.string "Playing games and D★Frag are like\n"
 	.string "eating peanuts! I just can't stop!$"
 
 Route8_Text_JuliaIntro::
 	.string "What's a cute, round, and fluffy\n"
-	.string "[Pokémon]?$"
+	.string "D★Frag?$"
 
 Route8_Text_JuliaDefeat::
 	.string "Stop!\p"
@@ -108,7 +108,7 @@ Route8_Text_JuliaDefeat::
 Route8_Text_JuliaPostBattle::
 	.string "I read that [Clefairy] evolves when\n"
 	.string "it's exposed to a [Moon Stone].\p"
-	.string "I read that in a [Pokémon Journal].\n"
+	.string "I read that in a D★Frag [Journal].\n"
 	.string "I wonder if it's true?$"
 
 Route8_Text_UndergroundPathSign::
@@ -124,12 +124,12 @@ Route8_Text_EliDefeat::
 	.string "We used our twin power…$"
 
 Route8_Text_EliPostBattle::
-	.string "[Eli]: I caught my [Pokémon] with\n"
+	.string "[Eli]: I caught my D★Frag with\n"
 	.string "[Anne]!$"
 
 Route8_Text_EliNotEnoughMons::
 	.string "[Eli]: We can't battle if you don't\n"
-	.string "have two [Pokémon].$"
+	.string "have two D★Frag.$"
 
 Route8_Text_AnneIntro::
 	.string "[Anne]: We'll shock you with our twin\n"
@@ -139,12 +139,12 @@ Route8_Text_AnneDefeat::
 	.string "[Anne]: Our twin power…$"
 
 Route8_Text_AnnePostBattle::
-	.string "[Anne]: I'm raising [Pokémon] with\n"
+	.string "[Anne]: I'm raising D★Frag with\n"
 	.string "[Eli].$"
 
 Route8_Text_AnneNotEnoughMons::
 	.string "[Anne]: Hi, hi! Let's battle!\n"
-	.string "But bring two [Pokémon].$"
+	.string "But bring two D★Frag.$"
 
 Route8_Text_RicardoIntro::
 	.string "My bike's acting up, man.$"

@@ -179,7 +179,7 @@ SSAnne_2F_Corridor_Text_RivalIntro::
 	.string "{PLAYER}!\p"
 	.string "Imagine seeing you here!\n"
 	.string "{PLAYER}, were you really invited?\p"
-	.string "So how's your [Pokédex] coming?\p"
+	.string "So how's your NCꕤPDA coming?\p"
 	.string "I already caught 40 kinds, pal.\n"
 	.string "Different kinds are everywhere.\p"
 	.string "Crawl around in grassy areas, and\n"
@@ -188,7 +188,7 @@ SSAnne_2F_Corridor_Text_RivalIntro::
 SSAnne_2F_Corridor_Text_RivalDefeat::
 	.string "Humph!\p"
 	.string "At least you're raising your\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"
 
 SSAnne_2F_Corridor_Text_RivalVictory::
 	.string "{PLAYER}..！\n"

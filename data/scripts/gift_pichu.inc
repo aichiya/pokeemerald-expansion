@@ -61,15 +61,15 @@ SurfPichu_Slot5:
 sText_MysteryGiftEgg:
 	.string "Thank you for using the [Mystery]\n"
 	.string "[Gift] System.\p"
-	.string "From the [Pokémon Center] we\n"
-	.string "have a gift--a [Pokémon Egg]!\p"
+	.string "From the D★Frag [Center] we\n"
+	.string "have a gift--a D★Frag [Egg]!\p"
 	.string "Please raise it with love and\n"
 	.string "kindness.$"
 
 sText_FullParty:
 	.string "Oh, your party appears to be full.\p"
 	.string "Please come see me after storing\n"
-	.string "a [Pokémon] on a PC.$"
+	.string "a D★Frag on a PC.$"
 
 EventScript_InitiateGacha::
 	lock

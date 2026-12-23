@@ -37,7 +37,7 @@ MauvilleCity_Mart_EventScript_Man::
 
 MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
 	.string "There are items that temporarily\n"
-	.string "elevate the stats of [Pokémon].\p"
+	.string "elevate the stats of D★Frag.\p"
 	.string "The ones I know you use in battle\n"
 	.string "are [X Attack] and [X Defense]…\p"
 	.string "I do believe that there are others\n"

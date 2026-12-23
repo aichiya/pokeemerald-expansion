@@ -38,7 +38,7 @@ FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
 	.string "If anything were to happen on\n"
 	.string "the island where I was born…\p"
 	.string "I wouldn't know about it if I were\n"
-	.string "in the [Pokémon League].\p"
+	.string "in the D★Frag [League].\p"
 	.string "I wonder if that would make me\n"
 	.string "irresponsible to my home…$"
 
@@ -49,7 +49,7 @@ FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
 	.string "That means there isn't any reason\n"
 	.string "for me to be here all the time.\p"
 	.string "Thank you…\p"
-	.string "I'll return to the [Pokémon League]\n"
+	.string "I'll return to the D★Frag [League]\n"
 	.string "in a short while.$"
 
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
@@ -59,4 +59,4 @@ FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
 	.string "That's all I can do.$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
-	.string "Stuffed [Pokémon] dolls galore!$"
+	.string "Stuffed D★Frag dolls galore!$"

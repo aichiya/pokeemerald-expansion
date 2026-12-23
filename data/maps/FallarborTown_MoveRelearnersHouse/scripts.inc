@@ -59,10 +59,10 @@ FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale::
 
 FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor:
 	.string "I'm the [Move Tutor].\p"
-	.string "I know all the moves that [Pokémon]\n"
+	.string "I know all the moves that D★Frag\n"
 	.string "learn--every one of them--and I can\l"
-	.string "teach [Pokémon] those moves.\p"
-	.string "I can teach a move to a [Pokémon]\n"
+	.string "teach D★Frag those moves.\p"
+	.string "I can teach a move to a D★Frag\n"
 	.string "of yours if you'd like.\p"
 	.string "I'll do it for a [Heart Scale].\n"
 	.string "I'm collecting those now.$"
@@ -74,7 +74,7 @@ FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove:
 	.string "a move?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon:
-	.string "Which [Pokémon] needs tutoring?$"
+	.string "Which D★Frag needs tutoring?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove:
 	.string "Which move should I teach?$"
@@ -82,14 +82,14 @@ FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove:
 FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon:
 	.string "Sorry…\p"
 	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that [Pokémon].$"
+	.string "I can teach that D★Frag.$"
 
 FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale:
 	.string "{PLAYER} handed over one [Heart Scale]\n"
 	.string "in exchange.$"
 
 FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
-	.string "If your [Pokémon] need to learn a move,\n"
+	.string "If your D★Frag need to learn a move,\n"
 	.string "come back with a [Heart Scale].$"
 
 FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:

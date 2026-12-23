@@ -7,11 +7,11 @@ SSAnne_B1F_Room2_EventScript_Huey::
 	end
 
 SSAnne_B1F_Room2_Text_HueyIntro::
-	.string "Even us sailors have [Pokémon], too!$"
+	.string "Even us sailors have D★Frag, too!$"
 
 SSAnne_B1F_Room2_Text_HueyDefeat::
 	.string "Okay, you're not bad.$"
 
 SSAnne_B1F_Room2_Text_HueyPostBattle::
-	.string "We caught all our [Pokémon] while\n"
+	.string "We caught all our D★Frag while\n"
 	.string "we were out at sea.$"

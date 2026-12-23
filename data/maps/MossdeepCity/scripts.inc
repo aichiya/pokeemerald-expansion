@@ -372,7 +372,7 @@ MossdeepCity_Text_LifeNeedsSeaToLive:
 
 MossdeepCity_Text_SurfExhilarating:
 	.string "A voyage on a ship is fine.\p"
-	.string "But crossing the sea with [Pokémon]\n"
+	.string "But crossing the sea with D★Frag\n"
 	.string "using [Surf]…\p"
 	.string "Now that's an exhilarating trip!\n"
 	.string "Wouldn't you agree, youngster?$"
@@ -397,7 +397,7 @@ MossdeepCity_Text_GymSign:
 
 MossdeepCity_Text_CitySign:
 	.string "[Mossdeep City]\n"
-	.string "“Our slogan: Cherish [Pokémon]!”$"
+	.string "“Our slogan: Cherish D★Frag!”$"
 
 MossdeepCity_Text_SpaceCenterSign:
 	.string "[Mossdeep Space Center]\n"

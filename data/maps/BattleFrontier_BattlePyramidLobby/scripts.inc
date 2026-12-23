@@ -545,8 +545,8 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
 	.string "the [Pyramid] and try to reach the top.\p"
 	.string "In the [Pyramid] are seven floors of\n"
 	.string "mazes, all of them filled with not only\l"
-	.string "skilled [Trainers] but also wild [Pokémon].\p"
-	.string "You must enter with three [Pokémon],\n"
+	.string "skilled [Trainers] but also wild D★Frag.\p"
+	.string "You must enter with three D★Frag,\n"
 	.string "none of them holding an item.\p"
 	.string "On your ascent, you will be provided\n"
 	.string "with a [Battle Bag] for items.\p"
@@ -565,24 +565,24 @@ BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode:
 
 BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
 	.string "Very good. Now, please select the three\n"
-	.string "[Pokémon] you wish to accompany you.$"
+	.string "D★Frag you wish to accompany you.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "A slight problem, adventurer!\p"
 	.string "You seem to not have the three\n"
-	.string "[Pokémon] qualified for the challenge.\p"
+	.string "D★Frag qualified for the challenge.\p"
 	.string "Please also remember to take all\n"
-	.string "items from your [Pokémon].\p"
+	.string "items from your D★Frag.\p"
 	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "A slight problem, adventurer!\p"
 	.string "You seem to not have the three\n"
-	.string "[Pokémon] qualified for the challenge.\p"
-	.string "The three [Pokémon] must be different\n"
+	.string "D★Frag qualified for the challenge.\p"
+	.string "The three D★Frag must be different\n"
 	.string "and each no higher than Level 50.\p"
 	.string "Please also remember to take all\n"
-	.string "items from your [Pokémon].\p"
+	.string "items from your D★Frag.\p"
 	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd:
@@ -637,33 +637,33 @@ BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid:
 
 BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake:
 	.string "Ah, a slight problem.\p"
-	.string "At least one [Pokémon] is holding\n"
+	.string "At least one D★Frag is holding\n"
 	.string "an item.\p"
 	.string "I'm sorry to say, items obtained in\n"
 	.string "the [Pyramid] cannot be taken away.$"
 
 BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag:
-	.string "All items held by your [Pokémon] will be\n"
+	.string "All items held by your D★Frag will be\n"
 	.string "moved to your [Battle Bag], {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep:
 	.string "The [Battle Bag] cannot hold all your\n"
 	.string "items, I'm sorry to say.\p"
 	.string "Please pick the items you'll keep in the\n"
-	.string "[Battle Bag], and with your [Pokémon].$"
+	.string "[Battle Bag], and with your D★Frag.$"
 
 BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem:
-	.string "At least one [Pokémon] is still\n"
+	.string "At least one D★Frag is still\n"
 	.string "holding an item.$"
 
 BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep:
 	.string "Please pick the items you'll keep in the\n"
-	.string "[Battle Bag], and with your [Pokémon].$"
+	.string "[Battle Bag], and with your D★Frag.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
 	.string "{PLAYER} returned everything that\n"
-	.string "the [Pokémon] held.$"
+	.string "the D★Frag held.$"
 
 BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept:
 	.string "The [Battle Bag] you used will be kept\n"
@@ -722,100 +722,100 @@ BattleFrontier_BattlePyramidLobby_Text_Aah:
 
 BattleFrontier_BattlePyramidLobby_Text_HintParalysis:
 	.string "I see a shower of sparks…\p"
-	.string "…And in it, I see your [Pokémon]\n"
+	.string "…And in it, I see your D★Frag\n"
 	.string "struggling with paralysis…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPoison:
 	.string "I see poison…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from the effects of poison…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBurn:
 	.string "I see bright red flames…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from burns…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPPWaste:
 	.string "I sense the tremendous pressure of\n"
 	.string "unrequited anger…\p"
 	.string "It is a curse…\p"
-	.string "…And, I see your [Pokémon] drained of\n"
+	.string "…And, I see your D★Frag drained of\n"
 	.string "Power Points and having no recourse\l"
 	.string "but to use [Struggle]…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintLevitate:
-	.string "I see [Pokémon] loftily airborne…\p"
-	.string "…And, I see your [Pokémon] frustrated\n"
+	.string "I see D★Frag loftily airborne…\p"
+	.string "…And, I see your D★Frag frustrated\n"
 	.string "by powerless [Ground]-type moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility:
 	.string "I sense terrific energy rising from\n"
 	.string "the ground below…\p"
-	.string "…And, I see your [Pokémon] unable to\n"
+	.string "…And, I see your D★Frag unable to\n"
 	.string "escape the power's clutches…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintIce:
-	.string "I see [Ice]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] fighting\n"
+	.string "I see [Ice]-type D★Frag…\p"
+	.string "…And, I see your D★Frag fighting\n"
 	.string "the freezing effects of ice…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintExplosion:
 	.string "I see a flurry of moves that imperil\n"
 	.string "the user…\p"
-	.string "…And, I see your [Pokémon] falling\n"
+	.string "…And, I see your D★Frag falling\n"
 	.string "to them…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPsychic:
-	.string "I see [Psychic]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] in torment\n"
+	.string "I see [Psychic]-type D★Frag…\p"
+	.string "…And, I see your D★Frag in torment\n"
 	.string "from [Psychic] moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintRock:
-	.string "I see [Rock]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Rock]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from [Rock] moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFighting:
-	.string "I see [Fighting]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] pummeled\n"
+	.string "I see [Fighting]-type D★Frag…\p"
+	.string "…And, I see your D★Frag pummeled\n"
 	.string "by [Fighting] moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWeather:
 	.string "[Rain Dance]… [Sunny Day]…\n"
 	.string "[Sandstorm]… [Hail]…\p"
-	.string "I see [Pokémon] that become stronger\n"
+	.string "I see D★Frag that become stronger\n"
 	.string "with the weather…\p"
-	.string "…And, I see your [Pokémon] confounded\n"
+	.string "…And, I see your D★Frag confounded\n"
 	.string "by different types of moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBug:
-	.string "I see [Bug]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Bug]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from different kinds of attacks…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintDark:
-	.string "I see [Dark]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Dark]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from [Dark]-type moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWater:
-	.string "I see [Water]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Water]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from [Water]-type moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintGhost:
-	.string "I see [Ghost]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Ghost]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from [Ghost]-type moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintSteel:
-	.string "I see [Steel]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Steel]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from enormously powerful moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon:
-	.string "I see flying [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see flying D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from enormously powerful moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve:
@@ -823,12 +823,12 @@ BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve:
 	.string "the power of stones…\p"
 	.string "I also sense fire, water,\n"
 	.string "and electricity…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from those three powers…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintNormal:
-	.string "I see [Normal]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
+	.string "I see [Normal]-type D★Frag…\p"
+	.string "…And, I see your D★Frag suffering\n"
 	.string "from enormously powerful moves…$"
 
 BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot:
@@ -870,10 +870,10 @@ BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading:
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules:
 	.string "When the [Pyramid] is conquered,\n"
-	.string "the wild [Pokémon] that appear in it\l"
+	.string "the wild D★Frag that appear in it\l"
 	.string "are replaced by different kinds.\p"
 	.string "Explore, observe, and learn what kinds\n"
-	.string "of wild [Pokémon] you may encounter.$"
+	.string "of wild D★Frag you may encounter.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules:
 	.string "[Trainers] are lying in wait for you\n"
@@ -889,7 +889,7 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules:
 	.string "The mazes are poorly lit.\n"
 	.string "You must advance with caution.\p"
 	.string "The light grows brighter whenever you\n"
-	.string "defeat a wild [Pokémon] or a [Trainer].$"
+	.string "defeat a wild D★Frag or a [Trainer].$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules:
 	.string "The [Battle Bag] serves as your [Bag]\n"

@@ -50,5 +50,5 @@ FortreeCity_Mart_Text_StockUpOnItems:
 	.string "Better to be safe than sorry!$"
 
 FortreeCity_Mart_Text_RareCandyMakesMonGrow:
-	.string "A [Rare Candy] makes a [Pokémon] grow\n"
+	.string "A [Rare Candy] makes a D★Frag grow\n"
 	.string "immediately by one level.$"

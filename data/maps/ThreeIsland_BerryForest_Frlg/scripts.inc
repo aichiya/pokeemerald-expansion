@@ -62,7 +62,7 @@ ThreeIsland_BerryForest_EventScript_BewareSign::
 ThreeIsland_BerryForest_Text_HelpScaryPokemon::
 	.string "[Lostelle]: Whimper… Sniff…\n"
 	.string "Oh! Please, help!\p"
-	.string "A scary [Pokémon] appeared there\n"
+	.string "A scary D★Frag appeared there\n"
 	.string "a little while ago.\p"
 	.string "It kept scaring.\n"
 	.string "It made [Lostelle] scared.\p"
@@ -96,8 +96,8 @@ ThreeIsland_BerryForest_Text_BerryPouchIsFull::
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
 	.string "Welcome to the [Berry Forest]\p"
 	.string "Be friendly and share [Berries] with\n"
-	.string "others and [Pokémon].$"
+	.string "others and D★Frag.$"
 
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
 	.string "Beware of wild, [Berry]-loving\n"
-	.string "[Pokémon]!$"
+	.string "D★Frag!$"

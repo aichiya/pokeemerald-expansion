@@ -5,14 +5,14 @@ gFameCheckerFlavorText_ProfOak0:: @ 0x81AD106
 gFameCheckerFlavorText_ProfOak1:: @ 0x81AD145
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}To make a complete guide on all\n"
-	.string "the [Pokémon] in the world…\p"
+	.string "the D★Frag in the world…\p"
 	.string "That was my dream!$"
 
 gFameCheckerFlavorText_ProfOak2:: @ 0x81AD1BB
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Prof. Oak] may not look like much,\n"
-	.string "but he's the authority on [Pokémon].\p"
-	.string "Many [Pokémon Trainers] hold him in\n"
+	.string "but he's the authority on D★Frag.\p"
+	.string "Many D★Frag [Trainers] hold him in\n"
 	.string "high regard.$"
 
 gFameCheckerFlavorText_ProfOak3:: @ 0x81AD258
@@ -38,19 +38,19 @@ gFameCheckerFlavorText_ProfOak5:: @ 0x81AD377
 
 gFameCheckerFlavorText_Daisy0:: @ 0x81AD40C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}If you show [Daisy] your [Pokémon],\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}If you show [Daisy] your D★Frag,\n"
 	.string "she can tell how much it likes you.\p"
 	.string "Occasionally, she will even groom\n"
-	.string "a [Pokémon] for you.$"
+	.string "a D★Frag for you.$"
 
 gFameCheckerFlavorText_Daisy1:: @ 0x81AD4AE
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}But the person who is most liked by\n"
-	.string "[Pokémon] is [Daisy], I think.$"
+	.string "D★Frag is [Daisy], I think.$"
 
 gFameCheckerFlavorText_Daisy2:: @ 0x81AD516
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}She was gently grooming [Pokémon]…\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}She was gently grooming D★Frag…\n"
 	.string "She was a little angel.\p"
 	.string "That little girl's name…\n"
 	.string "I think it was [Daisy].$"
@@ -69,7 +69,7 @@ gFameCheckerFlavorText_Daisy4:: @ 0x81AD608
 
 gFameCheckerFlavorText_Daisy5:: @ 0x81AD69F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The Spring [Pokémon Contest]'s\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The Spring D★Frag [Contest]'s\n"
 	.string "Grand Champion is [Daisy Oak] of\l"
 	.string "[Pallet Town]!$"
 
@@ -77,20 +77,20 @@ gFameCheckerFlavorText_Brock0:: @ 0x81AD705
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Pewter City Pokémon Gym]\n"
 	.string "[Leader]: [Brock]\l"
-	.string "The Rock-Solid [Pokémon Trainer]!$"
+	.string "The Rock-Solid D★Frag [Trainer]!$"
 
 gFameCheckerFlavorText_Brock1:: @ 0x81AD771
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My rock-hard willpower is evident\n"
-	.string "in even my [Pokémon].\p"
-	.string "My [Pokémon] are all rock hard and\n"
+	.string "in even my D★Frag.\p"
+	.string "My D★Frag are all rock hard and\n"
 	.string "have true-grit determination.\p"
-	.string "That's right - my [Pokémon] are all\n"
+	.string "That's right - my D★Frag are all\n"
 	.string "the [Rock] type!$"
 
 gFameCheckerFlavorText_Brock2:: @ 0x81AD840
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There aren't many serious [Pokémon]\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}There aren't many serious D★Frag\n"
 	.string "[Trainers] here.\p"
 	.string "They're all like [Bug Catchers],\n"
 	.string "you know, just hobbyists.\p"
@@ -123,9 +123,9 @@ gFameCheckerFlavorText_Misty0:: @ 0x81ADA91
 	.string "The Tomboyish Mermaid!$"
 
 gFameCheckerFlavorText_Misty1:: @ 0x81ADAF6
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My policy is an all-out offensive\n"
-	.string "with [Water]-type [Pokémon]!$"
+	.string "with [Water]-type D★Frag!$"
 
 gFameCheckerFlavorText_Misty2:: @ 0x81ADB5A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
@@ -135,7 +135,7 @@ gFameCheckerFlavorText_Misty2:: @ 0x81ADB5A
 
 gFameCheckerFlavorText_Misty3:: @ 0x81ADBD9
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Strong [Trainers] and [Water Pokémon]\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Strong [Trainers] and [Water] D★Frag\n"
 	.string "are common sights in these parts.\p"
 	.string "They say that [Misty] of the\n"
 	.string "[Cerulean Gym] trains here.$"
@@ -158,8 +158,8 @@ gFameCheckerFlavorText_LtSurge0:: @ 0x81ADD3C
 	.string "The Lightning American!$"
 
 gFameCheckerFlavorText_LtSurge1:: @ 0x81ADDA7
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I tell you, kid, electric [Pokémon]\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I tell you, kid, electric D★Frag\n"
 	.string "saved me during the war!$"
 
 gFameCheckerFlavorText_LtSurge2:: @ 0x81ADE0B
@@ -184,7 +184,7 @@ gFameCheckerFlavorText_LtSurge5:: @ 0x81ADF6A
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Lt. Surge] is rumored to have been\n"
 	.string "a pilot while home in America.\p"
 	.string "He used the electricity generated\n"
-	.string "by [Pokémon] to power his plane.$"
+	.string "by D★Frag to power his plane.$"
 
 gFameCheckerFlavorText_Erika0:: @ 0x81AE009
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
@@ -193,10 +193,10 @@ gFameCheckerFlavorText_Erika0:: @ 0x81AE009
 	.string "The Nature-Loving Princess!$"
 
 gFameCheckerFlavorText_Erika1:: @ 0x81AE072
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am a student of the art of\n"
 	.string "flower arranging.\p"
-	.string "My [Pokémon] are solely of the\n"
+	.string "My D★Frag are solely of the\n"
 	.string "[Grass] type.$"
 
 gFameCheckerFlavorText_Erika2:: @ 0x81AE0F3
@@ -206,14 +206,14 @@ gFameCheckerFlavorText_Erika2:: @ 0x81AE0F3
 
 gFameCheckerFlavorText_Erika3:: @ 0x81AE15B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}We only use [Grass]-type [Pokémon] at\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}We only use [Grass]-type D★Frag at\n"
 	.string "our [Gym].\p"
 	.string "Why? We also use them for making\n"
 	.string "flower arrangements!$"
 
 gFameCheckerFlavorText_Erika4:: @ 0x81AE1E5
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I would never collect [Pokémon] if\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I would never collect D★Frag if\n"
 	.string "they were unattractive.$"
 
 gFameCheckerFlavorText_Erika5:: @ 0x81AE247
@@ -229,9 +229,9 @@ gFameCheckerFlavorText_Koga0:: @ 0x81AE2B6
 	.string "The Poisonous Ninja Master$"
 
 gFameCheckerFlavorText_Koga1:: @ 0x81AE31D
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Despair to the creeping horror of\n"
-	.string "[Poison]-type [Pokémon]!$"
+	.string "[Poison]-type D★Frag!$"
 
 gFameCheckerFlavorText_Koga2:: @ 0x81AE37D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
@@ -243,7 +243,7 @@ gFameCheckerFlavorText_Koga3:: @ 0x81AE407
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My father is the [Gym Leader] of\n"
 	.string "this town.\p"
-	.string "I'm training to use [Poison Pokémon]\n"
+	.string "I'm training to use [Poison] D★Frag\n"
 	.string "as well as my father.$"
 
 gFameCheckerFlavorText_Koga4:: @ 0x81AE48D
@@ -251,7 +251,7 @@ gFameCheckerFlavorText_Koga4:: @ 0x81AE48D
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Koga] is said to have a thorough\n"
 	.string "knowledge of medicine.\p"
 	.string "He even concocts medicine to nurse\n"
-	.string "his [Pokémon] to health.$"
+	.string "his D★Frag to health.$"
 
 gFameCheckerFlavorText_Koga5:: @ 0x81AE51B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
@@ -266,13 +266,13 @@ gFameCheckerFlavorText_Sabrina0:: @ 0x81AE5E8
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Saffron City Pokémon Gym]\n"
 	.string "[Leader]: [Sabrina]\l"
-	.string "The Master of [Psychic Pokémon]!$"
+	.string "The Master of [Psychic] D★Frag!$"
 
 gFameCheckerFlavorText_Sabrina1:: @ 0x81AE656
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You know about a girl [Gym Leader]\n"
 	.string "in [Saffron City]?\p"
-	.string "She uses [Psychic]-type [Pokémon],\n"
+	.string "She uses [Psychic]-type D★Frag,\n"
 	.string "right?$"
 
 gFameCheckerFlavorText_Sabrina2:: @ 0x81AE6D7
@@ -290,7 +290,7 @@ gFameCheckerFlavorText_Sabrina3:: @ 0x81AE762
 gFameCheckerFlavorText_Sabrina4:: @ 0x81AE7CB
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}People say that [Sabrina] can\n"
-	.string "communicate with her [Pokémon]\l"
+	.string "communicate with her D★Frag\l"
 	.string "during battle without speaking.$"
 
 gFameCheckerFlavorText_Sabrina5:: @ 0x81AE841
@@ -305,17 +305,17 @@ gFameCheckerFlavorText_Blaine0:: @ 0x81AE89E
 	.string "The Hotheaded Quiz Master!$"
 
 gFameCheckerFlavorText_Blaine1:: @ 0x81AE90A
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fiery [Pokémon] are all rough\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fiery D★Frag are all rough\n"
 	.string "and ready with intense heat!\p"
 	.string "They incinerate all challengers!$"
 
 gFameCheckerFlavorText_Blaine2:: @ 0x81AE990
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Our [Leader], [Blaine], became lost\n"
 	.string "in the mountains but good.\p"
 	.string "Night fell when a fiery bird\n"
-	.string "[Pokémon] appeared.\p"
+	.string "D★Frag appeared.\p"
 	.string "Its light allowed [Blaine] to find\n"
 	.string "his way down safely.$"
 
@@ -344,9 +344,9 @@ gFameCheckerFlavorText_Lorelei0:: @ 0x81AEBDF
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am [Lorelei] of the [Elite Four].$"
 
 gFameCheckerFlavorText_Lorelei1:: @ 0x81AEC28
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}No one can best me when it comes\n"
-	.string "to icy [Pokémon].$"
+	.string "to icy D★Frag.$"
 
 gFameCheckerFlavorText_Lorelei2:: @ 0x81AEC82
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Where was this person born?\p"
@@ -369,12 +369,12 @@ gFameCheckerFlavorText_Lorelei4:: @ 0x81AEDAA
 	.string "[Four Island], her collection grows!$"
 
 gFameCheckerFlavorText_Lorelei5:: @ 0x81AEE51
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The [Lapras] she has, I imagine it\n"
 	.string "to be the one she met as a child.\p"
 	.string "I believe it was in [Icefall Cave]\n"
 	.string "that she caught it.\p"
-	.string "Perhaps that [Pokémon] has been with\n"
+	.string "Perhaps that D★Frag has been with\n"
 	.string "her ever since.$"
 
 gFameCheckerFlavorText_Bruno0:: @ 0x81AEF25
@@ -382,9 +382,9 @@ gFameCheckerFlavorText_Bruno0:: @ 0x81AEF25
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am [Bruno] of the [Elite Four]!$"
 
 gFameCheckerFlavorText_Bruno1:: @ 0x81AEF6C
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I've lived and trained with my\n"
-	.string "fighting [Pokémon]!$"
+	.string "fighting D★Frag!$"
 
 gFameCheckerFlavorText_Bruno2:: @ 0x81AEFC6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
@@ -397,7 +397,7 @@ gFameCheckerFlavorText_Bruno3:: @ 0x81AF04C
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Bruno], who's a senior ahead of me,\n"
 	.string "visits the [Spa] on occasion.\p"
 	.string "He comes to rehab injuries, both\n"
-	.string "his own and his [Pokémon]'s.$"
+	.string "his own and his D★Frag's.$"
 
 gFameCheckerFlavorText_Bruno4:: @ 0x81AF0F0
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
@@ -418,8 +418,8 @@ gFameCheckerFlavorText_Agatha0:: @ 0x81AF200
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I am [Agatha] of the [Elite Four].$"
 
 gFameCheckerFlavorText_Agatha1:: @ 0x81AF248
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Agatha]'s [Ghost]-type [Pokémon] are\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Agatha]'s [Ghost]-type D★Frag are\n"
 	.string "horrifically terrifying in toughness.$"
 
 gFameCheckerFlavorText_Agatha2:: @ 0x81AF2B7
@@ -457,9 +457,9 @@ gFameCheckerFlavorText_Lance0:: @ 0x81AF4FD
 	.string "[Trainer].$"
 
 gFameCheckerFlavorText_Lance1:: @ 0x81AF567
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}You know that dragons are\n"
-	.string "mythical [Pokémon].\p"
+	.string "mythical D★Frag.\p"
 	.string "They're hard to catch and raise,\n"
 	.string "but their powers are superior.\p"
 	.string "They're virtually indestructible.\n"
@@ -495,12 +495,12 @@ gFameCheckerFlavorText_Bill0:: @ 0x81AF83E
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}After all, [Bill]'s world-famous as a\n"
 	.string "[Pokémaniac].\p"
-	.string "He invented the [Pokémon] Storage\n"
+	.string "He invented the D★Frag Storage\n"
 	.string "System on PC, too.$"
 
 gFameCheckerFlavorText_Bill1:: @ 0x81AF8CA
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Bill] has lots of [Pokémon]!\n"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Bill] has lots of D★Frag!\n"
 	.string "He collects rare ones, too!$"
 
 gFameCheckerFlavorText_Bill2:: @ 0x81AF929
@@ -510,7 +510,7 @@ gFameCheckerFlavorText_Bill2:: @ 0x81AF929
 	.string "even as a child!$"
 
 gFameCheckerFlavorText_Bill3:: @ 0x81AF998
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Bill] is a [Pokémaniac], so he loves\n"
 	.string "every kind.\p"
 	.string "Apparently, the first one he caught\n"
@@ -532,20 +532,20 @@ gFameCheckerFlavorText_MrFuji0:: @ 0x81AFB0C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}He's really kind.\p"
 	.string "He looks after abandoned and\n"
-	.string "orphaned [Pokémon].$"
+	.string "orphaned D★Frag.$"
 
 gFameCheckerFlavorText_MrFuji1:: @ 0x81AFB76
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}This old guy marched right up to\n"
 	.string "our [Hideout].\p"
 	.string "Then, he starts ranting about how\n"
-	.string "[Team Rocket]'s abusing [Pokémon].\p"
+	.string "[Team Rocket]'s abusing D★Frag.\p"
 	.string "So, we're just talking it over as\n"
 	.string "adults.$"
 
 gFameCheckerFlavorText_MrFuji2:: @ 0x81AFC38
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Pokémon Fan Magazine]\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}D★Frag [Fan Magazine]\n"
 	.string "Monthly Grand Prize Drawing!\p"
 	.string "The application form is…\p"
 	.string "Gone! It's been clipped out.\n"
@@ -572,24 +572,24 @@ gFameCheckerFlavorText_MrFuji5:: @ 0x81AFDC4
 
 gFameCheckerFlavorText_Giovanni0:: @ 0x81AFE68
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What does this person do?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Team Rocket] captures [Pokémon] from\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Team Rocket] captures D★Frag from\n"
 	.string "around the world.\p"
 	.string "They're important tools for keeping\n"
 	.string "our criminal enterprise going.\p"
 	.string "I am the leader, [Giovanni]!$"
 
 gFameCheckerFlavorText_Giovanni1:: @ 0x81AFF23
-	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of [Pokémon]?\p"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of D★Frag?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Those thugs that took over our\n"
 	.string "building…\p"
 	.string "Their [Boss] said he was looking for\n"
-	.string "strong [Pokémon].$"
+	.string "strong D★Frag.$"
 
 gFameCheckerFlavorText_Giovanni2:: @ 0x81AFFA8
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}[Team Rocket]'s [Boss] is terribly\n"
 	.string "cruel!\p"
-	.string "To him, [Pokémon] are just tools to\n"
+	.string "To him, D★Frag are just tools to\n"
 	.string "be used.$"
 
 gFameCheckerFlavorText_Giovanni3:: @ 0x81B0022
@@ -617,11 +617,11 @@ gFameCheckerPersonName_ProfOak:: @ 0x81B0188
 gFameCheckerPersonQuote_ProfOak:: @ 0x81B0198
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: [Prof. Oak]\n"
 	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Why do [Pokémon] compete and battle\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Why do D★Frag compete and battle\n"
 	.string "so hard for you?\p"
 	.string "They do so because they can see\n"
 	.string "the love and trust you have\l"
-	.string "towards [Pokémon].\p"
+	.string "towards D★Frag.\p"
 	.string "Never forget that.$"
 
 gFameCheckerPersonName_Daisy:: @ 0x81B0251
@@ -702,7 +702,7 @@ gFameCheckerPersonQuote_Sabrina:: @ 0x81B0675
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: [Sabrina]\n"
 	.string "To: {PLAYER}\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The love you have towards your\n"
-	.string "[Pokémon]…\p"
+	.string "D★Frag…\p"
 	.string "It was a power that was never\n"
 	.string "bested by my psychic power.$"
 
@@ -712,10 +712,10 @@ gFameCheckerPersonName_Blaine:: @ 0x81B06FB
 gFameCheckerPersonQuote_Blaine:: @ 0x81B0708
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: [Blaine]\n"
 	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fire [Pokémon]!\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}My fire D★Frag!\n"
 	.string "They'll become even more powerful!\p"
 	.string "And now, a quiz. How many kinds of\n"
-	.string "[Fire]-type [Pokémon] are there?$"
+	.string "[Fire]-type D★Frag are there?$"
 
 gFameCheckerPersonName_Lorelei:: @ 0x81B079F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}[Lorelei]$"
@@ -735,7 +735,7 @@ gFameCheckerPersonName_Bruno:: @ 0x81B0845
 gFameCheckerPersonQuote_Bruno:: @ 0x81B0851
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: [Bruno]\n"
 	.string "To: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The super power of your [Pokémon]\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The super power of your D★Frag\n"
 	.string "and you I've experienced myself.\p"
 	.string "Next time, maybe I should show you\n"
 	.string "how to train yourself.$"
@@ -759,7 +759,7 @@ gFameCheckerPersonQuote_Lance:: @ 0x81B098B
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}I'm considering going back to my\n"
 	.string "hometown.\p"
 	.string "I want to retrain my [Dragon]-type\n"
-	.string "[Pokémon] and strengthen them.\p"
+	.string "D★Frag and strengthen them.\p"
 	.string "I'd like to invite you to my\n"
 	.string "hometown one day.$"
 
@@ -772,7 +772,7 @@ gFameCheckerPersonQuote_Bill:: @ 0x81B0A50
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hey, there! [Celio] had nothing but\n"
 	.string "praise for you.\p"
 	.string "Hearing that makes me happy.\p"
-	.string "When you catch some rare [Pokémon],\n"
+	.string "When you catch some rare D★Frag,\n"
 	.string "come show me, okay? Promise!$"
 
 gFameCheckerPersonName_MrFuji:: @ 0x81B0AFF
@@ -782,9 +782,9 @@ gFameCheckerPersonQuote_MrFuji:: @ 0x81B0B0E
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}From: [Mr. Fuji]\n"
 	.string "To: {PLAYER}\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Instead of hoping for the happiness\n"
-	.string "of just your [Pokémon]…\p"
+	.string "of just your D★Frag…\p"
 	.string "…Can I get you to wish for the\n"
-	.string "happiness of all [Pokémon]?$"
+	.string "happiness of all D★Frag?$"
 
 gFameCheckerPersonName_Giovanni:: @ 0x81B0BA6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}[Giovanni]$"
@@ -810,7 +810,7 @@ gFameCheckerFlavorTextOriginLocation_ProfOak3::
 	.string "[Viridian City]$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak4::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak5::
 	.string "[Research Lab]$"
@@ -960,10 +960,10 @@ gFameCheckerFlavorTextOriginLocation_Blaine5::
 	.string "[Resort Gorgeous]$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei0::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei1::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei2::
 	.string "[Four Island]$"
@@ -978,10 +978,10 @@ gFameCheckerFlavorTextOriginLocation_Lorelei5::
 	.string "[Four Island]$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno0::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno1::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno2::
 	.string "[Saffron City]$"
@@ -996,7 +996,7 @@ gFameCheckerFlavorTextOriginLocation_Bruno5::
 	.string "[Sevault Canyon]$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha0::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha1::
 	.string "[Indigo Plateau]$"
@@ -1008,16 +1008,16 @@ gFameCheckerFlavorTextOriginLocation_Agatha3::
 	.string "[Seven Island]$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha4::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha5::
 	.string "[Six Island]$"
 
 gFameCheckerFlavorTextOriginLocation_Lance0::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Lance1::
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"
 
 gFameCheckerFlavorTextOriginLocation_Lance2::
 	.string "[Saffron City]$"
@@ -1053,7 +1053,7 @@ gFameCheckerFlavorTextOriginLocation_MrFuji0::
 	.string "[Lavender Town]$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji1::
-	.string "[Pokémon Tower]$"
+	.string "D★Frag [Tower]$"
 
 gFameCheckerFlavorTextOriginLocation_MrFuji2::
 	.string "[Lavender Town]$"
@@ -1095,7 +1095,7 @@ gFameCheckerFlavorTextOriginObjectName_ProfOak2::
 	.string "[Aide]$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak3::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_ProfOak4::
 	.string "[Agatha]$"
@@ -1113,13 +1113,13 @@ gFameCheckerFlavorTextOriginObjectName_Daisy2::
 	.string "[Man]$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy3::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy4::
 	.string "[Old Lady]$"
 
 gFameCheckerFlavorTextOriginObjectName_Daisy5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock0::
 	.string "[Sign]$"
@@ -1137,7 +1137,7 @@ gFameCheckerFlavorTextOriginObjectName_Brock4::
 	.string "[Man]$"
 
 gFameCheckerFlavorTextOriginObjectName_Brock5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty0::
 	.string "[Sign]$"
@@ -1155,7 +1155,7 @@ gFameCheckerFlavorTextOriginObjectName_Misty4::
 	.string "[Dame]$"
 
 gFameCheckerFlavorTextOriginObjectName_Misty5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge0::
 	.string "[Sign]$"
@@ -1173,7 +1173,7 @@ gFameCheckerFlavorTextOriginObjectName_LtSurge4::
 	.string "[Dwayne]$"
 
 gFameCheckerFlavorTextOriginObjectName_LtSurge5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika0::
 	.string "[Sign]$"
@@ -1191,7 +1191,7 @@ gFameCheckerFlavorTextOriginObjectName_Erika4::
 	.string "[Erika]$"
 
 gFameCheckerFlavorTextOriginObjectName_Erika5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga0::
 	.string "[Sign]$"
@@ -1206,7 +1206,7 @@ gFameCheckerFlavorTextOriginObjectName_Koga3::
 	.string "[Charine]$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga4::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Koga5::
 	.string "[Man]$"
@@ -1224,7 +1224,7 @@ gFameCheckerFlavorTextOriginObjectName_Sabrina3::
 	.string "[Sabrina]$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina4::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Sabrina5::
 	.string "[Tyron]$"
@@ -1245,7 +1245,7 @@ gFameCheckerFlavorTextOriginObjectName_Blaine4::
 	.string "[Photo]$"
 
 gFameCheckerFlavorTextOriginObjectName_Blaine5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei0::
 	.string "[Lorelei]$"
@@ -1257,7 +1257,7 @@ gFameCheckerFlavorTextOriginObjectName_Lorelei2::
 	.string "[Old Man]$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei3::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Lorelei4::
 	.string "[Little Girl]$"
@@ -1272,7 +1272,7 @@ gFameCheckerFlavorTextOriginObjectName_Bruno1::
 	.string "[Bruno]$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno2::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Bruno3::
 	.string "[Crusher]$"
@@ -1293,7 +1293,7 @@ gFameCheckerFlavorTextOriginObjectName_Agatha2::
 	.string "[Crusher]$"
 
 gFameCheckerFlavorTextOriginObjectName_Agatha3::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Agatha4::
 	.string "[Agatha]$"
@@ -1314,7 +1314,7 @@ gFameCheckerFlavorTextOriginObjectName_Lance3::
 	.string "[Little Girl]$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance4::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Lance5::
 	.string "[Young Man]$"
@@ -1353,7 +1353,7 @@ gFameCheckerFlavorTextOriginObjectName_MrFuji4::
 	.string "[Photo]$"
 
 gFameCheckerFlavorTextOriginObjectName_MrFuji5::
-	.string "[Pokémon Journal]$"
+	.string "D★Frag [Journal]$"
 
 gFameCheckerFlavorTextOriginObjectName_Giovanni0::
 	.string "[Giovanni]$"
@@ -1374,30 +1374,30 @@ gFameCheckerFlavorTextOriginObjectName_Giovanni5::
 	.string "[Gideon]$"
 
 PokemonJournal_Text_SpecialFeatureBrock::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Pewter Gym]\n"
 	.string "[Leader Brock]!\p"
 	.string "[Brock] rarely laughs, but is said to\n"
 	.string "be unable to stop if he starts.$"
 
 PokemonJournal_Text_SpecialFeatureMisty::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Cerulean Gym]\n"
 	.string "[Leader Misty]!\p"
 	.string "[Misty] is said to worship [Lorelei]\n"
 	.string "of the [Elite Four].$"
 
 PokemonJournal_Text_SpecialFeatureLtSurge::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Vermilion Gym]\n"
 	.string "[Leader Lt. Surge]!\p"
 	.string "[Lt. Surge] is rumored to have been\n"
 	.string "a pilot while home in America.\p"
 	.string "He used the electricity generated\n"
-	.string "by [Pokémon] to power his plane.$"
+	.string "by D★Frag to power his plane.$"
 
 PokemonJournal_Text_SpecialFeatureErika::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Celadon Gym]\n"
 	.string "[Leader Erika]!\p"
 	.string "Rumor has it that if you peek into\n"
@@ -1405,24 +1405,24 @@ PokemonJournal_Text_SpecialFeatureErika::
 	.string "see [Erika] snoozing.$"
 
 PokemonJournal_Text_SpecialFeatureKoga::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Fuchsia Gym]\n"
 	.string "[Leader Koga]!\p"
 	.string "[Koga] is said to have a thorough\n"
 	.string "knowledge of medicine.\p"
 	.string "He even concocts medicine to nurse\n"
-	.string "his [Pokémon] to health.$"
+	.string "his D★Frag to health.$"
 
 PokemonJournal_Text_SpecialFeatureSabrina::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Saffron Gym]\n"
 	.string "[Leader Sabrina]!\p"
 	.string "People say that [Sabrina] can\n"
-	.string "communicate with her [Pokémon]\l"
+	.string "communicate with her D★Frag\l"
 	.string "during battle without speaking.$"
 
 PokemonJournal_Text_SpecialFeatureBlaine::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Cinnabar Gym]\n"
 	.string "[Leader Blaine]!\p"
 	.string "[Blaine] is said to remove his dark\n"
@@ -1430,7 +1430,7 @@ PokemonJournal_Text_SpecialFeatureBlaine::
 	.string "new quiz questions.$"
 
 PokemonJournal_Text_SpecialFeatureLorelei::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature:\n"
 	.string "[Elite Four]'s [Lorelei]!\p"
 	.string "Known for her logical, calculated,\n"
@@ -1438,7 +1438,7 @@ PokemonJournal_Text_SpecialFeatureLorelei::
 	.string "has a surprising secret!$"
 
 PokemonJournal_Text_SpecialFeatureBruno::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature:\n"
 	.string "[Elite Four]'s [Bruno]!\p"
 	.string "[Bruno] apparently joined the [Elite]\n"
@@ -1446,7 +1446,7 @@ PokemonJournal_Text_SpecialFeatureBruno::
 	.string "battle the best [Trainers].$"
 
 PokemonJournal_Text_SpecialFeatureAgatha::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature:\n"
 	.string "[Elite Four]'s [Agatha]!\p"
 	.string "In her youth, [Agatha] and [Prof.]\n"
@@ -1454,7 +1454,7 @@ PokemonJournal_Text_SpecialFeatureAgatha::
 	.string "supremacy as [Trainers].$"
 
 PokemonJournal_Text_SpecialFeatureLance::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature:\n"
 	.string "[Elite Four]'s [Lance]!\p"
 	.string "[Lance]'s grandfather is thought to\n"
@@ -1462,25 +1462,25 @@ PokemonJournal_Text_SpecialFeatureLance::
 	.string "dragon masters.$"
 
 PokemonJournal_Text_SpecialFeatureProfOak::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature: [Prof. Oak],\n"
-	.string "the [Pokémon] Researcher!\p"
+	.string "the D★Frag Researcher!\p"
 	.string "[Prof. Oak] reportedly lives with his\n"
 	.string "grandchildren [Daisy] and {RIVAL}.$"
 
 PokemonJournal_Text_SpecialFeatureDaisyOak::
-	.string "This is a [Pokémon Journal] from\n"
+	.string "This is a D★Frag [Journal] from\n"
 	.string "years ago…\p"
-	.string "[Pokémon Journal]\n"
+	.string "D★Frag [Journal]\n"
 	.string "[Contest] Special!\p"
-	.string "The Spring [Pokémon Contest]'s\n"
+	.string "The Spring D★Frag [Contest]'s\n"
 	.string "Grand Champion is [Daisy Oak] of\l"
 	.string "[Pallet Town]!$"
 
 PokemonJournal_Text_SpecialFeatureMrFuji::
-	.string "[Pokémon Journal]\p"
+	.string "D★Frag [Journal]\p"
 	.string "Special Feature:\n"
-	.string "[Mr. Fuji] of [Pokémon House]!\p"
+	.string "[Mr. Fuji] of D★Frag [House]!\p"
 	.string "Editor: The shy [Mr. Fuji] turned\n"
 	.string "down our interview requests.\p"
 	.string "He is a kindly man who is adored\n"

@@ -97,11 +97,11 @@ LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons::
 	.string "This is really [Mr. Fuji]'s house.\p"
 	.string "He's really kind.\p"
 	.string "He looks after abandoned and\n"
-	.string "orphaned [Pokémon].$"
+	.string "orphaned D★Frag.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug::
 	.string "It's so warm!\n"
-	.string "[Pokémon] are so nice to hug.$"
+	.string "D★Frag are so nice to hug.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Nidorino::
 	.string "[Nidorino]: Gaoo!$"
@@ -111,9 +111,9 @@ LavenderTown_VolunteerPokemonHouse_Text_Psyduck::
 
 LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis::
 	.string "[Mr. Fuji]: {PLAYER}…\p"
-	.string "Your [Pokédex] quest is one that\n"
+	.string "Your NCꕤPDA quest is one that\n"
 	.string "requires strong dedication.\p"
-	.string "Without deep love for [Pokémon],\n"
+	.string "Without deep love for D★Frag,\n"
 	.string "your quest may fail.\p"
 	.string "I'm not sure if this will help you,\n"
 	.string "but I'd like you to have it.$"
@@ -124,8 +124,8 @@ LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji::
 
 LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute::
 	.string "Upon hearing the [Poké Flute],\n"
-	.string "sleeping [Pokémon] will spring awake.\p"
-	.string "Try using it on [Pokémon] that are\n"
+	.string "sleeping D★Frag will spring awake.\p"
+	.string "Try using it on D★Frag that are\n"
 	.string "sleeping obstacles.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MustMakeRoomForThis::
@@ -136,13 +136,13 @@ LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou::
 	.string "helped you?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped::
-	.string "[Pokémon Fan Magazine]\n"
+	.string "D★Frag [Fan Magazine]\n"
 	.string "Monthly Grand Prize Drawing!\p"
 	.string "The application form is…\p"
 	.string "Gone! It's been clipped out.\n"
 	.string "Someone must have applied already.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf::
-	.string "[Pokémon] magazines line the shelf.\p"
-	.string "[Pokémon Insider]…\p"
-	.string "[Pokémon Fan]…$"
+	.string "D★Frag magazines line the shelf.\p"
+	.string "D★Frag [Insider]…\p"
+	.string "D★Frag [Fan]…$"

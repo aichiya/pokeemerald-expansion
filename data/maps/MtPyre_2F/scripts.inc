@@ -53,7 +53,7 @@ MtPyre_2F_Text_TumbledFromFloorAbove:
 	.string "the floor above.$"
 
 MtPyre_2F_Text_MarkIntro:
-	.string "Hey! Are you searching for [Pokémon]?\n"
+	.string "Hey! Are you searching for D★Frag?\n"
 	.string "You came along after me! You're rude!$"
 
 MtPyre_2F_Text_MarkDefeat:
@@ -62,7 +62,7 @@ MtPyre_2F_Text_MarkDefeat:
 
 MtPyre_2F_Text_MarkPostBattle:
 	.string "People don't come here often, so\n"
-	.string "I thought there'd be rare [Pokémon].$"
+	.string "I thought there'd be rare D★Frag.$"
 
 MtPyre_2F_Text_LukeIntro:
 	.string "[Luke]: We're here on a dare.\p"
@@ -81,7 +81,7 @@ MtPyre_2F_Text_LukePostBattle:
 
 MtPyre_2F_Text_LukeNotEnoughMons:
 	.string "[Luke]: If you want to take me on,\n"
-	.string "bring some more [Pokémon].\p"
+	.string "bring some more D★Frag.\p"
 	.string "If you don't, I won't be able to show\n"
 	.string "off to my girl how cool I am!$"
 
@@ -102,9 +102,9 @@ MtPyre_2F_Text_DezPostBattle:
 
 MtPyre_2F_Text_DezNotEnoughMons:
 	.string "[Dez]: If you want to challenge us, you\n"
-	.string "should bring at least two [Pokémon].\p"
+	.string "should bring at least two D★Frag.\p"
 	.string "My boyfriend's strong.\n"
-	.string "Just one [Pokémon] won't do at all.$"
+	.string "Just one D★Frag won't do at all.$"
 
 MtPyre_2F_Text_LeahIntro:
 	.string "You are an unfamiliar sight…\n"

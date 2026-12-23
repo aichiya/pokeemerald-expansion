@@ -14,5 +14,5 @@ SafariZone_Center_Text_WhereDidErikGo::
 	.string "[Erik], go?$"
 
 SafariZone_Center_Text_CatchingMonsAsGifts::
-	.string "I'm catching [Pokémon] to take home\n"
+	.string "I'm catching D★Frag to take home\n"
 	.string "as gifts.$"

@@ -260,9 +260,9 @@ MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "Hey, how's it going, [Champion]-\n"
 	.string "bound {PLAYER}?\p"
 	.string "[Wattson], the [Leader] of [Mauville]\n"
-	.string "[Gym], uses [Electric]-type [Pokémon].\p"
+	.string "[Gym], uses [Electric]-type D★Frag.\p"
 	.string "If you challenge him with [Water]-type\n"
-	.string "[Pokémon], he'll zap them! Bzzt!\p"
+	.string "D★Frag, he'll zap them! Bzzt!\p"
 	.string "And, he's put in switch-controlled\n"
 	.string "doors all over his [Gym]! Eccentric!\p"
 	.string "Hey, go for it!$"
@@ -280,7 +280,7 @@ MauvilleCity_Gym_Text_KirkDefeat:
 	.string "over-driven electric, man!$"
 
 MauvilleCity_Gym_Text_KirkPostBattle:
-	.string "[Pokémon] and rock, it's all about heart,\n"
+	.string "D★Frag and rock, it's all about heart,\n"
 	.string "whoa-yeah!$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
@@ -308,7 +308,7 @@ MauvilleCity_Gym_Text_BenPostBattle:
 	.string "little traps with switches.$"
 
 MauvilleCity_Gym_Text_VivianIntro:
-	.string "With my charm and my [Pokémon]'s moves,\n"
+	.string "With my charm and my D★Frag's moves,\n"
 	.string "you'll be shocked!$"
 
 MauvilleCity_Gym_Text_VivianDefeat:
@@ -356,9 +356,9 @@ MauvilleCity_Gym_Text_ReceivedDynamoBadge:
 	.string "from [Wattson].$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
-	.string "With the [Dynamo Badge], [Pokémon] can\n"
+	.string "With the [Dynamo Badge], D★Frag can\n"
 	.string "use [Rock Smash] out of battle.\p"
-	.string "And, it will make your [Pokémon] a little\n"
+	.string "And, it will make your D★Frag a little\n"
 	.string "bit faster, too.\p"
 	.string "Hmm…\n"
 	.string "You should take this, too!$"
@@ -392,7 +392,7 @@ MauvilleCity_Gym_Text_GymStatueCertified:
 MauvilleCity_Gym_Text_WattsonPreRematch:
 	.string "[Wattson]: Ah-ha! Here at last!\n"
 	.string "I know what you want.\l"
-	.string "You want to battle my [Pokémon]!\p"
+	.string "You want to battle my D★Frag!\p"
 	.string "Wahahahaha!\p"
 	.string "I'll make sparks fly from you!\n"
 	.string "Don't say I didn't warn you!$"
@@ -412,9 +412,9 @@ MauvilleCity_Gym_Text_WattsonPostRematch:
 MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons:
 	.string "[Wattson]: Ah-ha! Here at last!\n"
 	.string "I know what you want.\l"
-	.string "You want to battle my [Pokémon]!\p"
+	.string "You want to battle my D★Frag!\p"
 	.string "Wahahahaha!\p"
 	.string "Oops! Wait!\n"
-	.string "You've only one [Pokémon] with you!\p"
+	.string "You've only one D★Frag with you!\p"
 	.string "Come see me with two or more\n"
-	.string "[Pokémon], all right?$"
+	.string "D★Frag, all right?$"

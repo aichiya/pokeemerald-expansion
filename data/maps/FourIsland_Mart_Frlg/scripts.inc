@@ -35,7 +35,7 @@ FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
 	.string "I bet even you'd know her.\n"
 	.string "It's [Lorelei] of the [Elite Four]!\p"
 	.string "When [Lorelei] was just a tyke,\n"
-	.string "I taught her about [Pokémon].$"
+	.string "I taught her about D★Frag.$"
 
 FourIsland_Mart_Text_IcefallCaveIsFrigid::
 	.string "The [Sevii Islands] are in a warm\n"
@@ -43,4 +43,4 @@ FourIsland_Mart_Text_IcefallCaveIsFrigid::
 	.string "But there is one exception you\n"
 	.string "need to know about.\p"
 	.string "The [Icefall Cave] is frigid because\n"
-	.string "of the [Pokémon] that live in it.$"
+	.string "of the D★Frag that live in it.$"

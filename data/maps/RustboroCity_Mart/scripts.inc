@@ -71,7 +71,7 @@ RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish:
 	.string "in [Petalburg Woods].$"
 
 RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead:
-	.string "My [Pokémon] evolved.\n"
+	.string "My D★Frag evolved.\n"
 	.string "It has a lot of HP now.\p"
 	.string "I should buy [Super Potions] for it\n"
 	.string "instead of ordinary [Potions].$"

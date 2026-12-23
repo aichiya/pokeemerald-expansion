@@ -30,7 +30,7 @@ ViridianCity_House_Text_NicknamingIsFun::
 	.string "names are easier to remember.$"
 
 ViridianCity_House_Text_MyDaddyLovesMonsToo::
-	.string "My daddy loves [Pokémon], too.$"
+	.string "My daddy loves D★Frag, too.$"
 
 ViridianCity_House_Text_Speary::
 	.string "[Speary]: Tetweet!$"

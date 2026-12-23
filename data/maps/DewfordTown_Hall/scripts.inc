@@ -267,7 +267,7 @@ DewfordTown_Hall_Text_GettingBoredOfTrend:
 	.string "I should look for the next big thing.$"
 
 DewfordTown_Hall_Text_TeachingMonAboutTrend:
-	.string "I'm teaching my [Pokémon] about\n"
+	.string "I'm teaching my D★Frag about\n"
 	.string "“{STR_VAR_1},”\l"
 	.string "but it's not going well.\p"
 	.string "It's a bit too much, I think.$"
@@ -321,7 +321,7 @@ DewfordTown_Hall_Text_BooksAboutTrend:
 	.string "[Bad] “{STR_VAR_1}”…\p"
 	.string "[The Link Between]\n"
 	.string "“{STR_VAR_1}” [And]\l"
-	.string "[Pokémon]…\p"
+	.string "D★Frag…\p"
 	.string "[Useful]\n"
 	.string "“{STR_VAR_1}”…\p"
 	.string "It's neatly jammed with books about\n"
@@ -434,6 +434,6 @@ DewfordTown_Hall_Text_GiveYouSludgeBomb:
 
 DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
 	.string "I love [Sludge Bomb].\p"
-	.string "But [Pokémon] with the move\n"
+	.string "But D★Frag with the move\n"
 	.string "“{STR_VAR_1}”\l"
 	.string "are in, too.$"

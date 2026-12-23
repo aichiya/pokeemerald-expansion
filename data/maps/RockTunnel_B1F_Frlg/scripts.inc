@@ -67,7 +67,7 @@ RockTunnel_B1F_Text_DudleyPostBattle::
 	.string "thinking.$"
 
 RockTunnel_B1F_Text_CooperIntro::
-	.string "You have a [Pokédex]?\n"
+	.string "You have a NCꕤPDA?\n"
 	.string "I want one, too.$"
 
 RockTunnel_B1F_Text_CooperDefeat::
@@ -75,23 +75,23 @@ RockTunnel_B1F_Text_CooperDefeat::
 	.string "I am so jealous!$"
 
 RockTunnel_B1F_Text_CooperPostBattle::
-	.string "When you finish your [Pokédex],\n"
+	.string "When you finish your NCꕤPDA,\n"
 	.string "can I have it?$"
 
 RockTunnel_B1F_Text_SteveIntro::
-	.string "Um… Do you know about [Pokémon]\n"
+	.string "Um… Do you know about D★Frag\n"
 	.string "cosplay?$"
 
 RockTunnel_B1F_Text_SteveDefeat::
 	.string "Well, that's that.$"
 
 RockTunnel_B1F_Text_StevePostBattle::
-	.string "[Pokémon] cosplay is dressing up as\n"
-	.string "[Pokémon] for fun.\p"
+	.string "D★Frag cosplay is dressing up as\n"
+	.string "D★Frag for fun.\p"
 	.string "[Clefairy] is a favorite.$"
 
 RockTunnel_B1F_Text_AllenIntro::
-	.string "My [Pokémon] techniques will leave\n"
+	.string "My D★Frag techniques will leave\n"
 	.string "you crying!$"
 
 RockTunnel_B1F_Text_AllenDefeat::
@@ -100,7 +100,7 @@ RockTunnel_B1F_Text_AllenDefeat::
 
 RockTunnel_B1F_Text_AllenPostBattle::
 	.string "In mountains, you'll often find\n"
-	.string "[Rock]-type [Pokémon].$"
+	.string "[Rock]-type D★Frag.$"
 
 RockTunnel_B1F_Text_MarthaIntro::
 	.string "I don't often come here, but I will\n"
@@ -111,7 +111,7 @@ RockTunnel_B1F_Text_MarthaDefeat::
 	.string "I lost!$"
 
 RockTunnel_B1F_Text_MarthaPostBattle::
-	.string "I like tiny [Pokémon].\n"
+	.string "I like tiny D★Frag.\n"
 	.string "Big ones are too scary!$"
 
 RockTunnel_B1F_Text_EricIntro::
@@ -121,11 +121,11 @@ RockTunnel_B1F_Text_EricDefeat::
 	.string "Fired away!$"
 
 RockTunnel_B1F_Text_EricPostBattle::
-	.string "I'll raise my [Pokémon] to beat\n"
+	.string "I'll raise my D★Frag to beat\n"
 	.string "yours, kid.$"
 
 RockTunnel_B1F_Text_WinstonIntro::
-	.string "I draw illustrations of [Pokémon]\n"
+	.string "I draw illustrations of D★Frag\n"
 	.string "when I'm home.$"
 
 RockTunnel_B1F_Text_WinstonDefeat::

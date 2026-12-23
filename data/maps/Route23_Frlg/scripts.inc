@@ -129,4 +129,4 @@ Route23_EventScript_VictoryRoadGateSign::
 
 Route23_Text_VictoryRoadGateSign::
 	.string "[Victory Road Gate] -\n"
-	.string "[Pokémon League]$"
+	.string "D★Frag [League]$"

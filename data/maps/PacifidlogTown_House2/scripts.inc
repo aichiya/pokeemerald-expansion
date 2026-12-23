@@ -92,19 +92,19 @@ PacifidlogTown_House2_EventScript_UnhappyAzurill::
 
 PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation:
 	.string "Er-hem!\p"
-	.string "I am the [Pokémon Fan Club]'s most\n"
+	.string "I am the D★Frag [Fan Club]'s most\n"
 	.string "important person, the [Chairman]'s\l"
 	.string "younger brother.\p"
 	.string "I'm here enjoying my vacation with\n"
-	.string "[Pokémon], yes, indeed.$"
+	.string "D★Frag, yes, indeed.$"
 
 PacifidlogTown_House2_Text_AhYourPokemon:
 	.string "Ah!\n"
-	.string "Your [Pokémon]…$"
+	.string "Your D★Frag…$"
 
 PacifidlogTown_House2_Text_AdoringPokemonTakeThis:
 	.string "It clearly likes you very much.\p"
-	.string "A [Pokémon] that adoring and adorable\n"
+	.string "A D★Frag that adoring and adorable\n"
 	.string "deserves a TM like this, no?$"
 
 PacifidlogTown_House2_Text_PutInSomeMoreEffort:
@@ -115,11 +115,11 @@ PacifidlogTown_House2_Text_PutInSomeMoreEffort:
 
 PacifidlogTown_House2_Text_ViciousPokemonTakeThis:
 	.string "It has a vicious look to it.\p"
-	.string "A frightening [Pokémon] like that\n"
+	.string "A frightening D★Frag like that\n"
 	.string "deserves a TM like this.$"
 
 PacifidlogTown_House2_Text_ExplainReturnFrustration:
-	.string "If a [Pokémon] likes you a lot, [Return]'s\n"
+	.string "If a D★Frag likes you a lot, [Return]'s\n"
 	.string "power is enhanced.\p"
 	.string "If it doesn't like you, [Frustration]'s\n"
 	.string "power goes up.$"
@@ -129,7 +129,7 @@ PacifidlogTown_House2_Text_GetGoodTMInXDays:
 	.string "I should be getting a good TM or two.\p"
 	.string "You should come see me then.\n"
 	.string "I'll give you a TM that's suitable for\l"
-	.string "your [Pokémon].$"
+	.string "your D★Frag.$"
 
 PacifidlogTown_House2_Text_Rurii:
 	.string "[Azurill]: Rurii.$"

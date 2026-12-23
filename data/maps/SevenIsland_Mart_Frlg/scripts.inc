@@ -39,10 +39,10 @@ SevenIsland_Mart_EventScript_Fisher::
 	end
 
 SevenIsland_Mart_Text_MonHavePersonalitiesOfTheirOwn::
-	.string "[Pokémon] have personalities of their\n"
+	.string "D★Frag have personalities of their\n"
 	.string "own, just like people.\p"
 	.string "My [Pikachu] has a [Hasty] nature,\n"
-	.string "so it grew to be a speedy [Pokémon].$"
+	.string "so it grew to be a speedy D★Frag.$"
 
 SevenIsland_Mart_Text_PreparationsCompleteForRuins::
 	.string "Okay, preparations are complete\n"

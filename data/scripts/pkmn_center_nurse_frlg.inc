@@ -77,12 +77,12 @@ Movement_Bow::
 	step_end
 
 Text_WelcomeWantToHealPkmn_Frlg::
-	.string "Welcome to our [Pokémon Center]!\p"
+	.string "Welcome to our D★Frag [Center]!\p"
 	.string "Would you like me to heal your\n"
-	.string "[Pokémon] back to perfect health?$"
+	.string "D★Frag back to perfect health?$"
 
 Text_TakeYourPkmnForFewSeconds_Frlg::
-	.string "Okay, I'll take your [Pokémon] for a\n"
+	.string "Okay, I'll take your D★Frag for a\n"
 	.string "few seconds.$"
 
 Text_WeHopeToSeeYouAgain_Frlg::
@@ -90,5 +90,5 @@ Text_WeHopeToSeeYouAgain_Frlg::
 
 Text_RestoredPkmnToFullHealth_Frlg::
 	.string "Thank you for waiting.\n"
-	.string "We've restored your [Pokémon] to\l"
+	.string "We've restored your D★Frag to\l"
 	.string "full health.$"

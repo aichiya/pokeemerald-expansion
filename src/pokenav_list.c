@@ -94,7 +94,7 @@ static const u16 sListArrow_Pal[] = INCGFX_U16("graphics/pokenav/list_arrows.png
 static const u32 sListArrow_Gfx[] = INCGFX_U32("graphics/pokenav/list_arrows.png", ".4bpp.smol");
 
 static const u8 gText_PokenavMatchCall_Strategy[] = _("[Strategy]");
-static const u8 gText_PokenavMatchCall_TrainerPokemon[] = _("[Trainer's Pokémon]");
+static const u8 gText_PokenavMatchCall_TrainerPokemon[] = _("[Trainer's] D★Frag");
 static const u8 gText_PokenavMatchCall_SelfIntroduction[] = _("[Self-Introduction]");
 
 bool32 CreatePokenavList(const struct BgTemplate *bgTemplate, struct PokenavListTemplate *listTemplate, u32 tileOffset)

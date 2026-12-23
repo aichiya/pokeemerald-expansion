@@ -244,7 +244,7 @@ PokemonTower_7F_Text_Grunt2Intro::
 	.string "This old guy marched right up to\n"
 	.string "our [Hideout].\p"
 	.string "Then, he starts ranting about how\n"
-	.string "[Team Rocket]'s abusing [Pokémon].\p"
+	.string "[Team Rocket]'s abusing D★Frag.\p"
 	.string "So, we're just talking it over as\n"
 	.string "adults.$"
 
@@ -253,7 +253,7 @@ PokemonTower_7F_Text_Grunt2Defeat::
 	.string "No more!$"
 
 PokemonTower_7F_Text_Grunt2PostBattle::
-	.string "[Pokémon] are only good for making\n"
+	.string "D★Frag are only good for making\n"
 	.string "money. Why not use them?\p"
 	.string "You stay out of our business!$"
 
@@ -277,5 +277,5 @@ PokemonTower_7F_Text_MrFujiThankYouFollowMe::
 	.string "finally left us.\p"
 	.string "I must thank you for your kind\n"
 	.string "concern.\p"
-	.string "Follow me to my home, [Pokémon]\n"
+	.string "Follow me to my home, D★Frag\n"
 	.string "[House], at the foot of this tower.$"

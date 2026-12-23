@@ -8,7 +8,7 @@ gText_AccessedSomeonesPC::
 	.string "Accessed [Someone's PC].$"
 
 gText_StorageSystemOpened::
-	.string "[Pokémon] Storage System opened.$"
+	.string "D★Frag Storage System opened.$"
 
 gText_AccessedPlayersPC::
 	.string "Accessed {PLAYER}'s PC.$"

@@ -1219,7 +1219,7 @@ TwoIsland_JoyfulGameCorner_EventScript_ShowDodrioBerryPickingRecords::
 	end
 
 CableClub_Text_WelcomeWhichCableClubService_Frlg::
-	.string "Welcome to the [Pokémon Cable]\n"
+	.string "Welcome to the D★Frag [Cable]\n"
 	.string "[Club].\p"
 	.string "Which of our services do you wish\n"
 	.string "to use?$"
@@ -1229,7 +1229,7 @@ CableClub_Text_WhichService_Frlg::
 	.string "to use?$"
 
 CableClub_Text_TradeMonsUsingLinkCable_Frlg::
-	.string "Trade [Pokémon] with another player\n"
+	.string "Trade D★Frag with another player\n"
 	.string "using a GBA Game Link cable.$"
 
 CableClub_Text_BattleUsingLinkCable_Frlg::
@@ -1242,14 +1242,14 @@ CableClub_Text_CloseThisMenu_Frlg::
 
 CableClub_Text_NeedTwoMonsForDoubleBattle_Frlg::
 	.string "For a [Double Battle], you must\n"
-	.string "have at least two [Pokémon].$"
+	.string "have at least two D★Frag.$"
 
 CableClub_Text_NeedTwoMonsToTrade_Frlg::
 	.string "For trading, you must have at\n"
-	.string "least two [Pokémon] with you.$"
+	.string "least two D★Frag with you.$"
 
 CableClub_Text_CantTradeEnigmaBerry_Frlg::
-	.string "A [Pokémon] holding the {STR_VAR_1}\n"
+	.string "A D★Frag holding the {STR_VAR_1}\n"
 	.string "[Berry] can't be traded.$"
 
 CableClub_Text_PleaseWaitBCancel_Frlg::
@@ -1368,7 +1368,7 @@ CableClub_Text_OtherTrainerNotReady_Frlg::
 	.string "The other [Trainer] is not ready.$"
 
 CableClub_Text_YouHaveAMonThatCantBeTaken_Frlg::
-	.string "You have at least one [Pokémon]\n"
+	.string "You have at least one D★Frag\n"
 	.string "that can't be taken.$"
 
 CableClub_Text_AdapterNotConnected_Frlg::
@@ -1388,7 +1388,7 @@ CableClub_Text_PleaseWait_Frlg::
 	.string "しょうしょう　おまちください$"
 
 CableClub_Text_YouMayTradeHere_Frlg::
-	.string "You may trade your [Pokémon] here\n"
+	.string "You may trade your D★Frag here\n"
 	.string "with another [Trainer].$"
 
 CableClub_Text_YouMayBattleHere_Frlg::
@@ -1421,14 +1421,14 @@ CableClub_Text_NeedBerryForBerryCrush_Frlg::
 
 CableClub_Text_NeedTwoMonsForUnionRoom_Frlg::
 	.string "To enter the [Union Room], you must\n"
-	.string "have at least two [Pokémon].$"
+	.string "have at least two D★Frag.$"
 
 CableClub_Text_NoEnigmaBerryInUnionRoom_Frlg::
-	.string "No [Pokémon] holding the {STR_VAR_1}\n"
+	.string "No D★Frag holding the {STR_VAR_1}\n"
 	.string "[Berry] may enter the [Union Room].$"
 
 CableClub_Text_UnionRoomAdapterNotConnected_Frlg::
-	.string "This is the [Pokémon Wireless Club]\n"
+	.string "This is the D★Frag [Wireless Club]\n"
 	.string "[Union Room].\p"
 	.string "Unfortunately, your Wireless\n"
 	.string "Adapter is not connected properly.\p"
@@ -1445,14 +1445,14 @@ Text_DescribeWhichGame_Frlg::
 	.string "Which game should I describe?$"
 
 Text_PokemonJumpInfo_Frlg::
-	.string "“[Pokémon Jump]”\p"
-	.string "Make your [Pokémon] skip the\n"
+	.string "“D★Frag [Jump]”\p"
+	.string "Make your D★Frag skip the\n"
 	.string "[Vine Whip] rope with the A Button.\p"
-	.string "Only mini [Pokémon] around 28 inches\n"
+	.string "Only mini D★Frag around 28 inches\n"
 	.string "or less may participate.\p"
-	.string "[Pokémon] that only swim, burrow, or\n"
+	.string "D★Frag that only swim, burrow, or\n"
 	.string "fly are not good at jumping.\p"
-	.string "As a result, those [Pokémon] may not\n"
+	.string "As a result, those D★Frag may not\n"
 	.string "participate.\p"
 	.string "Good things happen if everyone\n"
 	.string "jumps in time.$"
@@ -1489,7 +1489,7 @@ Text_PlayWhichGame_Frlg::
 	.string "to play?$"
 
 Text_EnterWhichPokemon_Frlg::
-	.string "Which [Pokémon] would you like to\n"
+	.string "Which D★Frag would you like to\n"
 	.string "enter?$"
 
 Text_AllGoodToGo_Frlg::
@@ -1503,16 +1503,16 @@ Text_LeavingDoComeAgain_Frlg::
 
 EventScript_ExplainPokemonJumpRequirements_Frlg::
 	.string "It doesn't look like you have any\n"
-	.string "[Pokémon] that you can enter…\p"
+	.string "D★Frag that you can enter…\p"
 	.string "Would you like me to explain what\n"
-	.string "kinds of [Pokémon] can enter?$"
+	.string "kinds of D★Frag can enter?$"
 
 Text_ShortJumpingPokemonAllowed_Frlg::
-	.string "“[Pokémon Jump]” is open to [Pokémon]\n"
+	.string "“D★Frag [Jump]” is open to D★Frag\n"
 	.string "around 28 inches or less.\p"
 	.string "What you can't enter are those\n"
-	.string "[Pokémon] that can't jump.\p"
-	.string "You know, like [Pokémon] that only\n"
+	.string "D★Frag that can't jump.\p"
+	.string "You know, like D★Frag that only\n"
 	.string "swim, burrow, or fly.\p"
 	.string "That's all you need to know.$"
 
@@ -1528,7 +1528,7 @@ Text_RetryFromStartPlease_Frlg::
 	.string "やりなおして　みて　くれ$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom_Frlg::
-	.string "Welcome to the [Pokémon Wireless]\n"
+	.string "Welcome to the D★Frag [Wireless]\n"
 	.string "[Club Direct Corner].\p"
 	.string "You may interact directly with\n"
 	.string "your friends here.\p"
@@ -1536,7 +1536,7 @@ CableClub_Text_WelcomeWhichDirectCornerRoom_Frlg::
 	.string "enter?$"
 
 CableClub_Text_TradePokemon_Frlg::
-	.string "Would you like to trade [Pokémon]?$"
+	.string "Would you like to trade D★Frag?$"
 
 CableClub_Text_PlayWhichBattleMode_Frlg::
 	.string "Which Battle Mode would you like\n"
@@ -1549,16 +1549,16 @@ CableClub_Text_UseBerryCrush_Frlg::
 CableClub_Text_ExplainBattleModes_Frlg::
 	.string "There are three Battle Modes.\p"
 	.string "[Single Battle] is for two [Trainers]\n"
-	.string "with one or more [Pokémon] each.\p"
-	.string "Each [Trainer] can have one [Pokémon]\n"
+	.string "with one or more D★Frag each.\p"
+	.string "Each [Trainer] can have one D★Frag\n"
 	.string "in battle at a time.\p"
 	.string "[Double Battle] is for two [Trainers]\n"
-	.string "with two or more [Pokémon] each.\p"
+	.string "with two or more D★Frag each.\p"
 	.string "Each [Trainer] will send out two\n"
-	.string "[Pokémon] in battle at a time.\p"
+	.string "D★Frag in battle at a time.\p"
 	.string "[Multi Battle] is for four [Trainers]\n"
-	.string "with one or more [Pokémon] each.\p"
-	.string "Each [Trainer] can have one [Pokémon]\n"
+	.string "with one or more D★Frag each.\p"
+	.string "Each [Trainer] can have one D★Frag\n"
 	.string "in battle at a time.$"
 
 CableClub_Text_ChooseGroupLeaderOfTwo_Frlg::
@@ -1580,7 +1580,7 @@ CableClub_Text_ChooseGroupLeader_Frlg::
 	.string "“[Join Group].”$"
 
 CableClub_Text_WelcomeUnionRoomEnter_Frlg::
-	.string "Welcome to the [Pokémon Wireless]\n"
+	.string "Welcome to the D★Frag [Wireless]\n"
 	.string "[Club Union Room].\p"
 	.string "You may interact directly with\n"
 	.string "other [Trainers] here, some of\l"
@@ -1593,11 +1593,11 @@ CableClub_Text_UnionRoomInfo_Frlg::
 	.string "who have also entered the [Room].\p"
 	.string "You may do all sorts of things\n"
 	.string "here, such as exchanging greetings.\p"
-	.string "You may enter two [Pokémon] up to\n"
+	.string "You may enter two D★Frag up to\n"
 	.string "Lv. 30 for a one-on-one battle.\p"
 	.string "You may take part in a chat with\n"
 	.string "two to five people.\p"
-	.string "Or, you may register a [Pokémon] for\n"
+	.string "Or, you may register a D★Frag for\n"
 	.string "trade.\p"
 	.string "Would you like to enter the [Room]?$"
 
@@ -1613,7 +1613,7 @@ CableClub_Text_FirstTimeRightThisWay_Frlg::
 	.string "I'll show you how the Wireless\n"
 	.string "Communication System works.\p"
 	.string "First, I need to show you this\n"
-	.string "floor of our [Pokémon Center].\p"
+	.string "floor of our D★Frag [Center].\p"
 	.string "Right this way, please.$"
 
 CableClub_Text_ExplainWirelessClubFirstTime_Frlg::
@@ -1628,7 +1628,7 @@ CableClub_Text_ExplainWirelessClubFirstTime_Frlg::
 	.string "chat, battle, and trade.\p"
 	.string "Second, the room on the right is\n"
 	.string "the [Direct Corner].\p"
-	.string "You may trade or battle [Pokémon]\n"
+	.string "You may trade or battle D★Frag\n"
 	.string "with your friends in this room.\p"
 	.string "If the Wireless Adapter isn't\n"
 	.string "connected, you may still link up\l"
@@ -1640,13 +1640,13 @@ CableClub_Text_ExplainWirelessClubFirstTime_Frlg::
 
 CableClub_Text_AskAboutLinking_Frlg::
 	.string "Hello, {PLAYER}!\p"
-	.string "It's me, [Teala], the [Pokémon]\n"
+	.string "It's me, [Teala], the D★Frag\n"
 	.string "[Center] 2F attendant.\p"
 	.string "Is there something you needed to\n"
 	.string "ask me about linking?$"
 
 CableClub_Text_ExplainWirelessClub_Frlg::
-	.string "Let me explain how the [Pokémon]\n"
+	.string "Let me explain how the D★Frag\n"
 	.string "[Wireless Club] works.\p"
 	.string "On this, the top floor, there are\n"
 	.string "two rooms.\p"
@@ -1659,7 +1659,7 @@ CableClub_Text_ExplainWirelessClub_Frlg::
 	.string "chat, battle, and trade.\p"
 	.string "Second, the room on the right is\n"
 	.string "the [Direct Corner].\p"
-	.string "You may trade or battle [Pokémon]\n"
+	.string "You may trade or battle D★Frag\n"
 	.string "with your friends in this room.\p"
 	.string "Sometimes, you may not be able to\n"
 	.string "find your friends in the [Union Room]\l"
@@ -1680,7 +1680,7 @@ CableClub_Text_HopeYouEnjoyWirelessSystem_Frlg::
 
 Text_WirelessClubUndergoingAdjustments::
 	.string "I'm terribly sorry.\n"
-	.string "The [Pokémon Wireless Club] is\l"
+	.string "The D★Frag [Wireless Club] is\l"
 	.string "undergoing adjustments now.$"
 
 Text_AppearsToBeUndergoingAdjustments::

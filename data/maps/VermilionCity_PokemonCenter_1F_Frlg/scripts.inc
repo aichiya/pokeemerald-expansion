@@ -45,22 +45,22 @@ VermilionCity_PokemonCenter_1F_EventScript_ExplainVSSeeker::
 
 VermilionCity_PokemonCenter_1F_Text_TrainerMonsStrongerThanWild::
 	.string "Even if they are the same level,\n"
-	.string "[Pokémon] can have very different\l"
+	.string "D★Frag can have very different\l"
 	.string "stats and abilities.\p"
-	.string "A [Pokémon] raised by a [Trainer] is\n"
+	.string "A D★Frag raised by a [Trainer] is\n"
 	.string "stronger than one in the wild.$"
 
 VermilionCity_PokemonCenter_1F_Text_PoisonedMonFaintedWhileWalking::
-	.string "My [Pokémon] was poisoned!\n"
+	.string "My D★Frag was poisoned!\n"
 	.string "It fainted while we were walking!$"
 
 VermilionCity_PokemonCenter_1F_Text_AllMonWeakToSpecificTypes::
 	.string "It is true that a higher-level\n"
-	.string "[Pokémon] will be more powerful…\p"
-	.string "But, all [Pokémon] will have weak\n"
+	.string "D★Frag will be more powerful…\p"
+	.string "But, all D★Frag will have weak\n"
 	.string "points against specific types.\p"
 	.string "So, there appears to be no\n"
-	.string "universally strong [Pokémon].$"
+	.string "universally strong D★Frag.$"
 
 VermilionCity_PokemonCenter_1F_Text_UrgeToBattleSomeoneAgain::
 	.string "The urge to battle with someone\n"

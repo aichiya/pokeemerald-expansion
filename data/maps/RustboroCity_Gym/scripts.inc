@@ -110,14 +110,14 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "I'm no [Trainer], not me, but I can\n"
 	.string "sure give you winning advice.\p"
 	.string "That's settled, then! We'll aim for the\n"
-	.string "[Pokémon Championship] together!\p"
+	.string "D★Frag [Championship] together!\p"
 	.string "It's your job as a [Trainer] to collect\n"
 	.string "[Gym Badges], am I right?\p"
 	.string "But [Gym Leaders] aren't pushovers!\p"
 	.string "And that's where I come in!\n"
 	.string "I'm here to provide expert advice!\p"
 	.string "[Roxanne], the [Gym Leader], is a user\n"
-	.string "of [Rock]-type [Pokémon].\p"
+	.string "of [Rock]-type D★Frag.\p"
 	.string "The [Rock] type is very durable, but\n"
 	.string "it can't stand [Water]-type and\l"
 	.string "[Grass]-type moves.\p"
@@ -163,7 +163,7 @@ RustboroCity_Gym_Text_TommyPostBattle:
 RustboroCity_Gym_Text_MarcIntro:
 	.string "We might be in the middle of town,\n"
 	.string "but so what?\p"
-	.string "My [Rock Pokémon] need room to\n"
+	.string "My [Rock] D★Frag need room to\n"
 	.string "rampage!$"
 
 RustboroCity_Gym_Text_MarcDefeat:
@@ -177,12 +177,12 @@ RustboroCity_Gym_Text_MarcPostBattle:
 
 RustboroCity_Gym_Text_RoxanneIntro:
 	.string "Hello, I am [Roxanne], the [Rustboro]\n"
-	.string "[Pokémon Gym Leader].\p"
+	.string "D★Frag [Gym Leader].\p"
 	.string "I became a [Gym Leader] so that I might\n"
-	.string "apply what I learned at the [Pokémon]\l"
+	.string "apply what I learned at the D★Frag\l"
 	.string "[Trainer's School] in battle.\p"
 	.string "Would you kindly demonstrate how you\n"
-	.string "battle, and with which [Pokémon]?$"
+	.string "battle, and with which D★Frag?$"
 
 RustboroCity_Gym_Text_RoxanneDefeat:
 	.string "So…\n"
@@ -190,10 +190,10 @@ RustboroCity_Gym_Text_RoxanneDefeat:
 	.string "It seems that I still have much more\n"
 	.string "to learn…\p"
 	.string "I understand.\p"
-	.string "The [Pokémon League]'s rules state\n"
+	.string "The D★Frag [League]'s rules state\n"
 	.string "that [Trainers] are to be given this\l"
 	.string "if they defeat a [Gym Leader].\p"
-	.string "Please accept the official [Pokémon]\n"
+	.string "Please accept the official D★Frag\n"
 	.string "[League Stone Badge].$"
 
 RustboroCity_Gym_Text_ReceivedStoneBadge:
@@ -202,7 +202,7 @@ RustboroCity_Gym_Text_ReceivedStoneBadge:
 
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
 	.string "The [Stone Badge] heightens the [Attack]\n"
-	.string "power of your [Pokémon].\p"
+	.string "power of your D★Frag.\p"
 	.string "It also enables them to use the HM move\n"
 	.string "[Cut] outside of battle.\p"
 	.string "Please take this with you, too.$"
@@ -213,7 +213,7 @@ RustboroCity_Gym_Text_ExplainRockTomb:
 	.string "It not only inflicts damage by dropping\n"
 	.string "rocks, it also lowers [Speed].\p"
 	.string "If you use a TM, it instantly teaches\n"
-	.string "the move to a [Pokémon].\p"
+	.string "the move to a D★Frag.\p"
 	.string "Remember, a TM can be used only once,\n"
 	.string "so think before you use it.$"
 
@@ -266,7 +266,7 @@ RustboroCity_Gym_Text_RoxanneRematchDefeat:
 
 RustboroCity_Gym_Text_RoxannePostRematch:
 	.string "[Roxanne]: I still have much to learn\n"
-	.string "when it comes to battling [Pokémon].\p"
+	.string "when it comes to battling D★Frag.\p"
 	.string "That awareness makes me love battling\n"
 	.string "all that much more!$"
 
@@ -278,6 +278,6 @@ RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons:
 	.string "I would like to see how much better\n"
 	.string "we've become…\p"
 	.string "Oh, no…\n"
-	.string "You only have one [Pokémon] with you?\p"
+	.string "You only have one D★Frag with you?\p"
 	.string "Please return with at least one more\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"

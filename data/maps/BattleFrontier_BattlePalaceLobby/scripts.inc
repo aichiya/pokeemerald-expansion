@@ -395,13 +395,13 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
 	.string "the usual way, except with one crucial\l"
 	.string "rule that must be obeyed.\p"
 	.string "[Trainers] are permitted only to switch\n"
-	.string "their [Pokémon] in and out.\p"
+	.string "their D★Frag in and out.\p"
 	.string "[Trainers] are otherwise forbidden to\n"
-	.string "command their [Pokémon].\p"
-	.string "The [Pokémon] are to behave according\n"
+	.string "command their D★Frag.\p"
+	.string "The D★Frag are to behave according\n"
 	.string "to their nature and battle on their own.\p"
 	.string "You must put your trust in your\n"
-	.string "[Pokémon] and watch over them.\p"
+	.string "D★Frag and watch over them.\p"
 	.string "If you achieve the honor of beating\n"
 	.string "seven [Trainers] in succession,\l"
 	.string "we will present you with Battle Points.\p"
@@ -412,7 +412,7 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
 
 BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified:
 	.string "When you have fortified your heart\n"
-	.string "and [Pokémon], you must return.$"
+	.string "and D★Frag, you must return.$"
 
 BattleFrontier_BattlePalaceLobby_Text_WhichChallenge:
 	.string "There are two [Battle Halls],\n"
@@ -421,11 +421,11 @@ BattleFrontier_BattlePalaceLobby_Text_WhichChallenge:
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50:
 	.string "Sigh…\p"
-	.string "You do not have the three [Pokémon]\n"
+	.string "You do not have the three D★Frag\n"
 	.string "required for the challenge.\p"
 	.string "To enter, you must provide three\n"
-	.string "different kinds of [Pokémon].\p"
-	.string "These [Pokémon] must all be of\n"
+	.string "different kinds of D★Frag.\p"
+	.string "These D★Frag must all be of\n"
 	.string "Level 50 or lower.\p"
 	.string "They also must not be holding\n"
 	.string "the same kinds of items.\p"
@@ -437,17 +437,17 @@ BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsEnd:
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Sigh…\p"
-	.string "You do not have the three [Pokémon]\n"
+	.string "You do not have the three D★Frag\n"
 	.string "required for the challenge.\p"
 	.string "To enter, you must provide three\n"
-	.string "different kinds of [Pokémon].\p"
+	.string "different kinds of D★Frag.\p"
 	.string "They also must not be holding\n"
 	.string "the same kinds of items.\p"
 	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons:
 	.string "Good. Now, you must select your\n"
-	.string "three [Pokémon].$"
+	.string "three D★Frag.$"
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2:
 	.string "I must save before I show you to\n"
@@ -459,14 +459,14 @@ BattleFrontier_BattlePalaceLobby_Text_FollowMe:
 
 BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded:
 	.string "I feel privileged for having seen\n"
-	.string "your [Pokémon]'s exploits.\p"
+	.string "your D★Frag's exploits.\p"
 	.string "The results will be recorded.\n"
 	.string "I must ask you to briefly wait.$"
 
 BattleFrontier_BattlePalaceLobby_Text_FirmTrueBondsFor7WinStreak:
 	.string "To achieve a 7-win streak…\p"
 	.string "The bonds that bind your heart with\n"
-	.string "your [Pokémon] seem firm and true.$"
+	.string "your D★Frag seem firm and true.$"
 
 BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded:
 	.string "Your feat will be recorded.\n"
@@ -504,7 +504,7 @@ BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize:
 
 BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
 	.string "For a hardy fellow like me,\n"
-	.string "hardy [Pokémon] are the best.\p"
+	.string "hardy D★Frag are the best.\p"
 	.string "Offense is the best defense!\n"
 	.string "A relentless attack is the ultimate!\p"
 	.string "But that's not what I wanted to chat\n"
@@ -512,7 +512,7 @@ BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
 	.string "Every so often a really cute lady\n"
 	.string "swings by here.\p"
 	.string "She says that she can tell what\n"
-	.string "[Pokémon] are thinking.\p"
+	.string "D★Frag are thinking.\p"
 	.string "I don't know about that part,\n"
 	.string "but she is really cute.\p"
 	.string "Huh?\n"
@@ -520,19 +520,19 @@ BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
 
 BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere:
 	.string "Hmm…\p"
-	.string "It appears that the nature of [Pokémon]\n"
+	.string "It appears that the nature of D★Frag\n"
 	.string "and the moves that they have been\l"
 	.string "taught are the keys to battle here.\p"
 	.string "To be more precise, it's how well\n"
 	.string "the moves match the nature of\l"
-	.string "the [Pokémon].\p"
-	.string "If your [Pokémon] is in trouble and\n"
+	.string "the D★Frag.\p"
+	.string "If your D★Frag is in trouble and\n"
 	.string "unable to live up to its potential,\l"
 	.string "you may need to examine how well\l"
 	.string "its moves match its nature.$"
 
 BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms:
-	.string "My [Pokémon] is usually very docile.\p"
+	.string "My D★Frag is usually very docile.\p"
 	.string "But when it's in a [Battle Hall],\n"
 	.string "it sometimes seems to become\l"
 	.string "transformed into something wicked!\p"
@@ -540,7 +540,7 @@ BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms:
 	.string "It's shocking, even.$"
 
 BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway:
-	.string "I wonder what sort of nature a [Pokémon]\n"
+	.string "I wonder what sort of nature a D★Frag\n"
 	.string "would have if it favored enfeebling its\l"
 	.string "opponents and chipping away slowly.\p"
 	.string "I'd be surprised if it was a [Lax] nature.\p"
@@ -565,13 +565,13 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge:
 	.string "the usual way, except with one crucial\l"
 	.string "rule that must be obeyed.\p"
 	.string "[Trainers] are permitted only to switch\n"
-	.string "their [Pokémon] in and out.\p"
+	.string "their D★Frag in and out.\p"
 	.string "[Trainers] are otherwise forbidden to\n"
-	.string "command their [Pokémon].\p"
-	.string "The [Pokémon] are to behave according\n"
+	.string "command their D★Frag.\p"
+	.string "The D★Frag are to behave according\n"
 	.string "to their nature and battle on their own.\p"
 	.string "You must put your trust in your\n"
-	.string "[Pokémon] and watch over them.\p"
+	.string "D★Frag and watch over them.\p"
 	.string "If you achieve the honor of beating\n"
 	.string "seven [Trainers] in succession,\l"
 	.string "we will present you with Battle Points.\p"
@@ -586,7 +586,7 @@ BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers:
 
 BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints:
 	.string "In honor of the bond you share with\n"
-	.string "your [Pokémon], we present you with\l"
+	.string "your D★Frag, we present you with\l"
 	.string "these Battle Point(s).$"
 
 BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch:
@@ -601,20 +601,20 @@ BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading:
 	.string "Which heading do you want to read?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics:
-	.string "Here, [Pokémon] are required to think\n"
+	.string "Here, D★Frag are required to think\n"
 	.string "and battle by themselves.\p"
-	.string "Unlike in the wild, [Pokémon] that live\n"
+	.string "Unlike in the wild, D★Frag that live\n"
 	.string "with people behave differently\l"
 	.string "depending on their nature.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature:
-	.string "Depending on its nature, a [Pokémon]\n"
+	.string "Depending on its nature, a D★Frag\n"
 	.string "may prefer to attack no matter what.\p"
-	.string "Another [Pokémon] may prefer to protect\n"
+	.string "Another D★Frag may prefer to protect\n"
 	.string "itself from any harm.\p"
 	.string "Yet another may enjoy vexing or\n"
 	.string "confounding its foes.\p"
-	.string "Due to its nature, a [Pokémon]\n"
+	.string "Due to its nature, a D★Frag\n"
 	.string "will have favorite moves that it is good\l"
 	.string "at using.\p"
 	.string "It may also dislike certain moves that\n"
@@ -630,22 +630,22 @@ BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves:
 	.string "moves that may enfeeble the foes with\l"
 	.string "stat problems including poison and \l"
 	.string "paralysis.\p"
-	.string "[Pokémon] will consider using moves in\n"
+	.string "D★Frag will consider using moves in\n"
 	.string "these three categories.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered:
 	.string "When not under command by its [Trainer],\n"
-	.string "a [Pokémon] may be unable to effectively\l"
+	.string "a D★Frag may be unable to effectively\l"
 	.string "use certain moves.\p"
-	.string "A [Pokémon] is not good at using any\n"
+	.string "A D★Frag is not good at using any\n"
 	.string "move that it dislikes.\p"
-	.string "If a [Pokémon] only knows moves that\n"
+	.string "If a D★Frag only knows moves that\n"
 	.string "do not match its nature, it will often\l"
 	.string "be unable to live up to its potential.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger:
-	.string "Depending on its nature, a [Pokémon] may\n"
+	.string "Depending on its nature, a D★Frag may\n"
 	.string "start using moves that don't match its\l"
 	.string "nature when it is in trouble.\p"
-	.string "If a [Pokémon] begins behaving oddly\n"
+	.string "If a D★Frag begins behaving oddly\n"
 	.string "in a pinch, watch it carefully.$"

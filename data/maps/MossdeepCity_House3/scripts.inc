@@ -29,7 +29,7 @@ MossdeepCity_House3_Text_YouWantSuperRod:
 	.string "Hey there, [Trainer]!\n"
 	.string "A [Super Rod] really is super!\p"
 	.string "Say all you want, but this baby can\n"
-	.string "catch [Pokémon] off the seafloor!\p"
+	.string "catch D★Frag off the seafloor!\p"
 	.string "What do you think?\n"
 	.string "You want it, don't you?$"
 
@@ -46,5 +46,5 @@ MossdeepCity_House3_Text_DontYouLikeToFish:
 	.string "Don't you like to fish?$"
 
 MossdeepCity_House3_Text_GoAfterSeafloorPokemon:
-	.string "Go after the seafloor [Pokémon] with\n"
+	.string "Go after the seafloor D★Frag with\n"
 	.string "your [Super Rod].$"

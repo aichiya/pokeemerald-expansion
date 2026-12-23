@@ -63,11 +63,11 @@ EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
 	.string "I'm [Phoebe] of the [Elite Four].\n"
 	.string "I did my training on [Mt. Pyre].\p"
 	.string "While I trained, I gained the ability\n"
-	.string "to commune with [Ghost]-type [Pokémon].\p"
-	.string "Yes, the bond I developed with [Pokémon]\n"
+	.string "to commune with [Ghost]-type D★Frag.\p"
+	.string "Yes, the bond I developed with D★Frag\n"
 	.string "is extremely tight.\p"
 	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my [Pokémon]!$"
+	.string "even inflict damage on my D★Frag!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
 	.string "Oh, darn.\n"
@@ -75,7 +75,7 @@ EverGrandeCity_PhoebesRoom_Text_Defeat:
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
 	.string "There's a definite bond between you\n"
-	.string "and your [Pokémon], too.\p"
+	.string "and your D★Frag, too.\p"
 	.string "I didn't recognize it, so it's only\n"
 	.string "natural that I lost.\p"
 	.string "Yup, I'd like to see how far your bond\n"

@@ -287,13 +287,13 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "[May]: Let's see… The [Pokémon] found\n"
+	.string "[May]: Let's see… The D★Frag found\n"
 	.string "on [Route 103] include…$"
 
 Route103_Text_MayLetsBattle:
 	.string "Oh, hi, {PLAYER}{KUN}!\p"
 	.string "…Oh, I see, my dad gave you\n"
-	.string "a [Pokémon] as a gift.\p"
+	.string "a D★Frag as a gift.\p"
 	.string "Since we're here, let's have a quick\n"
 	.string "battle!\p"
 	.string "I'll give you a taste of what being\n"
@@ -306,10 +306,10 @@ Route103_Text_MayDefeated:
 Route103_Text_MayTimeToHeadBack:
 	.string "[May]: I think I know why my dad has\n"
 	.string "an eye out for you now.\p"
-	.string "I mean, you just got that [Pokémon],\n"
+	.string "I mean, you just got that D★Frag,\n"
 	.string "but it already likes you.\p"
 	.string "You might be able to befriend any\n"
-	.string "kind of [Pokémon] easily.\p"
+	.string "kind of D★Frag easily.\p"
 	.string "Well, it's time to head back to\n"
 	.string "the [Lab].$"
 
@@ -319,7 +319,7 @@ Route103_Text_BrendanRoute103Pokemon:
 
 Route103_Text_BrendanLetsBattle:
 	.string "Hey, it's {PLAYER}!\p"
-	.string "…Oh, yeah, Dad gave you a [Pokémon].\p"
+	.string "…Oh, yeah, Dad gave you a D★Frag.\p"
 	.string "Since we're here, how about a little\n"
 	.string "battle?\p"
 	.string "I'll teach you what being a [Trainer]'s\n"
@@ -332,14 +332,14 @@ Route103_Text_BrendanTimeToHeadBack:
 	.string "[Brendan]: I think I get it.\n"
 	.string "I think I know why my dad has his eye\l"
 	.string "out for you now.\p"
-	.string "Look, your [Pokémon] already likes you,\n"
+	.string "Look, your D★Frag already likes you,\n"
 	.string "even though you just got it.\p"
 	.string "{PLAYER}, I get the feeling that you\n"
-	.string "could befriend any [Pokémon] with ease.\p"
+	.string "could befriend any D★Frag with ease.\p"
 	.string "We should head back to the [Lab].$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "My [Pokémon] is staggeringly tired…\n"
+	.string "My D★Frag is staggeringly tired…\n"
 	.string "I should have brought a [Potion]…$"
 
 Route103_Text_ShortcutToOldale:

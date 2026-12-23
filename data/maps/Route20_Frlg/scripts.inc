@@ -39,7 +39,7 @@ Route20_Text_BarryDefeat::
 	.string "Splash!$"
 
 Route20_Text_BarryPostBattle::
-	.string "I wish I could ride my [Pokémon].\n"
+	.string "I wish I could ride my D★Frag.\n"
 	.string "I bet you're not tired.$"
 
 Route20_Text_ShirleyIntro::
@@ -81,10 +81,10 @@ Route20_Text_DeanDefeat::
 
 Route20_Text_DeanPostBattle::
 	.string "I should've been buffing up my\n"
-	.string "[Pokémon], not me!$"
+	.string "D★Frag, not me!$"
 
 Route20_Text_DarrinIntro::
-	.string "Why are you riding a [Pokémon]?\n"
+	.string "Why are you riding a D★Frag?\n"
 	.string "Can't you swim?$"
 
 Route20_Text_DarrinDefeat::
@@ -92,10 +92,10 @@ Route20_Text_DarrinDefeat::
 	.string "Torpedoed!$"
 
 Route20_Text_DarrinPostBattle::
-	.string "Riding a [Pokémon] sure looks fun!$"
+	.string "Riding a D★Frag sure looks fun!$"
 
 Route20_Text_RogerIntro::
-	.string "I rode my bird [Pokémon] here.$"
+	.string "I rode my bird D★Frag here.$"
 
 Route20_Text_RogerDefeat::
 	.string "Oh, no!\n"
@@ -124,14 +124,14 @@ Route20_Text_MissyDefeat::
 	.string "I'm so disappointed!$"
 
 Route20_Text_MissyPostBattle::
-	.string "[Pokémon] have taken over an\n"
+	.string "D★Frag have taken over an\n"
 	.string "abandoned mansion on [Cinnabar].\p"
-	.string "They call it the [Pokémon Mansion]\n"
+	.string "They call it the D★Frag [Mansion]\n"
 	.string "now.$"
 
 Route20_Text_MelissaIntro::
 	.string "[Cinnabar], in the west, has a [Lab]\n"
-	.string "for [Pokémon].\p"
+	.string "for D★Frag.\p"
 	.string "My daddy works there.$"
 
 Route20_Text_MelissaDefeat::
@@ -147,7 +147,7 @@ Route20_Text_SeafoamIslands::
 	.string "[Seafoam Islands]$"
 
 Route20_Text_MistyTrainsHere::
-	.string "Strong [Trainers] and [Water Pokémon]\n"
+	.string "Strong [Trainers] and [Water] D★Frag\n"
 	.string "are common sights in these parts.\p"
 	.string "They say that [Misty] of the\n"
 	.string "[Cerulean Gym] trains here.$"

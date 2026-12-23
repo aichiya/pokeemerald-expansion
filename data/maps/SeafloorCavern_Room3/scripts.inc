@@ -38,9 +38,9 @@ SeafloorCavern_Room3_Text_ShellyPostBattle:
 
 SeafloorCavern_Room3_Text_Grunt5Intro:
 	.string "For our dream to become real, we need\n"
-	.string "the power of [Pokémon].\p"
+	.string "the power of D★Frag.\p"
 	.string "But meddlers like you use the power of\n"
-	.string "[Pokémon] to mess with us even at\l"
+	.string "D★Frag to mess with us even at\l"
 	.string "a place like this!\p"
 	.string "Life just doesn't work the way we\n"
 	.string "need it to!$"

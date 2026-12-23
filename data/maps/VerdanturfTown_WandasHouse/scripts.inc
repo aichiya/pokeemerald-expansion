@@ -87,7 +87,7 @@ VerdanturfTown_WandasHouse_Text_StrongerSpeech:
 	.string "not feeling down anymore.\p"
 	.string "Because I have a new purpose in life.\n"
 	.string "Together with my [Ralts], I'm going\l"
-	.string "to challenge [Pokémon Gyms] and become\l"
+	.string "to challenge D★Frag [Gyms] and become\l"
 	.string "a great [Trainer].\p"
 	.string "Please watch me, {PLAYER}.\n"
 	.string "I'm going to be stronger than you.\p"
@@ -108,7 +108,7 @@ VerdanturfTown_WandasHouse_Text_WallysNextDoor:
 	.string "This natural environment is doing\n"
 	.string "wonders for [Wally]'s health.\p"
 	.string "Maybe it's not just the environment.\n"
-	.string "It could be [Pokémon] that are giving\l"
+	.string "It could be D★Frag that are giving\l"
 	.string "the boy hope.$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
@@ -136,7 +136,7 @@ VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
 	.string "[Wanda]: Don't worry about [Wally].\n"
 	.string "He'll be just fine.\p"
 	.string "I know my little cousin, and he has\n"
-	.string "[Pokémon] with him, too.$"
+	.string "D★Frag with him, too.$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
 	.string "Thanks to you, I can see my girlfriend\n"

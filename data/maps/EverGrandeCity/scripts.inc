@@ -33,4 +33,4 @@ EverGrandeCity_Text_EnteringPokemonLeague:
 EverGrandeCity_Text_CitySign:
 	.string "[Ever Grande City]\p"
 	.string "“The paradise of flowers, the sea,\n"
-	.string "and [Pokémon].”$"
+	.string "and D★Frag.”$"

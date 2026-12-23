@@ -373,15 +373,15 @@ MossdeepCity_Gym_Text_GymGuideAdvice:
 	.string "Yo, how's it going, [Champion]-bound\n"
 	.string "{PLAYER}?\p"
 	.string "The [Gym Leaders] here use\n"
-	.string "[Psychic]-type [Pokémon].\p"
+	.string "[Psychic]-type D★Frag.\p"
 	.string "If you go up against them with\n"
-	.string "[Fighting]- or [Poison]-type [Pokémon],\l"
+	.string "[Fighting]- or [Poison]-type D★Frag,\l"
 	.string "they'll inflict horrible damage!\p"
 	.string "Plus, they'll come at you with\n"
 	.string "outstanding combination attacks.\p"
 	.string "If you want to win, you'll need to show\n"
 	.string "them how tight you are with your\l"
-	.string "[Pokémon]. Go for it!$"
+	.string "D★Frag. Go for it!$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
 	.string "Wow, you're astounding!\n"
@@ -419,7 +419,7 @@ MossdeepCity_Gym_Text_BlakeIntro:
 	.string "Sometimes, I'm out of sync…$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "My [Pokémon] battling skills are out\n"
+	.string "My D★Frag battling skills are out\n"
 	.string "of sync, too!$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
@@ -540,7 +540,7 @@ MossdeepCity_Gym_Text_MaceyPostBattle:
 
 MossdeepCity_Gym_Text_NicholasIntro:
 	.string "Wroooar! Have a taste of my super\n"
-	.string "[Pokémon] hard-battling power!$"
+	.string "D★Frag hard-battling power!$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
 	.string "Oh!\n"
@@ -548,7 +548,7 @@ MossdeepCity_Gym_Text_NicholasDefeat:
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
 	.string "All right! I think I'll develop a special\n"
-	.string "invincible [Pokémon] power next.$"
+	.string "invincible D★Frag power next.$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
 	.string "[Tate]: Hehehe… Were you surprised?\p"
@@ -576,7 +576,7 @@ MossdeepCity_Gym_Text_ReceivedMindBadge:
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
 	.string "[Tate]: The [Mind Badge] enhances the\n"
-	.string "[Sp. Atk] and [Sp. Def] of [Pokémon].\p"
+	.string "[Sp. Atk] and [Sp. Def] of D★Frag.\p"
 	.string "[Liza]: It also lets you use the HM move\n"
 	.string "[Dive] outside of battle.\p"
 	.string "[Tate]: You should also take this, too.$"
@@ -587,7 +587,7 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 	.string "[Tate]: It raises [Sp. Atk] and…\n"
 	.string "[Liza]: It raises [Sp. Def]!\p"
 	.string "[Tate]: It's a move that's perfect…\n"
-	.string "[Liza]: For [Psychic Pokémon]!\p"
+	.string "[Liza]: For [Psychic] D★Frag!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
@@ -596,7 +596,7 @@ MossdeepCity_Gym_Text_RegisteredTateAndLiza:
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
 	.string "[Tate]: Looks like the bond between you\n"
-	.string "and your [Pokémon] is far stronger than\l"
+	.string "and your D★Frag is far stronger than\l"
 	.string "the bond that we share as twins.\p"
 	.string "[Liza]: You will become even stronger!\n"
 	.string "We've battled you, so we know.$"
@@ -605,10 +605,10 @@ MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
 	.string "[Tate]: Hehehe… Were you surprised?\p"
 	.string "[Liza]: That there are two [Gym Leaders]?\p"
 	.string "[Tate]: Oops, you have only one…\n"
-	.string "[Liza]: [Pokémon] that can battle.\p"
+	.string "[Liza]: D★Frag that can battle.\p"
 	.string "[Tate]: We can't battle that way!\p"
 	.string "[Liza]: If you want to challenge us,\n"
-	.string "bring some more [Pokémon].$"
+	.string "bring some more D★Frag.$"
 
 MossdeepCity_Gym_Text_GymStatue:
 	.string "[Mossdeep City Pokémon Gym]$"
@@ -619,8 +619,8 @@ MossdeepCity_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
-	.string "[Tate]: [Pokémon]…\n"
-	.string "[Liza]: [Pokémon]…\p"
+	.string "[Tate]: D★Frag…\n"
+	.string "[Liza]: D★Frag…\p"
 	.string "[Tate]: By changing the party's mix…\n"
 	.string "[Liza]: The battle style changes.\p"
 	.string "[Tate]: But me…\n"
@@ -631,7 +631,7 @@ MossdeepCity_Gym_Text_TateAndLizaPreRematch:
 	.string "[Liza]: We'll show you again and again!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "[Tate]: You and your [Pokémon]…\n"
+	.string "[Tate]: You and your D★Frag…\n"
 	.string "[Liza]: It's as if you were siblings!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
@@ -647,7 +647,7 @@ MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
 	.string "[Liza]: To give us a rematch.\p"
 	.string "[Tate]: But…\n"
 	.string "[Liza]: For our match…\p"
-	.string "[Tate]: You brought just one [Pokémon]!\n"
-	.string "[Liza]: You brought just one [Pokémon]!\p"
+	.string "[Tate]: You brought just one D★Frag!\n"
+	.string "[Liza]: You brought just one D★Frag!\p"
 	.string "[Tate]: We need you to bring at least…\n"
-	.string "[Liza]: Two [Pokémon] when you come back.$"
+	.string "[Liza]: Two D★Frag when you come back.$"

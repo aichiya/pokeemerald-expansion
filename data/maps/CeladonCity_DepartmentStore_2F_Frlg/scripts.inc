@@ -61,7 +61,7 @@ CeladonCity_DepartmentStore_2F_TMs::
 	end
 
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
-	.string "[Super Repel] keeps weak [Pokémon] at\n"
+	.string "[Super Repel] keeps weak D★Frag at\n"
 	.string "bay…\p"
 	.string "Hmm, it's a more powerful [Repel].$"
 

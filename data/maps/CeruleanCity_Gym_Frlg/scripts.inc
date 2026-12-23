@@ -72,19 +72,19 @@ CeruleanCity_Gym_EventScript_GymStatuePostVictory::
 CeruleanCity_Gym_Text_MistyIntro::
 	.string "Hi, you're a new face!\p"
 	.string "Only those [Trainers] who have a\n"
-	.string "policy about [Pokémon] can turn pro.\p"
+	.string "policy about D★Frag can turn pro.\p"
 	.string "What is your approach when you\n"
-	.string "catch and train [Pokémon]?\p"
+	.string "catch and train D★Frag?\p"
 	.string "My policy is an all-out offensive\n"
-	.string "with [Water]-type [Pokémon]!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "with [Water]-type D★Frag!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CeruleanCity_Gym_Text_ExplainTM03::
 	.string "TM03 teaches [Water Pulse].\p"
-	.string "Use it on an aquatic [Pokémon]!$"
+	.string "Use it on an aquatic D★Frag!$"
 
 CeruleanCity_Gym_Text_ExplainCascadeBadge::
 	.string "The [Cascade Badge] makes all\n"
-	.string "[Pokémon] up to Lv. 30 obey.\p"
+	.string "D★Frag up to Lv. 30 obey.\p"
 	.string "That includes even outsiders you\n"
 	.string "got in trades.\p"
 	.string "There's more. You can now use [Cut]\n"
@@ -137,11 +137,11 @@ CeruleanCity_Gym_Text_GymGuyAdvice::
 	.string "Champ in the making!\p"
 	.string "Let me give you some advice!\p"
 	.string "The [Leader], [Misty], is a pro who\n"
-	.string "uses [Water]-type [Pokémon].\p"
+	.string "uses [Water]-type D★Frag.\p"
 	.string "You can drain all their water with\n"
-	.string "[Grass]-type [Pokémon].\p"
+	.string "[Grass]-type D★Frag.\p"
 	.string "Or, you might use [Electric]-type\n"
-	.string "[Pokémon] and zap them!$"
+	.string "D★Frag and zap them!$"
 
 CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
 	.string "You beat [Misty]!\n"

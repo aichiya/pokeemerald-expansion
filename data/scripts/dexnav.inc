@@ -33,15 +33,15 @@ sText_NotFoundNearby:
 	.string "Try looking in a different area!$"
 
 sText_TryMovingSlower:
-	.string "The D{STAR}FRAG got away!\n"
+	.string "The D★Frag got away!\n"
 	.string "Try moving more slowly.$"
 
 sText_PokemonGotAway:
-	.string "The D{STAR}FRAG got away!$"
+	.string "The D★Frag got away!$"
 
 sText_LostSignal:
 	.string "There is no reaction.\n"
 	.string "The signal was lost!$"
 
 sText_TooDark:
-	.string "It's too dark to search\nfor a D{STAR}FRAG!$"
+	.string "It's too dark to search\nfor a D★Frag!$"

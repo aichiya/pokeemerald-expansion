@@ -373,12 +373,12 @@ BattleFrontier_BattleArenaLobby_Text_ExplainChallenge:
 	.string "In the [Battle Arena], we undertake\n"
 	.string "the Set KO Tourney.\p"
 	.string "All participants enter with a team of\n"
-	.string "three [Pokémon].\p"
-	.string "The three [Pokémon] must be lined up in\n"
+	.string "three D★Frag.\p"
+	.string "The three D★Frag must be lined up in\n"
 	.string "the order in which they are to appear.\p"
-	.string "During battle, the [Pokémon] will appear\n"
+	.string "During battle, the D★Frag will appear\n"
 	.string "one at a time in the preset order.\p"
-	.string "Once a [Pokémon] enters battle, it must\n"
+	.string "Once a D★Frag enters battle, it must\n"
 	.string "remain out until the match is decided.\p"
 	.string "If a match remains undecided in\n"
 	.string "three turns, it goes to judging.\p"
@@ -401,14 +401,14 @@ BattleFrontier_BattleArenaLobby_Text_WhichLevelMode:
 
 BattleFrontier_BattleArenaLobby_Text_SelectThreeMons:
 	.string "Very well, now select your\n"
-	.string "three [Pokémon], please.$"
+	.string "three D★Frag, please.$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "My dear challenger!\p"
-	.string "You do not have the three [Pokémon]\n"
+	.string "You do not have the three D★Frag\n"
 	.string "required for entry.\p"
 	.string "To qualify, you must bring three\n"
-	.string "different kinds of [Pokémon].\p"
+	.string "different kinds of D★Frag.\p"
 	.string "They also must not hold the same\n"
 	.string "kinds of items.\p"
 	.string "[Eggs]{STR_VAR_1}.$"
@@ -419,11 +419,11 @@ BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsEnd:
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50:
 	.string "My dear challenger!\p"
-	.string "You do not have the three [Pokémon]\n"
+	.string "You do not have the three D★Frag\n"
 	.string "required for entry.\p"
 	.string "To qualify, you must bring three\n"
-	.string "different kinds of [Pokémon].\p"
-	.string "The three different [Pokémon]\n"
+	.string "different kinds of D★Frag.\p"
+	.string "The three different D★Frag\n"
 	.string "must all be Level 50 or lower.\p"
 	.string "They also must not hold the same\n"
 	.string "kinds of items.\p"
@@ -495,20 +495,20 @@ BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack:
 BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked:
 	.string "I won in judging!\p"
 	.string "Landing hits consistently on\n"
-	.string "the opponent's [Pokémon] worked!$"
+	.string "the opponent's D★Frag worked!$"
 
 BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw:
 	.string "Our match was declared a draw.\p"
 	.string "When we ran out of time, both my\n"
-	.string "[Pokémon] and the opponent's had about\l"
+	.string "D★Frag and the opponent's had about\l"
 	.string "the same amount of HP left.$"
 
 BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant:
 	.string "In the [Battle Arena], the order of\n"
-	.string "[Pokémon] is totally important.\p"
-	.string "For example, if your first [Pokémon]\n"
+	.string "D★Frag is totally important.\p"
+	.string "For example, if your first D★Frag\n"
 	.string "has certain type disadvantages,\l"
-	.string "try making your second [Pokémon] one\l"
+	.string "try making your second D★Frag one\l"
 	.string "with moves that are super effective\l"
 	.string "against the first one.\p"
 	.string "I think that will be a good way of\n"
@@ -528,8 +528,8 @@ BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules:
 	.string "If the outcome is not decided after\n"
 	.string "three turns, it goes to judging.\p"
 	.string "The [Referee] will choose the winner\n"
-	.string "based on how the [Pokémon] battled.\p"
-	.string "Also, a [Pokémon] cannot be switched out\n"
+	.string "based on how the D★Frag battled.\p"
+	.string "Also, a D★Frag cannot be switched out\n"
 	.string "until its battle's outcome is decided.$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainMindRules:
@@ -543,7 +543,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainMindRules:
 BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 	.string "The second judging factor is “Skill.”\n"
 	.string "This factor evaluates how effectively\l"
-	.string "[Pokémon] moves were used.\p"
+	.string "D★Frag moves were used.\p"
 	.string "If a move worked successfully,\n"
 	.string "the Skill rating goes up.\p"
 	.string "If a move failed, the Skill rating\n"
@@ -555,7 +555,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 	.string "The Skill rating will not go up for\n"
 	.string "moves such as [Protect] and [Detect].\p"
 	.string "If the opponent used [Protect] or\n"
-	.string "[Detect], and your [Pokémon] failed to\l"
+	.string "[Detect], and your D★Frag failed to\l"
 	.string "hit with a move, its Skill rating will not\l"
 	.string "go down.$"
 
@@ -564,7 +564,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules:
 	.string "This factor is based on how much HP\l"
 	.string "remained at the end of a battle.\p"
 	.string "The rating takes into account how much\n"
-	.string "HP a [Pokémon] had at the start of\l"
+	.string "HP a D★Frag had at the start of\l"
 	.string "battle, and what remained at the end.$"
 
 BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon:

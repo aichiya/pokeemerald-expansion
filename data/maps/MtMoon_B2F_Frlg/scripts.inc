@@ -152,14 +152,14 @@ MtMoon_B2F_Text_ThenThisFossilIsMine::
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
 	.string "Far away, on [Cinnabar Island],\n"
-	.string "there's a [Pokémon Lab].\p"
+	.string "there's a D★Frag [Lab].\p"
 	.string "They do research on regenerating\n"
 	.string "fossils.$"
 
 MtMoon_B2F_Text_Grunt1Intro::
 	.string "We, [Team Rocket], shall find the\n"
 	.string "fossils!\p"
-	.string "Reviving [Pokémon] from them will\n"
+	.string "Reviving D★Frag from them will\n"
 	.string "earn us huge riches!$"
 
 MtMoon_B2F_Text_Grunt1Defeat::
@@ -171,7 +171,7 @@ MtMoon_B2F_Text_Grunt1PostBattle::
 	.string "[Team Rocket] will blacklist you!$"
 
 MtMoon_B2F_Text_Grunt2Intro::
-	.string "We, [Team Rocket], are [Pokémon]\n"
+	.string "We, [Team Rocket], are D★Frag\n"
 	.string "gangsters!\l"
 	.string "We strike fear with our strength!$"
 
@@ -202,7 +202,7 @@ MtMoon_B2F_Text_Grunt4Defeat::
 	.string "I'm steamed!$"
 
 MtMoon_B2F_Text_Grunt4PostBattle::
-	.string "[Pokémon] lived here long before\n"
+	.string "D★Frag lived here long before\n"
 	.string "people came.$"
 
 MtMoon_B2F_Text_YouWantDomeFossil::

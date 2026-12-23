@@ -460,7 +460,7 @@ MauvilleCity_EventScript_RegisterWallyCall::
 	end
 
 MauvilleCity_Text_UncleHesTooPeppy:
-	.string "[Uncle]: It's because of [Pokémon] that\n"
+	.string "[Uncle]: It's because of D★Frag that\n"
 	.string "this boy's got more pep, I suppose…\l"
 	.string "But he's become a bit too peppy…$"
 
@@ -472,7 +472,7 @@ MauvilleCity_Text_WallyWantToChallengeGym:
 
 MauvilleCity_Text_UncleYourePushingIt:
 	.string "[Uncle]: Now hold on, [Wally].\p"
-	.string "Since you started living with [Pokémon],\n"
+	.string "Since you started living with D★Frag,\n"
 	.string "you have grown quite a lot stronger.\p"
 	.string "But don't you think you're pushing it\n"
 	.string "to suddenly challenge a [Gym]?$"
@@ -523,7 +523,7 @@ MauvilleCity_Text_WallyIllGoBackToVerdanturf:
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
 	.string "{PLAYER}, thank you.\n"
 	.string "Being a [Trainer] is tough, isn't it?\p"
-	.string "It's not enough just to have [Pokémon]\n"
+	.string "It's not enough just to have D★Frag\n"
 	.string "and make them battle. That isn't what\l"
 	.string "being a real [Trainer] is about.$"
 
@@ -539,7 +539,7 @@ MauvilleCity_Text_UncleVisitUsSometime:
 	.string "[Uncle]: {PLAYER}{KUN}, it just dawned on me\n"
 	.string "that you must be the [Trainer] who kept\l"
 	.string "an eye out for [Wally] when he caught\l"
-	.string "his [Pokémon].\p"
+	.string "his D★Frag.\p"
 	.string "Why don't you visit us in [Verdanturf]\n"
 	.string "sometime?\l"
 	.string "I'm sure [Wally] would enjoy it.$"
@@ -567,7 +567,7 @@ MauvilleCity_Text_ScottYouDidntHoldBack:
 	.string "aren't you?\p"
 	.string "But you didn't hold anything back\n"
 	.string "and beat him impressively.\p"
-	.string "Yeah! That's what a real [Pokémon]\n"
+	.string "Yeah! That's what a real D★Frag\n"
 	.string "battle is all about!\p"
 	.string "I idolize [Trainers] like that!\p"
 	.string "… … … … … …\n"
@@ -610,9 +610,9 @@ MauvilleCity_Text_WattsonYoungTakeCharge:
 	.string "the young step up and take charge!$"
 
 MauvilleCity_Text_NurseHurtMonBackToHealth:
-	.string "You know, it's cool to have [Pokémon]\n"
+	.string "You know, it's cool to have D★Frag\n"
 	.string "battles and stuff…\p"
-	.string "But if your [Pokémon] gets hurt,\n"
+	.string "But if your D★Frag gets hurt,\n"
 	.string "you have to nurse it back to health.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
@@ -628,7 +628,7 @@ MauvilleCity_Text_RydelVeryGenerous:
 
 MauvilleCity_Text_PokemonCanJumpYouOnBike:
 	.string "Even if you're riding a [Bike],\n"
-	.string "wild [Pokémon] could jump you.$"
+	.string "wild D★Frag could jump you.$"
 
 MauvilleCity_Text_CitySign:
 	.string "[Mauville City]\n"

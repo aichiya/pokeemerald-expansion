@@ -161,7 +161,7 @@ SilphCo_11F_Text_ThatsOurSecretPrototype::
 	.string "anywhere.\p"
 	.string "It's our secret prototype [Master]\n"
 	.string "[Ball].\p"
-	.string "It will catch any [Pokémon] without\n"
+	.string "It will catch any D★Frag without\n"
 	.string "fail!\p"
 	.string "You should be quiet about using it,\n"
 	.string "though.$"
@@ -193,7 +193,7 @@ SilphCo_11F_Text_GiovanniPostBattle::
 	.string "You ruined our plans for [Silph]!\p"
 	.string "But, [Team Rocket] will never fall!\p"
 	.string "{PLAYER}! Never forget that all\n"
-	.string "[Pokémon] exist for [Team Rocket]!\p"
+	.string "D★Frag exist for [Team Rocket]!\p"
 	.string "I must go, but I shall return!$"
 
 SilphCo_11F_Text_Grunt2Intro::
@@ -217,10 +217,10 @@ SilphCo_11F_Text_Grunt1Defeat::
 
 SilphCo_11F_Text_Grunt1PostBattle::
 	.string "Watch your step…\n"
-	.string "My [Boss] likes his [Pokémon] tough!$"
+	.string "My [Boss] likes his D★Frag tough!$"
 
 SilphCo_11F_Text_MonitorHasMonsOnIt::
-	.string "The monitor has [Pokémon] on it!$"
+	.string "The monitor has D★Frag on it!$"
 
 SilphCo_11F_Text_FloorSign::
 	.string "[Silph Co. Head Office]\n"

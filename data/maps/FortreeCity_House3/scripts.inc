@@ -10,11 +10,11 @@ FortreeCity_House3_EventScript_SchoolKidM::
 	end
 
 FortreeCity_House3_Text_MetStevenHadAmazingPokemon:
-	.string "While speaking about [Pokédexes],\n"
+	.string "While speaking about NCꕤPDA,\n"
 	.string "I remembered something.\p"
 	.string "I met this [Trainer], [Steven], when\n"
 	.string "I was searching for rare stones.\p"
-	.string "Hoo, boy, he had some amazing [Pokémon]\n"
+	.string "Hoo, boy, he had some amazing D★Frag\n"
 	.string "with him.\p"
 	.string "They weren't just rare, they were\n"
 	.string "trained to terrifying extremes!\p"
@@ -24,5 +24,5 @@ FortreeCity_House3_Text_MetStevenHadAmazingPokemon:
 FortreeCity_House3_Text_OhYouHavePokedex:
 	.string "What's that thing you have there?\p"
 	.string "… … … … … …\p"
-	.string "Oh, it's called a [Pokédex]?\n"
+	.string "Oh, it's called a NCꕤPDA?\n"
 	.string "It's really awesome!$"

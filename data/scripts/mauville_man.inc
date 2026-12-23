@@ -368,30 +368,30 @@ MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory::
 	.string "never refuse a chance to battle!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle::
-	.string "The [Pokémon]-Catching [Trainer]$"
+	.string "The D★Frag-Catching [Trainer]$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction::
-	.string "Caught [Pokémon]$"
+	.string "Caught D★Frag$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
 	.string "This [Trainer] caught\n"
-	.string "{STR_VAR_1} [Pokémon]!\p"
+	.string "{STR_VAR_1} D★Frag!\p"
 	.string "{STR_VAR_3} is a legendary catcher of\n"
-	.string "wild [Pokémon]!$"
+	.string "wild D★Frag!$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle::
 	.string "The Fishing [Trainer]$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction::
-	.string "Caught [Pokémon] with a [Rod]$"
+	.string "Caught D★Frag with a [Rod]$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
 	.string "This [Trainer] caught\n"
-	.string "{STR_VAR_1} [Pokémon] while fishing!\p"
+	.string "{STR_VAR_1} D★Frag while fishing!\p"
 	.string "{STR_VAR_3} is a legendary fishing\n"
 	.string "expert!$"
 
@@ -404,7 +404,7 @@ MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction::
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] hatched {STR_VAR_1} [Pokémon]\n"
+	.string "This [Trainer] hatched {STR_VAR_1} D★Frag\n"
 	.string "from [Eggs]!\p"
 	.string "{STR_VAR_3} is a legendary warmer\n"
 	.string "of [Eggs]!$"
@@ -413,40 +413,40 @@ MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle::
 	.string "The Evolver [Trainer]$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction::
-	.string "Evolved [Pokémon]$"
+	.string "Evolved D★Frag$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] made {STR_VAR_1} [Pokémon]\n"
+	.string "This [Trainer] made {STR_VAR_1} D★Frag\n"
 	.string "evolve!\p"
 	.string "{STR_VAR_3} is the ultimate evolver\n"
-	.string "of [Pokémon]!$"
+	.string "of D★Frag!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle::
-	.string "The [Pokémon Center]-Loving [Trainer]$"
+	.string "The D★Frag [Center]-Loving [Trainer]$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction::
-	.string "Used [Pokémon Centers]$"
+	.string "Used D★Frag [Centers]$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] healed [Pokémon]\n"
-	.string "{STR_VAR_1} times at [Pokémon Centers]!\p"
+	.string "This [Trainer] healed D★Frag\n"
+	.string "{STR_VAR_1} times at D★Frag [Centers]!\p"
 	.string "There could be no greater lover of\n"
-	.string "[Pokémon Centers] than {STR_VAR_3}!$"
+	.string "D★Frag [Centers] than {STR_VAR_3}!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle::
 	.string "The Homebody [Trainer]$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction::
-	.string "Rested [Pokémon] at home$"
+	.string "Rested D★Frag at home$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] healed [Pokémon]\n"
+	.string "This [Trainer] healed D★Frag\n"
 	.string "{STR_VAR_1} times at home!\p"
 	.string "There could be no more of a homebody\n"
 	.string "than {STR_VAR_3}!$"
@@ -603,7 +603,7 @@ MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory::
 	.string "This [Trainer] entered [Contests]\n"
 	.string "{STR_VAR_1} times!\p"
 	.string "{STR_VAR_3} must love showing off\n"
-	.string "[Pokémon] to others!$"
+	.string "D★Frag to others!$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle::
 	.string "The [Contest] Master$"
@@ -662,18 +662,18 @@ MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory::
 	.string "attract rain!$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle::
-	.string "The Avid [Pokédex] Reader$"
+	.string "The Avid NCꕤPDA Reader$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction::
-	.string "Checked a [Pokédex]$"
+	.string "Checked a NCꕤPDA$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] checked a [Pokédex]\n"
+	.string "This [Trainer] checked a NCꕤPDA\n"
 	.string "{STR_VAR_1} times!\p"
 	.string "{STR_VAR_3} must love inspecting\n"
-	.string "[Pokémon] in a [Pokédex]!$"
+	.string "D★Frag in a NCꕤPDA!$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle::
 	.string "The [Ribbon] Collector$"
@@ -731,32 +731,32 @@ MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory::
 	.string "who's conscious of the time.$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle::
-	.string "The [Pokémon Lottery] Wizard$"
+	.string "The D★Frag [Lottery] Wizard$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction::
-	.string "Won [Pokémon Lotteries]$"
+	.string "Won D★Frag [Lotteries]$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] won [Pokémon Lotteries]\n"
+	.string "This [Trainer] won D★Frag [Lotteries]\n"
 	.string "{STR_VAR_1} times!\p"
 	.string "{STR_VAR_3} must have many friends\n"
-	.string "to trade [Pokémon] with!$"
+	.string "to trade D★Frag with!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle::
 	.string "The [Day Care]-Using Trainer$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction::
-	.string "Left [Pokémon] at the [Day Care]$"
+	.string "Left D★Frag at the [Day Care]$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory::
 	.string "This is a tale of a [Trainer]\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] left [Pokémon] with the\n"
+	.string "This [Trainer] left D★Frag with the\n"
 	.string "[Day Care] {STR_VAR_1} times!\p"
 	.string "{STR_VAR_3} must be a real go-getter\n"
-	.string "who raises [Pokémon] aggressively!$"
+	.string "who raises D★Frag aggressively!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle::
 	.string "The [Cable Car]-Loving [Trainer]$"

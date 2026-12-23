@@ -148,7 +148,7 @@ SaffronCity_Text_WatchWhereYoureWalking::
 
 SaffronCity_Text_WeCanExploitMonsAroundWorld::
 	.string "With [Silph] under control, we can\n"
-	.string "exploit [Pokémon] around the world!\p"
+	.string "exploit D★Frag around the world!\p"
 	.string "We'll get stinking rich, yeahah!$"
 
 SaffronCity_Text_YouBeatTeamRocket::
@@ -197,7 +197,7 @@ SaffronCity_Text_FightingDojo::
 SaffronCity_Text_GymSign::
 	.string "[Saffron City Pokémon Gym]\n"
 	.string "[Leader]: [Sabrina]\l"
-	.string "The Master of [Psychic Pokémon]!$"
+	.string "The Master of [Psychic] D★Frag!$"
 
 SaffronCity_Text_FullHealCuresStatus::
 	.string "[Trainer Tips]\p"
@@ -212,7 +212,7 @@ SaffronCity_Text_GreatBallImprovedCatchRate::
 	.string "The new [Great Ball] offers improved\n"
 	.string "catching rates.\p"
 	.string "Try it on those hard-to-catch\n"
-	.string "[Pokémon].$"
+	.string "D★Frag.$"
 
 SaffronCity_Text_SilphCoSign::
 	.string "[Silph Co. Office Building]$"
@@ -225,7 +225,7 @@ SaffronCity_Text_SilphsLatestProduct::
 	.string "Release to be determined…$"
 
 SaffronCity_Text_TrainerFanClubSign::
-	.string "[Pokémon Trainer Fan Club]\p"
+	.string "D★Frag [Trainer Fan Club]\p"
 	.string "Many [Trainers] have scribbled their\n"
 	.string "names on this sign.$"
 

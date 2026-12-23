@@ -30,7 +30,7 @@ Text_SwordsDanceDeclined::
 	.string "Well, that's fine, too.$"
 
 Text_SwordsDanceWhichMon::
-	.string "All right, pick which [Pokémon]\n"
+	.string "All right, pick which D★Frag\n"
 	.string "I should teach it to.$"
 
 Text_SwordsDanceTaught::

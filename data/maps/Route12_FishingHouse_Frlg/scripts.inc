@@ -133,7 +133,7 @@ Route12_FishingHouse_Text_TryFishingBringMeMagikarp::
 	.string "Have you been fishing?\p"
 	.string "Try fishing with the [Super Rod] in\n"
 	.string "any body of water.\p"
-	.string "You'll find different [Pokémon] in\n"
+	.string "You'll find different D★Frag in\n"
 	.string "different places.\p"
 	.string "Oh, and don't forget to bring me\n"
 	.string "gigantic [Magikarp].$"

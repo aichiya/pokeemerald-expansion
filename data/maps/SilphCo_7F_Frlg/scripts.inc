@@ -236,7 +236,7 @@ SilphCo_7F_Text_HaveMonForSavingUs::
 	.string "Oh! Hi! You're not a [Rocket]!\n"
 	.string "You came to save us?\l"
 	.string "Why, thank you!\p"
-	.string "I want you to have this [Pokémon]\n"
+	.string "I want you to have this D★Frag\n"
 	.string "for saving us.$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
@@ -245,7 +245,7 @@ SilphCo_7F_Text_ObtainedLaprasFromEmployee::
 
 SilphCo_7F_Text_ExplainLapras::
 	.string "It's a [Lapras].\n"
-	.string "It's a very intelligent [Pokémon].\p"
+	.string "It's a very intelligent D★Frag.\p"
 	.string "We kept it in our lab, but it will\n"
 	.string "be much better off with you.\p"
 	.string "I think you will be a good [Trainer]\n"
@@ -261,7 +261,7 @@ SilphCo_7F_Text_RocketBossWentToBoardroom::
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
 	.string "[Team Rocket] was after the [Master]\n"
-	.string "[Ball], which catches any [Pokémon].$"
+	.string "[Ball], which catches any D★Frag.$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
 	.string "We canceled the [Master Ball]\n"
@@ -269,7 +269,7 @@ SilphCo_7F_Text_CanceledMasterBallProject::
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
 	.string "It would be bad if [Team Rocket]\n"
-	.string "took over [Silph] or our [Pokémon].$"
+	.string "took over [Silph] or our D★Frag.$"
 
 SilphCo_7F_Text_WowYouChasedOffTeamRocket::
 	.string "Wow!\p"
@@ -350,11 +350,11 @@ SilphCo_7F_Text_RivalDefeat::
 SilphCo_7F_Text_RivalPostBattle::
 	.string "Well, {PLAYER}!\n"
 	.string "I'm moving on up and ahead!\p"
-	.string "By checking my [Pokédex], I'm\n"
+	.string "By checking my NCꕤPDA, I'm\n"
 	.string "starting to see what's strong and\l"
 	.string "how they evolve!\p"
 	.string "Am I a genius or what?\p"
-	.string "I'm going to the [Pokémon League] to\n"
+	.string "I'm going to the D★Frag [League] to\n"
 	.string "boot out the [Elite Four].\p"
 	.string "I'll become the world's most\n"
 	.string "powerful [Trainer]!\p"

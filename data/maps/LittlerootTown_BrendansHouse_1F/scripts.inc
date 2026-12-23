@@ -288,7 +288,7 @@ PlayersHouse_1F_Text_IsntItNiceInHere:
 	.string "Isn't it nice in here, too?$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
-	.string "The mover's [Pokémon] do all the work\n"
+	.string "The mover's D★Frag do all the work\n"
 	.string "of moving us in and cleaning up after.\l"
 	.string "This is so convenient!\p"
 	.string "{PLAYER}, your room is upstairs.\n"
@@ -409,7 +409,7 @@ PlayersHouse_1F_Text_BetterGetBackToGym:
 PlayersHouse_1F_Text_DadShouldStayLonger:
 	.string "[Mom]: That [Dad] of yours…\p"
 	.string "He comes home for the first time in a\n"
-	.string "while, but all he talks about is [Pokémon].\p"
+	.string "while, but all he talks about is D★Frag.\p"
 	.string "He should relax and stay a little longer.$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
@@ -420,8 +420,8 @@ PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
 	.string "news flash!\p"
 	.string "In various [Hoenn] locales, there have\n"
 	.string "been reports of a BZZT…colored\l"
-	.string "[Pokémon] in flight.\p"
-	.string "The identity of this [Pokémon] is\n"
+	.string "D★Frag in flight.\p"
+	.string "The identity of this D★Frag is\n"
 	.string "currently unknown.\p"
 	.string "We now return you to the regular\n"
 	.string "movie program.$"
@@ -429,8 +429,8 @@ PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
 PlayersHouse_1F_Text_WhatColorDidTheySay:
 	.string "[Mom]: {PLAYER}, did you catch that?\p"
 	.string "What color did the announcer say\n"
-	.string "that [Pokémon] was?$"
+	.string "that D★Frag was?$"
 
 PlayersHouse_1F_Text_StillUnknownPokemon:
 	.string "[Mom]: Well, isn't that something!\n"
-	.string "There are still unknown [Pokémon].$"
+	.string "There are still unknown D★Frag.$"

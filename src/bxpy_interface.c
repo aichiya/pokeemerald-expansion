@@ -1657,7 +1657,7 @@ static void BXPY_PrintHelpBarText(enum BXPYWindows windowId)
     {
         u32 pickSize = BXPY_GetPickSize();
         ConvertIntToDecimalStringN(gStringVar1,pickSize,STR_CONV_MODE_LEFT_ALIGN,CountDigits(pickSize));
-        StringAppend(gStringVar4, COMPOUND_STRING("Select {STR_VAR_1} [Pokémon]."));
+        StringAppend(gStringVar4, COMPOUND_STRING("Select {STR_VAR_1} D★Frag."));
     }
 
     if ((!onEnemy) && (!isPartnerPage))

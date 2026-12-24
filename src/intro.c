@@ -1,4 +1,5 @@
 #include "global.h"
+#include "channel_jirachi.h"
 #include "main.h"
 #include "palette.h"
 #include "scanline_effect.h"
@@ -177,9 +178,12 @@ enum {
 #define TIMER_POKEBALL_FADE              28
 #define TIMER_START_LEGENDARIES          43
 
+#define CHANNEL_JIRACHI_BUTTON_COMBO (SELECT_BUTTON | L_BUTTON | DPAD_LEFT)
+
 static EWRAM_DATA enum TrainerGender sIntroCharacterGender = 0;
 static EWRAM_DATA u16 sCopyrightCounter = 0;
 static EWRAM_DATA u16 sFlygonYOffset = 0;
+static EWRAM_DATA bool8 sLaunchChannelJirachi = FALSE;
 
 COMMON_DATA u32 gIntroFrameCounter = 0;
 COMMON_DATA struct GcmbStruct gMultibootProgramStruct = {0};
@@ -1067,6 +1071,7 @@ static u8 SetUpCopyrightScreen(void)
     switch (gMain.state)
     {
     case COPYRIGHT_INITIALIZE:
+        sLaunchChannelJirachi = FALSE;
         SetVBlankCallback(NULL);
         SetGpuReg(REG_OFFSET_BLDCNT, 0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
@@ -1107,11 +1112,23 @@ static u8 SetUpCopyrightScreen(void)
         GameCubeMultiBoot_Main(&gMultibootProgramStruct);
         [[fallthrough]];
     case 2:
+        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        {
+            sLaunchChannelJirachi = TRUE;
+            gMain.state = COPYRIGHT_START_FADE;
+            break;
+        }
         if (UpdatePaletteFade())
             break;
         gMain.state++;
         [[fallthrough]];
     case 3:
+        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        {
+            sLaunchChannelJirachi = TRUE;
+            gMain.state = COPYRIGHT_START_FADE;
+            break;
+        }
         sCopyrightCounter++;
         if (JOY_NEW(A_BUTTON) || JOY_NEW(B_BUTTON) || JOY_NEW(SELECT_BUTTON) || JOY_NEW(START_BUTTON) || sCopyrightCounter >= 240)
             gMain.state++;
@@ -1124,12 +1141,24 @@ static u8 SetUpCopyrightScreen(void)
         sCopyrightCounter = 0;
         [[fallthrough]];
     case 6:
+        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        {
+            sLaunchChannelJirachi = TRUE;
+            gMain.state = COPYRIGHT_START_FADE;
+            break;
+        }
         if (UpdatePaletteFade())
             break;
         ResetPaletteFade();
         gMain.state++;
         [[fallthrough]];
     case 7:
+        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        {
+            sLaunchChannelJirachi = TRUE;
+            gMain.state = COPYRIGHT_START_FADE;
+            break;
+        }
         sCopyrightCounter++;
         if (sCopyrightCounter >= 90 || JOY_NEW(A_BUTTON) || JOY_NEW(B_BUTTON) || JOY_NEW(SELECT_BUTTON) || JOY_NEW(START_BUTTON))
             gMain.state = COPYRIGHT_START_FADE;
@@ -1137,6 +1166,8 @@ static u8 SetUpCopyrightScreen(void)
         gMain.state++;
         [[fallthrough]];
     case COPYRIGHT_START_FADE:
+        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+            sLaunchChannelJirachi = TRUE;
         GameCubeMultiBoot_Main(&gMultibootProgramStruct);
         if (gMultibootProgramStruct.gcmb_field_2 != 1)
         {
@@ -1147,6 +1178,14 @@ static u8 SetUpCopyrightScreen(void)
     case COPYRIGHT_START_INTRO:
         if (UpdatePaletteFade())
             break;
+        if (sLaunchChannelJirachi)
+        {
+            sLaunchChannelJirachi = FALSE;
+            GameCubeMultiBoot_Quit();
+            SetSerialCallback(SerialCB);
+            SetMainCallback2(CB2_InitChannelJirachi);
+            return 0;
+        }
 #if EXPANSION_INTRO == TRUE
         SetMainCallback2(CB2_ExpansionIntro);
         CreateTask(Task_HandleExpansionIntro, 0);

@@ -218,6 +218,9 @@ Debug_EventScript_Script_2::
 
 Debug_EventScript_Script_3::
 	setflag FLAG_ENABLE_WILD_MOEMON
+	setflag FLAG_SYS_AURORA_CURTAIN_ENABLE
+	setflag FLAG_AURORA_CURTAIN_DELIVERY_01_ENABLED
+	setflag FLAG_AURORA_CURTAIN_DELIVERY_02_ENABLED
 	release
 	end
 

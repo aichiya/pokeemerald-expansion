@@ -1225,24 +1225,24 @@
 #define FLAG_FIRST_SAFARI_ZONE_EVENT_DONE                           0x493
 #define FLAG_PREVENT_OVERWORLD_SPEEDUP                              0x494
 #define FLAG_ENABLE_BXPY_BATTLE                                     0x495
-#define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
-#define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
-#define FLAG_UNUSED_0x498                                           0x498 // Unused Flag
-#define FLAG_UNUSED_0x499                                           0x499 // Unused Flag
-#define FLAG_UNUSED_0x49A                                           0x49A // Unused Flag
-#define FLAG_UNUSED_0x49B                                           0x49B // Unused Flag
-#define FLAG_UNUSED_0x49C                                           0x49C // Unused Flag
-#define FLAG_UNUSED_0x49D                                           0x49D // Unused Flag
-#define FLAG_UNUSED_0x49E                                           0x49E // Unused Flag
-#define FLAG_UNUSED_0x49F                                           0x49F // Unused Flag
-#define FLAG_UNUSED_0x4A0                                           0x4A0 // Unused Flag
-#define FLAG_UNUSED_0x4A1                                           0x4A1 // Unused Flag
-#define FLAG_UNUSED_0x4A2                                           0x4A2 // Unused Flag
-#define FLAG_UNUSED_0x4A3                                           0x4A3 // Unused Flag
-#define FLAG_UNUSED_0x4A4                                           0x4A4 // Unused Flag
-#define FLAG_UNUSED_0x4A5                                           0x4A5 // Unused Flag
-#define FLAG_UNUSED_0x4A6                                           0x4A6 // Unused Flag
-#define FLAG_UNUSED_0x4A7                                           0x4A7 // Unused Flag
+#define FLAG_AURORA_CURTAIN_DELIVERY_01_ENABLED                     0x496
+#define FLAG_AURORA_CURTAIN_DELIVERY_02_ENABLED                     0x497
+#define FLAG_AURORA_CURTAIN_DELIVERY_03_ENABLED                     0x498
+#define FLAG_AURORA_CURTAIN_DELIVERY_04_ENABLED                     0x499
+#define FLAG_AURORA_CURTAIN_DELIVERY_05_ENABLED                     0x49A
+#define FLAG_AURORA_CURTAIN_DELIVERY_06_ENABLED                     0x49B
+#define FLAG_AURORA_CURTAIN_DELIVERY_07_ENABLED                     0x49C
+#define FLAG_AURORA_CURTAIN_DELIVERY_08_ENABLED                     0x49D
+#define FLAG_AURORA_CURTAIN_DELIVERY_09_ENABLED                     0x49E
+#define FLAG_AURORA_CURTAIN_DELIVERY_10_ENABLED                     0x49F
+#define FLAG_AURORA_CURTAIN_DELIVERY_11_ENABLED                     0x4A0
+#define FLAG_AURORA_CURTAIN_DELIVERY_12_ENABLED                     0x4A1
+#define FLAG_AURORA_CURTAIN_DELIVERY_13_ENABLED                     0x4A2
+#define FLAG_AURORA_CURTAIN_DELIVERY_14_ENABLED                     0x4A3
+#define FLAG_AURORA_CURTAIN_DELIVERY_15_ENABLED                     0x4A4
+#define FLAG_AURORA_CURTAIN_DELIVERY_16_ENABLED                     0x4A5
+#define FLAG_AURORA_CURTAIN_DELIVERY_17_ENABLED                     0x4A6
+#define FLAG_AURORA_CURTAIN_DELIVERY_18_ENABLED                     0x4A7
 #define FLAG_UNUSED_0x4A8                                           0x4A8 // Unused Flag
 #define FLAG_UNUSED_0x4A9                                           0x4A9 // Unused Flag
 #define FLAG_UNUSED_0x4AA                                           0x4AA // Unused Flag
@@ -1350,7 +1350,7 @@
 #define FLAG_SYS_POKEMON_GET                         (SYSTEM_FLAGS + 0x0) // FLAG_0x860
 #define FLAG_SYS_POKEDEX_GET                         (SYSTEM_FLAGS + 0x1)
 #define FLAG_SYS_POKENAV_GET                         (SYSTEM_FLAGS + 0x2)
-#define FLAG_UNUSED_0x863                            (SYSTEM_FLAGS + 0x3) // Unused Flag
+#define FLAG_SYS_AURORA_CURTAIN_ENABLE               (SYSTEM_FLAGS + 0x3)
 #define FLAG_SYS_GAME_CLEAR                          (SYSTEM_FLAGS + 0x4)
 #define FLAG_SYS_CHAT_USED                           (SYSTEM_FLAGS + 0x5)
 #define FLAG_UNLOCKED_TRENDY_SAYINGS                 (SYSTEM_FLAGS + 0x6)

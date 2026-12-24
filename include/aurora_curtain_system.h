@@ -1,0 +1,6 @@
+#ifndef GUARD_AURORA_CURTAIN_SYSTEM_H
+#define GUARD_AURORA_CURTAIN_SYSTEM_H
+
+void CB2_InitAuroraCurtainSystem(void);
+
+#endif // GUARD_AURORA_CURTAIN_SYSTEM_H

@@ -79,8 +79,8 @@ static void CB2_SkipToNewGame(void)
     static const u8 sText_PlayerFemale[] = _("[Leaf]");
     static const u8 sText_Rival[] = _("[Blue]");
 #else
-    static const u8 sText_PlayerMale[] = _("[Brendan]");
-    static const u8 sText_PlayerFemale[] = _("[May]");
+    static const u8 sText_PlayerMale[] = _("[Hakuno]");
+    static const u8 sText_PlayerFemale[] = _("[Hakuno]");
 #endif  // IS_FRLG
 
     if (!UpdatePaletteFade())

@@ -1486,6 +1486,17 @@ void ReturnToFieldFromFlyMapSelect(void)
     gFieldCallback = FieldCallback_UseFly;
 }
 
+void Fldeff_FlyLand(void)
+{
+    if (PlayerHasFollowerNPC())
+        FollowerNPCHideForLeaveMap(&gObjectEvents[GetFollowerNPCObjectId()]);
+
+    Overworld_ResetStateAfterFly();
+    WarpIntoMap();
+    SetMainCallback2(CB2_LoadMap);
+    gFieldCallback = FieldCallback_FlyIntoMap;
+}
+
 void FieldCallback_UseFly(void)
 {
     FadeInFromBlack();

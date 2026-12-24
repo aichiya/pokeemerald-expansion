@@ -17362,6 +17362,22 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_Gem,
         .iconPalette = gItemIconPalette_Sapphire,
     },
+
+    [ITEM_EON_FLUTE] =
+    {
+        .name = ITEM_NAME("Eon Flute"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "A flute that can be\n"
+            "used to summon\n"
+            "[Latios] or [Latias]."),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_EonFlute,
+        .iconPic = gItemIcon_EonFlute,
+        .iconPalette = gItemIconPalette_EonFlute,
+    },
 };
 
 #undef ITEM_NAME

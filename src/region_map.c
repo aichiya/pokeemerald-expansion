@@ -90,8 +90,7 @@ static void CalcZoomScrollParams(s16 scrollX, s16 scrollY, s16 c, s16 d, u16 e, 
 static mapsec_u16_t GetMapSecIdAt(u16 x, u16 y);
 static void RegionMap_SetBG2XAndBG2Y(s16 x, s16 y);
 static void InitMapBasedOnPlayerLocation(void);
-static void RegionMap_InitializeStateBasedOnSSTidalLocation(void);
-static u8 GetMapsecType(mapsec_u16_t mapSecId);
+static void RegionMap_InitializeStateBasedOnSSTidalLocation(mapsec_u16_t *mapSectionId, u16 *cursorPosX, u16 *cursorPosY, bool8 *playerIsInCave);
 static mapsec_u16_t CorrectSpecialMapSecId_Internal(mapsec_u16_t mapSecId);
 static mapsec_u16_t GetTerraOrMarineCaveMapSecId(void);
 static void GetMarineCaveCoords(u16 *x, u16 *y);
@@ -1269,7 +1268,7 @@ static mapsec_u16_t GetMapSecIdAt(u16 x, u16 y)
     }
 }
 
-static void InitMapBasedOnPlayerLocation(void)
+void RegionMap_GetSectionCoordsFromCurrFieldPos(mapsec_u16_t *mapSectionId, u16 *cursorPosX, u16 *cursorPosY, bool8 *playerIsInCave)
 {
     const struct MapHeader *mapHeader;
     u16 mapWidth;
@@ -1285,7 +1284,7 @@ static void InitMapBasedOnPlayerLocation(void)
             || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_SS_TIDAL_LOWER_DECK)
             || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_SS_TIDAL_ROOMS)))
     {
-        RegionMap_InitializeStateBasedOnSSTidalLocation();
+        RegionMap_InitializeStateBasedOnSSTidalLocation(mapSectionId, cursorPosX, cursorPosY, playerIsInCave);
         return;
     }
 
@@ -1297,22 +1296,22 @@ static void InitMapBasedOnPlayerLocation(void)
     case MAP_TYPE_ROUTE:
     case MAP_TYPE_UNDERWATER:
     case MAP_TYPE_OCEAN_ROUTE:
-        sRegionMap->mapSecId = gMapHeader.regionMapSectionId;
-        sRegionMap->playerIsInCave = FALSE;
+        *mapSectionId = gMapHeader.regionMapSectionId;
+        *playerIsInCave = FALSE;
         mapWidth = gMapHeader.mapLayout->width;
         mapHeight = gMapHeader.mapLayout->height;
         x = gSaveBlock1Ptr->pos.x;
         y = gSaveBlock1Ptr->pos.y;
-        if (sRegionMap->mapSecId == MAPSEC_JOHTO_ROUTE_43 || sRegionMap->mapSecId == MAPSEC_JAVA_SUNAN_PALACE)
-            sRegionMap->playerIsInCave = TRUE;
+        if (*mapSectionId == MAPSEC_JOHTO_ROUTE_43 || *mapSectionId == MAPSEC_JAVA_SUNAN_PALACE)
+            *playerIsInCave = TRUE;
         break;
     case MAP_TYPE_UNDERGROUND:
     case MAP_TYPE_UNKNOWN:
         if (gMapHeader.allowEscaping)
         {
             mapHeader = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->escapeWarp.mapGroup, gSaveBlock1Ptr->escapeWarp.mapNum);
-            sRegionMap->mapSecId = mapHeader->regionMapSectionId;
-            sRegionMap->playerIsInCave = TRUE;
+            *mapSectionId = mapHeader->regionMapSectionId;
+            *playerIsInCave = TRUE;
             mapWidth = mapHeader->mapLayout->width;
             mapHeight = mapHeader->mapLayout->height;
             x = gSaveBlock1Ptr->escapeWarp.x;
@@ -1320,8 +1319,8 @@ static void InitMapBasedOnPlayerLocation(void)
         }
         else
         {
-            sRegionMap->mapSecId = gMapHeader.regionMapSectionId;
-            sRegionMap->playerIsInCave = TRUE;
+            *mapSectionId = gMapHeader.regionMapSectionId;
+            *playerIsInCave = TRUE;
             mapWidth = 1;
             mapHeight = 1;
             x = 1;
@@ -1330,16 +1329,16 @@ static void InitMapBasedOnPlayerLocation(void)
         break;
     case MAP_TYPE_SECRET_BASE:
         mapHeader = Overworld_GetMapHeaderByGroupAndId((u16)gSaveBlock1Ptr->dynamicWarp.mapGroup, (u16)gSaveBlock1Ptr->dynamicWarp.mapNum);
-        sRegionMap->mapSecId = mapHeader->regionMapSectionId;
-        sRegionMap->playerIsInCave = TRUE;
+        *mapSectionId = mapHeader->regionMapSectionId;
+        *playerIsInCave = TRUE;
         mapWidth = mapHeader->mapLayout->width;
         mapHeight = mapHeader->mapLayout->height;
         x = gSaveBlock1Ptr->dynamicWarp.x;
         y = gSaveBlock1Ptr->dynamicWarp.y;
         break;
     case MAP_TYPE_INDOOR:
-        sRegionMap->mapSecId = gMapHeader.regionMapSectionId;
-        if (sRegionMap->mapSecId != MAPSEC_DYNAMIC)
+        *mapSectionId = gMapHeader.regionMapSectionId;
+        if (*mapSectionId != MAPSEC_DYNAMIC)
         {
             warp = &gSaveBlock1Ptr->escapeWarp;
             mapHeader = Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum);
@@ -1348,13 +1347,13 @@ static void InitMapBasedOnPlayerLocation(void)
         {
             warp = &gSaveBlock1Ptr->dynamicWarp;
             mapHeader = Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum);
-            sRegionMap->mapSecId = mapHeader->regionMapSectionId;
+            *mapSectionId = mapHeader->regionMapSectionId;
         }
 
-        if (IsPlayerInAquaHideout(sRegionMap->mapSecId))
-            sRegionMap->playerIsInCave = TRUE;
+        if (IsPlayerInAquaHideout(*mapSectionId))
+            *playerIsInCave = TRUE;
         else
-            sRegionMap->playerIsInCave = FALSE;
+            *playerIsInCave = FALSE;
 
         mapWidth = mapHeader->mapLayout->width;
         mapHeight = mapHeader->mapLayout->height;
@@ -1365,29 +1364,29 @@ static void InitMapBasedOnPlayerLocation(void)
 
     xOnMap = x;
 
-    dimensionScale = mapWidth / gRegionMapEntries[sRegionMap->mapSecId].width;
+    dimensionScale = mapWidth / gRegionMapEntries[*mapSectionId].width;
     if (dimensionScale == 0)
     {
         dimensionScale = 1;
     }
     x /= dimensionScale;
-    if (x >= gRegionMapEntries[sRegionMap->mapSecId].width)
+    if (x >= gRegionMapEntries[*mapSectionId].width)
     {
-        x = gRegionMapEntries[sRegionMap->mapSecId].width - 1;
+        x = gRegionMapEntries[*mapSectionId].width - 1;
     }
 
-    dimensionScale = mapHeight / gRegionMapEntries[sRegionMap->mapSecId].height;
+    dimensionScale = mapHeight / gRegionMapEntries[*mapSectionId].height;
     if (dimensionScale == 0)
     {
         dimensionScale = 1;
     }
     y /= dimensionScale;
-    if (y >= gRegionMapEntries[sRegionMap->mapSecId].height)
+    if (y >= gRegionMapEntries[*mapSectionId].height)
     {
-        y = gRegionMapEntries[sRegionMap->mapSecId].height - 1;
+        y = gRegionMapEntries[*mapSectionId].height - 1;
     }
 
-    switch (sRegionMap->mapSecId)
+    switch (*mapSectionId)
     {
     case MAPSEC_GENSOKYO_ANIMAL_REALM:
         if (y != 0)
@@ -1417,14 +1416,19 @@ static void InitMapBasedOnPlayerLocation(void)
             x++;
         break;
     case MAPSEC_JAVA_SUNAN_PALACE:
-        GetMarineCaveCoords(&sRegionMap->cursorPosX, &sRegionMap->cursorPosY);
+        GetMarineCaveCoords(cursorPosX, cursorPosY);
         return;
     }
-    sRegionMap->cursorPosX = gRegionMapEntries[sRegionMap->mapSecId].x + x + MAPCURSOR_X_MIN;
-    sRegionMap->cursorPosY = gRegionMapEntries[sRegionMap->mapSecId].y + y + MAPCURSOR_Y_MIN;
+    *cursorPosX = gRegionMapEntries[*mapSectionId].x + x + MAPCURSOR_X_MIN;
+    *cursorPosY = gRegionMapEntries[*mapSectionId].y + y + MAPCURSOR_Y_MIN;
 }
 
-static void RegionMap_InitializeStateBasedOnSSTidalLocation(void)
+static void InitMapBasedOnPlayerLocation(void)
+{
+    RegionMap_GetSectionCoordsFromCurrFieldPos(&sRegionMap->mapSecId, &sRegionMap->cursorPosX, &sRegionMap->cursorPosY, &sRegionMap->playerIsInCave);
+}
+
+static void RegionMap_InitializeStateBasedOnSSTidalLocation(mapsec_u16_t *mapSectionId, u16 *cursorPosX, u16 *cursorPosY, bool8 *playerIsInCave)
 {
     u16 y;
     u16 x;
@@ -1440,43 +1444,43 @@ static void RegionMap_InitializeStateBasedOnSSTidalLocation(void)
     switch (GetSSTidalLocation(&mapGroup, &mapNum, &xOnMap, &yOnMap))
     {
     case SS_TIDAL_LOCATION_SLATEPORT:
-        sRegionMap->mapSecId = MAPSEC_JOHTO_ECRUTEAK_CITY;
+        *mapSectionId = MAPSEC_JOHTO_ECRUTEAK_CITY;
         break;
     case SS_TIDAL_LOCATION_LILYCOVE:
-        sRegionMap->mapSecId = MAPSEC_JOHTO_MT_SILVER;
+        *mapSectionId = MAPSEC_JOHTO_MT_SILVER;
         break;
     case SS_TIDAL_LOCATION_ROUTE124:
-        sRegionMap->mapSecId = MAPSEC_JAVA_YOGYAKARTA;
+        *mapSectionId = MAPSEC_JAVA_YOGYAKARTA;
         break;
     case SS_TIDAL_LOCATION_ROUTE131:
-        sRegionMap->mapSecId = MAPSEC_JAVA_MALANG;
+        *mapSectionId = MAPSEC_JAVA_MALANG;
         break;
     default:
     case SS_TIDAL_LOCATION_CURRENTS:
         mapHeader = Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum);
 
-        sRegionMap->mapSecId = mapHeader->regionMapSectionId;
-        dimensionScale = mapHeader->mapLayout->width / gRegionMapEntries[sRegionMap->mapSecId].width;
+        *mapSectionId = mapHeader->regionMapSectionId;
+        dimensionScale = mapHeader->mapLayout->width / gRegionMapEntries[*mapSectionId].width;
         if (dimensionScale == 0)
             dimensionScale = 1;
         x = xOnMap / dimensionScale;
-        if (x >= gRegionMapEntries[sRegionMap->mapSecId].width)
-            x = gRegionMapEntries[sRegionMap->mapSecId].width - 1;
+        if (x >= gRegionMapEntries[*mapSectionId].width)
+            x = gRegionMapEntries[*mapSectionId].width - 1;
 
-        dimensionScale = mapHeader->mapLayout->height / gRegionMapEntries[sRegionMap->mapSecId].height;
+        dimensionScale = mapHeader->mapLayout->height / gRegionMapEntries[*mapSectionId].height;
         if (dimensionScale == 0)
             dimensionScale = 1;
         y = yOnMap / dimensionScale;
-        if (y >= gRegionMapEntries[sRegionMap->mapSecId].height)
-            y = gRegionMapEntries[sRegionMap->mapSecId].height - 1;
+        if (y >= gRegionMapEntries[*mapSectionId].height)
+            y = gRegionMapEntries[*mapSectionId].height - 1;
         break;
     }
-    sRegionMap->playerIsInCave = FALSE;
-    sRegionMap->cursorPosX = gRegionMapEntries[sRegionMap->mapSecId].x + x + MAPCURSOR_X_MIN;
-    sRegionMap->cursorPosY = gRegionMapEntries[sRegionMap->mapSecId].y + y + MAPCURSOR_Y_MIN;
+    *playerIsInCave = FALSE;
+    *cursorPosX = gRegionMapEntries[*mapSectionId].x + x + MAPCURSOR_X_MIN;
+    *cursorPosY = gRegionMapEntries[*mapSectionId].y + y + MAPCURSOR_Y_MIN;
 }
 
-static u8 GetMapsecType(mapsec_u16_t mapSecId)
+u8 GetMapsecType(mapsec_u16_t mapSecId)
 {
     switch (mapSecId)
     {
@@ -2835,4 +2839,61 @@ void SetFlyDestination(struct RegionMap* regionMap)
         SetWarpDestinationToHealLocation(flyDestination);
     else
         SetWarpDestinationToMapWarp(sMapHealLocations[regionMap->mapSecId][0], sMapHealLocations[regionMap->mapSecId][1], WARP_ID_NONE);
+}
+
+void SetFlyDestinationFromCoords(mapsec_u16_t mapSecId, u16 cursorX, u16 cursorY)
+{
+    struct RegionMap regionMap;
+    u16 posWithinMapSec = 0;
+
+    if (mapSecId != MAPSEC_NONE)
+    {
+        u16 x = cursorX;
+        u16 y = cursorY;
+
+        while (1)
+        {
+            if (x <= MAPCURSOR_X_MIN)
+            {
+                if (y > MAPCURSOR_Y_MIN)
+                {
+                    bool8 foundInPrevRow = FALSE;
+                    u16 scanX;
+
+                    for (scanX = MAPCURSOR_X_MIN; scanX <= MAPCURSOR_X_MAX; scanX++)
+                    {
+                        if (GetMapSecIdAt(scanX, y - 1) == mapSecId)
+                        {
+                            foundInPrevRow = TRUE;
+                            break;
+                        }
+                    }
+
+                    if (foundInPrevRow)
+                    {
+                        y--;
+                        x = MAPCURSOR_X_MAX + 1;
+                    }
+                    else
+                    {
+                        break;
+                    }
+                }
+                else
+                {
+                    break;
+                }
+            }
+            else
+            {
+                x--;
+                if (GetMapSecIdAt(x, y) == mapSecId)
+                    posWithinMapSec++;
+            }
+        }
+    }
+
+    regionMap.mapSecId = mapSecId;
+    regionMap.posWithinMapSec = posWithinMapSec;
+    SetFlyDestination(&regionMap);
 }

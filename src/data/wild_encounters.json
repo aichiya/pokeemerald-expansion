@@ -36719,64 +36719,64 @@
             "encounter_rate": 12,
             "mons": [
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_MOE_LUGIA_SHADOW"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_RATTATA"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_NOBETA"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_TH_MYSTIA_CHIBI"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_MIKU_MAGICAL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_TH_CHEN_CHIBI"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_EMESGESEY"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_PIDGEY"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_MOE_CHARIZARD"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_CHIKORITA"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_KEY_USHIO_ILLUSIONARY"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_CYNDAQUIL"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_SH_VIVIT_ANDROID"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_TOTODILE"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_SH_VIVIT_ANDROID"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_TOTODILE"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_PALKIA_TH"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_PICHU"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_PALKIA_TH"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_EEVEE"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_PALKIA_TH"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_PICHU"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
-                "species": "SPECIES_ETC_PALKIA_TH"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_EEVEE"
               }
             ]
           },

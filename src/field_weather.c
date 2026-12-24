@@ -1258,7 +1258,7 @@ static const u8 sWeatherNames[WEATHER_COUNT][24] = {
     [WEATHER_PINK_LEAVES]        = _("[Spring Breeze]"),
     [WEATHER_LIGHT_ORB_UP]       = _("[Light Orbs Emitted]"),
     [WEATHER_ABNORMAL]           = _("[Abnormal (not working)]"),
-    [WEATHER_ROUTE119_CYCLE]     = _("[Route 199 Cycle]"),
+    [WEATHER_ROUTE119_CYCLE]     = _("[Route 119 Cycle]"),
     [WEATHER_ROUTE123_CYCLE]     = _("[Route 123 Cycle]"),
     [WEATHER_FOG]                = _("[Fog]"),
 };

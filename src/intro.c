@@ -1,5 +1,6 @@
 #include "global.h"
 #include "channel_jirachi.h"
+#include "negaiboshi_jirachi.h"
 #include "main.h"
 #include "palette.h"
 #include "scanline_effect.h"
@@ -178,12 +179,20 @@ enum {
 #define TIMER_POKEBALL_FADE              28
 #define TIMER_START_LEGENDARIES          43
 
-#define CHANNEL_JIRACHI_BUTTON_COMBO (SELECT_BUTTON | L_BUTTON | DPAD_LEFT)
+#define CHANNEL_JIRACHI_BUTTON_COMBO    (SELECT_BUTTON | L_BUTTON | DPAD_LEFT)
+#define NEGAIBOSHI_JIRACHI_BUTTON_COMBO (START_BUTTON | R_BUTTON | DPAD_RIGHT)
+
+enum
+{
+    COPYRIGHT_BOOT_NORMAL,
+    COPYRIGHT_BOOT_CHANNEL_JIRACHI,
+    COPYRIGHT_BOOT_NEGAIBOSHI_JIRACHI,
+};
 
 static EWRAM_DATA enum TrainerGender sIntroCharacterGender = 0;
 static EWRAM_DATA u16 sCopyrightCounter = 0;
 static EWRAM_DATA u16 sFlygonYOffset = 0;
-static EWRAM_DATA bool8 sLaunchChannelJirachi = FALSE;
+static EWRAM_DATA u8 sCopyrightBootTarget = COPYRIGHT_BOOT_NORMAL;
 
 COMMON_DATA u32 gIntroFrameCounter = 0;
 COMMON_DATA struct GcmbStruct gMultibootProgramStruct = {0};
@@ -1063,6 +1072,21 @@ static void SerialCB_CopyrightScreen(void)
     GameCubeMultiBoot_HandleSerialInterrupt(&gMultibootProgramStruct);
 }
 
+static bool8 CheckCopyrightBootCombos(void)
+{
+    if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+    {
+        sCopyrightBootTarget = COPYRIGHT_BOOT_CHANNEL_JIRACHI;
+        return TRUE;
+    }
+    if (JOY_HELD_RAW(NEGAIBOSHI_JIRACHI_BUTTON_COMBO) == NEGAIBOSHI_JIRACHI_BUTTON_COMBO)
+    {
+        sCopyrightBootTarget = COPYRIGHT_BOOT_NEGAIBOSHI_JIRACHI;
+        return TRUE;
+    }
+    return FALSE;
+}
+
 static u8 SetUpCopyrightScreen(void)
 {
     if (IS_FRLG)
@@ -1071,7 +1095,7 @@ static u8 SetUpCopyrightScreen(void)
     switch (gMain.state)
     {
     case COPYRIGHT_INITIALIZE:
-        sLaunchChannelJirachi = FALSE;
+        sCopyrightBootTarget = COPYRIGHT_BOOT_NORMAL;
         SetVBlankCallback(NULL);
         SetGpuReg(REG_OFFSET_BLDCNT, 0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
@@ -1112,9 +1136,8 @@ static u8 SetUpCopyrightScreen(void)
         GameCubeMultiBoot_Main(&gMultibootProgramStruct);
         [[fallthrough]];
     case 2:
-        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        if (CheckCopyrightBootCombos())
         {
-            sLaunchChannelJirachi = TRUE;
             gMain.state = COPYRIGHT_START_FADE;
             break;
         }
@@ -1123,9 +1146,8 @@ static u8 SetUpCopyrightScreen(void)
         gMain.state++;
         [[fallthrough]];
     case 3:
-        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        if (CheckCopyrightBootCombos())
         {
-            sLaunchChannelJirachi = TRUE;
             gMain.state = COPYRIGHT_START_FADE;
             break;
         }
@@ -1141,9 +1163,8 @@ static u8 SetUpCopyrightScreen(void)
         sCopyrightCounter = 0;
         [[fallthrough]];
     case 6:
-        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        if (CheckCopyrightBootCombos())
         {
-            sLaunchChannelJirachi = TRUE;
             gMain.state = COPYRIGHT_START_FADE;
             break;
         }
@@ -1153,9 +1174,8 @@ static u8 SetUpCopyrightScreen(void)
         gMain.state++;
         [[fallthrough]];
     case 7:
-        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
+        if (CheckCopyrightBootCombos())
         {
-            sLaunchChannelJirachi = TRUE;
             gMain.state = COPYRIGHT_START_FADE;
             break;
         }
@@ -1166,8 +1186,7 @@ static u8 SetUpCopyrightScreen(void)
         gMain.state++;
         [[fallthrough]];
     case COPYRIGHT_START_FADE:
-        if (JOY_HELD_RAW(CHANNEL_JIRACHI_BUTTON_COMBO) == CHANNEL_JIRACHI_BUTTON_COMBO)
-            sLaunchChannelJirachi = TRUE;
+        CheckCopyrightBootCombos();
         GameCubeMultiBoot_Main(&gMultibootProgramStruct);
         if (gMultibootProgramStruct.gcmb_field_2 != 1)
         {
@@ -1178,12 +1197,16 @@ static u8 SetUpCopyrightScreen(void)
     case COPYRIGHT_START_INTRO:
         if (UpdatePaletteFade())
             break;
-        if (sLaunchChannelJirachi)
+        if (sCopyrightBootTarget != COPYRIGHT_BOOT_NORMAL)
         {
-            sLaunchChannelJirachi = FALSE;
+            u8 target = sCopyrightBootTarget;
+            sCopyrightBootTarget = COPYRIGHT_BOOT_NORMAL;
             GameCubeMultiBoot_Quit();
             SetSerialCallback(SerialCB);
-            SetMainCallback2(CB2_InitChannelJirachi);
+            if (target == COPYRIGHT_BOOT_CHANNEL_JIRACHI)
+                SetMainCallback2(CB2_InitChannelJirachi);
+            else
+                SetMainCallback2(CB2_InitNegaiboshiJirachi);
             return 0;
         }
 #if EXPANSION_INTRO == TRUE

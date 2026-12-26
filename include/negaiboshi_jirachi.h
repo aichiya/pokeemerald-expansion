@@ -1,0 +1,6 @@
+#ifndef GUARD_NEGAIBOSHI_JIRACHI_H
+#define GUARD_NEGAIBOSHI_JIRACHI_H
+
+void CB2_InitNegaiboshiJirachi(void);
+
+#endif // GUARD_NEGAIBOSHI_JIRACHI_H

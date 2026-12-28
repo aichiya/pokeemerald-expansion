@@ -36,7 +36,7 @@ jobs:
             tools/gbagfx/gbagfx
             tools/jsonproc/jsonproc
             tools/mapjson/mapjson
-            tools/mid2agb/mid2agb
+            tools/midi2agb/midi2agb
             tools/preproc/preproc
             tools/ramscrgen/ramscrgen
             tools/rsfont/rsfont
@@ -73,7 +73,7 @@ jobs:
             tools/gbagfx/gbagfx
             tools/jsonproc/jsonproc
             tools/mapjson/mapjson
-            tools/mid2agb/mid2agb
+            tools/midi2agb/midi2agb
             tools/preproc/preproc
             tools/ramscrgen/ramscrgen
             tools/rsfont/rsfont
@@ -108,7 +108,7 @@ jobs:
             tools/gbagfx/gbagfx
             tools/jsonproc/jsonproc
             tools/mapjson/mapjson
-            tools/mid2agb/mid2agb
+            tools/midi2agb/midi2agb
             tools/preproc/preproc
             tools/ramscrgen/ramscrgen
             tools/rsfont/rsfont
@@ -143,7 +143,7 @@ jobs:
             tools/gbagfx/gbagfx
             tools/jsonproc/jsonproc
             tools/mapjson/mapjson
-            tools/mid2agb/mid2agb
+            tools/midi2agb/midi2agb
             tools/preproc/preproc
             tools/ramscrgen/ramscrgen
             tools/rsfont/rsfont
@@ -180,7 +180,7 @@ jobs:
             tools/gbagfx/gbagfx
             tools/jsonproc/jsonproc
             tools/mapjson/mapjson
-            tools/mid2agb/mid2agb
+            tools/midi2agb/midi2agb
             tools/preproc/preproc
             tools/ramscrgen/ramscrgen
             tools/rsfont/rsfont

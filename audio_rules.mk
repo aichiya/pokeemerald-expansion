@@ -33,7 +33,7 @@ $(SOUND_BIN_DIR)/%.bin: sound/%.wav
 	$(WAV2AGB) -b $< $@
 
 # For each line in midi.cfg, we do some trickery to convert it into a make rule for the `.mid` file described on the line
-# Data following the colon in said file corresponds to arguments passed into mid2agb
+# Data following the colon in said file corresponds to arguments passed into midi2agb
 MID_CFG_PATH := $(MID_SUBDIR)/midi.cfg
 
 # $1: Source path no extension, $2 Options

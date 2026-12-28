@@ -2,6 +2,7 @@
 #include "bg.h"
 #include "decompress.h"
 #include "event_data.h"
+#include "global.h"
 #include "gpu_regs.h"
 #include "load_save.h"
 #include "m4a.h"
@@ -120,20 +121,36 @@ static const u8 sNegaiboshiTextColor[3] = { 0, 12, 13 };
 static const u8 sNegaiboshiNickname[] = _("ジラーチ");
 static const u8 sNegaiboshiOtName[] = _("ネガイボシ");
 
-static const u8 sText_NegaiboshiPrompt[] = _(
-    "Receive NEGAIBOSHI JIRACHI?\n"
+static const u8 sText_NegaiboshiPrompt_MaleTrainer[] = _(
+    "Receive [Nepgear], the sister of [Neptune]?\n"
     "A: Receive    B: Cancel");
 
-static const u8 sText_NegaiboshiReceiving[] = _(
-    "Receiving JIRACHI...\n"
+static const u8 sText_NegaiboshiPrompt_FemaleTrainer[] = _(
+    "Receive [Neptune], the sister of [Nepgear]?\n"
+    "A: Receive    B: Cancel");
+
+static const u8 sText_NegaiboshiReceiving_MaleTrainer[] = _(
+    "Receiving [Nepgear]...\n"
     "Please do not turn off the power.");
 
-static const u8 sText_NegaiboshiReceived[] = _(
-    "You received JIRACHI!");
+static const u8 sText_NegaiboshiReceiving_FemaleTrainer[] = _(
+    "Receiving [Neptune]...\n"
+    "Please do not turn off the power.");
 
-static const u8 sText_NegaiboshiReceivedDone[] = _(
-    "You received JIRACHI!\n"
-    "Take good care of it!\n"
+static const u8 sText_NegaiboshiReceived_MaleTrainer[] = _(
+    "You received [Nepgear]!");
+
+static const u8 sText_NegaiboshiReceived_FemaleTrainer[] = _(
+    "You received [Neptune]!");
+
+static const u8 sText_NegaiboshiReceivedDone_MaleTrainer[] = _(
+    "You received [Nepgear]!\n"
+    "Take good care of her!\n"
+    "Press A or B to continue.");
+
+static const u8 sText_NegaiboshiReceivedDone_FemaleTrainer[] = _(
+    "You received [Neptune]!\n"
+    "Take good care of her!\n"
     "Press A or B to continue.");
 
 static const u8 sText_NegaiboshiNoFlash[] = _(
@@ -148,19 +165,34 @@ static const u8 sText_NegaiboshiCorruptSave[] = _(
     "The saved game data is corrupted.\n"
     "Press A or B to return.");
 
-static const u8 sText_NegaiboshiAlreadyReceived[] = _(
-    "JIRACHI has already been received\n"
+static const u8 sText_NegaiboshiAlreadyReceived_MaleTrainer[] = _(
+    "[Nepgear] has already been received\n"
     "on this save file.\n"
     "Press A or B to return.");
 
-static const u8 sText_NegaiboshiProceedGame[] = _(
-    "You haven't progressed far enough\n"
-    "to receive JIRACHI yet.\n"
+static const u8 sText_NegaiboshiAlreadyReceived_FemaleTrainer[] = _(
+    "[Neptune] has already been received\n"
+    "on this save file.\n"
     "Press A or B to return.");
 
-static const u8 sText_NegaiboshiPartyFull[] = _(
+static const u8 sText_NegaiboshiProceedGame_MaleTrainer[] = _(
+    "You haven't progressed far enough\n"
+    "to receive [Nepgear] yet.\n"
+    "Press A or B to return.");
+
+static const u8 sText_NegaiboshiProceedGame_FemaleTrainer[] = _(
+    "You haven't progressed far enough\n"
+    "to receive [Neptune] yet.\n"
+    "Press A or B to return.");
+
+static const u8 sText_NegaiboshiPartyFull_MaleTrainer[] = _(
     "Your party is full!\n"
-    "Make room for JIRACHI first.\n"
+    "Make room for [Nepgear] first.\n"
+    "Press A or B to return.");
+
+static const u8 sText_NegaiboshiPartyFull_FemaleTrainer[] = _(
+    "Your party is full!\n"
+    "Make room for [Neptune] first.\n"
     "Press A or B to return.");
 
 static const u8 sText_NegaiboshiSaveFailed[] = _(
@@ -321,19 +353,32 @@ static u32 GetLocalMinuteCount(void)
 static void CreateNegaiboshiJirachi(struct Pokemon *mon)
 {
     u32 minuteCount = GetLocalMinuteCount();
-    u32 otId = NEGAIBOSHI_OT_ID;
+    u32 otId; // NEGAIBOSHI_OT_ID;
     u32 personality;
     u16 ivWord1;
     u16 ivWord2;
     u16 heldItem;
+    u16 species;
     u8 iv;
-    u8 otGender = TRAINER_GENDER_MALE;
-    u8 metLocation = METLOC_FATEFUL_ENCOUNTER;
-    u8 metLevel = NEGAIBOSHI_JIRACHI_LEVEL;
-    u8 metGame = GAME_VERSION;
-    u8 pokeball = ITEM_POKE_BALL;
-    u8 language = LANGUAGE_JAPANESE;
+    u8 otGender; // TRAINER_GENDER_MALE;
+    u8 metLocation = MAPSEC_ETC_WORLD_OF_NEGATIVE;
+    u8 metLevel = 5; // NEGAIBOSHI_JIRACHI_LEVEL;
+    u8 metGame = VERSION_IDENTIFIER_NEGA; // VERSION_RUBY;
+    u8 pokeball = BALL_STRANGE; // BALL_POKE;
+    u8 language = GAME_LANGUAGE; // LANGUAGE_JAPANESE;
     u8 fatefulEncounter = TRUE;
+    u8 assignRibbon = TRUE;
+
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+    {
+        otGender = TRAINER_GENDER_FEMALE;
+        species = SPECIES_ETC_NEPGEAR_NORMAL;
+    }
+    else
+    {
+        otGender = TRAINER_GENDER_MALE;
+        species = SPECIES_ETC_NEPTUNE_NORMAL;
+    }
 
     // Preserve tndys custom shiny/shadow/giftmon overworld settings
     u8 savedWeather = gSaveBlock1Ptr->weather;
@@ -343,10 +388,15 @@ static void CreateNegaiboshiJirachi(struct Pokemon *mon)
     u16 savedGiftOt = VarGet(VAR_GIFTMON_OT_SETTING);
     u16 savedGiftVersion = VarGet(VAR_GIFTMON_VERSION_SETTING);
 
+    otId = gSaveBlock2Ptr->playerTrainerId[0]
+        | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+        | (gSaveBlock2Ptr->playerTrainerId[2] << 16)
+        | (gSaveBlock2Ptr->playerTrainerId[3] << 24);                         
+
     sNegaiboshiRng = ((minuteCount >> 16) ^ (minuteCount & 0xFFFF)) ^ Random32() ^ gMain.vblankCounter1;
     personality = ((u32)NegaiboshiRandom() << 16) | NegaiboshiRandom();
-    while (GET_SHINY_VALUE(otId, personality) < 8)
-        personality++;
+ //   while (GET_SHINY_VALUE(otId, personality) < 8)
+ //       personality++;
 
     ivWord1 = NegaiboshiRandom();
     ivWord2 = NegaiboshiRandom();
@@ -363,7 +413,7 @@ static void CreateNegaiboshiJirachi(struct Pokemon *mon)
     VarSet(VAR_GIFTMON_OT_SETTING, 0);
     VarSet(VAR_GIFTMON_VERSION_SETTING, 0);
 
-    CreateMon(mon, SPECIES_JIRACHI, NEGAIBOSHI_JIRACHI_LEVEL, personality, OTID_STRUCT_PRESET(otId));
+    CreateMon(mon, species, metLevel, personality, OTID_STRUCT_PRESET(otId));
 
     gSaveBlock1Ptr->weather = savedWeather;
     if (savedForceShiny)
@@ -392,8 +442,9 @@ static void CreateNegaiboshiJirachi(struct Pokemon *mon)
     iv = (u8)((ivWord2 >> 10) & MAX_IV_MASK);
     SetMonData(mon, MON_DATA_SPDEF_IV, &iv);
 
-    SetMonData(mon, MON_DATA_NICKNAME, sNegaiboshiNickname);
-    SetMonData(mon, MON_DATA_OT_NAME, sNegaiboshiOtName);
+//    SetMonData(mon, MON_DATA_NICKNAME, sNegaiboshiNickname);
+//    SetMonData(mon, MON_DATA_OT_NAME, sNegaiboshiOtName);
+    SetMonData(mon, MON_DATA_OT_ID, gSaveBlock2Ptr->playerTrainerId);
     SetMonData(mon, MON_DATA_OT_GENDER, &otGender);
     SetMonData(mon, MON_DATA_LANGUAGE, &language);
     SetMonData(mon, MON_DATA_MET_LOCATION, &metLocation);
@@ -402,6 +453,32 @@ static void CreateNegaiboshiJirachi(struct Pokemon *mon)
     SetMonData(mon, MON_DATA_POKEBALL, &pokeball);
     SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
     SetMonData(mon, MON_DATA_MODERN_FATEFUL_ENCOUNTER, &fatefulEncounter);
+
+    SetMonData(mon, MON_DATA_WORLD_RIBBON, &assignRibbon);
+    
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+    {
+        SetMonMoveSlot(mon, MOVE_BINARY_CRUSHER, 0);
+        SetMonMoveSlot(mon, MOVE_CLASSIC_ICE_BEAM, 1);
+        SetMonMoveSlot(mon, MOVE_CROSS_DIVIDE, 2);
+        SetMonMoveSlot(mon, MOVE_ROAR_OF_TIME, 3);
+    }
+    else
+    {
+        SetMonMoveSlot(mon, MOVE_NEPTUNE_BREAK, 0);
+        SetMonMoveSlot(mon, MOVE_PLASMA_BLADE, 1);
+        SetMonMoveSlot(mon, MOVE_CROSS_DIVIDE, 2);
+        SetMonMoveSlot(mon, MOVE_SPACIAL_REND, 3);
+    }
+    gSaveBlock1Ptr->giftRibbons[0] = 58;
+    gSaveBlock1Ptr->giftRibbons[1] = 59;
+    gSaveBlock1Ptr->giftRibbons[2] = 60;
+    gSaveBlock1Ptr->giftRibbons[3] = 61;
+    gSaveBlock1Ptr->giftRibbons[4] = 62;
+    gSaveBlock1Ptr->giftRibbons[5] = 63;
+    gSaveBlock1Ptr->giftRibbons[6] = 64;
+    VarSet(VAR_GIFTMON1_IDENTIFIER, 254);
+    VarSet(VAR_GIFTMON2_IDENTIFIER, 10);
 
     CalculateMonStats(mon);
 }
@@ -454,7 +531,11 @@ static u8 DeliverNegaiboshiJirachi(void)
     CreateNegaiboshiJirachi(destMon);
     gPartiesCount[B_TRAINER_PLAYER] = partyCount + 1;
 
-    dexNum = SpeciesToNationalPokedexNum(SPECIES_JIRACHI);
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+        dexNum = SpeciesToNationalPokedexNum(SPECIES_ETC_NEPGEAR_NORMAL);
+    else
+        dexNum = SpeciesToNationalPokedexNum(SPECIES_ETC_NEPTUNE_NORMAL);
+
     if (dexNum != NATIONAL_DEX_NONE)
     {
         GetSetPokedexFlag(dexNum, FLAG_SET_SEEN);
@@ -486,11 +567,20 @@ static const u8 *GetNegaiboshiErrorMessage(u8 status)
     case NEGAIBOSHI_STATUS_NO_SAVE:
         return sText_NegaiboshiNoSave;
     case NEGAIBOSHI_STATUS_ALREADY_RECEIVED:
-        return sText_NegaiboshiAlreadyReceived;
+        if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+            return sText_NegaiboshiAlreadyReceived_MaleTrainer;
+        else
+            return sText_NegaiboshiAlreadyReceived_FemaleTrainer;
     case NEGAIBOSHI_STATUS_PROCEED_GAME:
-        return sText_NegaiboshiProceedGame;
+        if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+            return sText_NegaiboshiProceedGame_MaleTrainer;
+        else
+            return sText_NegaiboshiProceedGame_FemaleTrainer;
     case NEGAIBOSHI_STATUS_PARTY_FULL:
-        return sText_NegaiboshiPartyFull;
+        if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+            return sText_NegaiboshiPartyFull_MaleTrainer;
+        else
+            return sText_NegaiboshiPartyFull_FemaleTrainer;
     case NEGAIBOSHI_STATUS_SAVE_FAILED:
         return sText_NegaiboshiSaveFailed;
     case NEGAIBOSHI_STATUS_CORRUPT_SAVE:
@@ -581,7 +671,7 @@ static void CB2_NegaiboshiJirachi(void)
     case STATE_WAIT_FADE_IN:
         if (!gPaletteFade.active)
         {
-            m4aSongNumStart(MUS_RG_MYSTERY_GIFT);
+            m4aSongNumStart(MUS_NEP_OUTSIDE_THE_DIMENSION);
             gMain.state = STATE_CHECK_AND_PROMPT;
         }
         break;
@@ -591,7 +681,10 @@ static void CB2_NegaiboshiJirachi(void)
 
         if (status == NEGAIBOSHI_STATUS_OK)
         {
-            PrintCenteredMessage(sText_NegaiboshiPrompt);
+            if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+                PrintCenteredMessage(sText_NegaiboshiPrompt_MaleTrainer);
+            else
+                PrintCenteredMessage(sText_NegaiboshiPrompt_FemaleTrainer);
             gMain.state = STATE_WAIT_CONFIRM;
         }
         else
@@ -605,7 +698,10 @@ static void CB2_NegaiboshiJirachi(void)
         if (JOY_NEW(A_BUTTON))
         {
             PlaySE(SE_SELECT);
-            PrintCenteredMessage(sText_NegaiboshiReceiving);
+            if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+                PrintCenteredMessage(sText_NegaiboshiReceiving_MaleTrainer);
+            else
+                PrintCenteredMessage(sText_NegaiboshiReceiving_FemaleTrainer);
             sWaitTimer = NEGAIBOSHI_RECEIVE_FRAMES;
             gMain.state = STATE_RECEIVING_WAIT;
         }
@@ -628,7 +724,10 @@ static void CB2_NegaiboshiJirachi(void)
             if (status == NEGAIBOSHI_STATUS_OK)
             {
                 PlayFanfare(MUS_OBTAIN_ITEM);
-                PrintCenteredMessage(sText_NegaiboshiReceived);
+                if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+                    PrintCenteredMessage(sText_NegaiboshiReceived_MaleTrainer);
+                else
+                    PrintCenteredMessage(sText_NegaiboshiReceived_FemaleTrainer);
                 sJirachiAngle = 0;
                 gMain.state = STATE_GROW_JIRACHI;
             }
@@ -645,7 +744,10 @@ static void CB2_NegaiboshiJirachi(void)
         if (sJirachiAngle > 0x100)
         {
             UpdateJirachiSpriteAffine(0x100);
-            PrintCenteredMessage(sText_NegaiboshiReceivedDone);
+            if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
+                PrintCenteredMessage(sText_NegaiboshiReceivedDone_MaleTrainer);
+            else
+                PrintCenteredMessage(sText_NegaiboshiReceivedDone_FemaleTrainer);
             gMain.state = STATE_WAIT_EXIT_ACK;
         }
         else

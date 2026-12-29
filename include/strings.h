@@ -418,6 +418,11 @@ extern const u8 gText_RankingHall[];
 extern const u8 gText_ExchangeService[];
 
 extern const u8 gText_SlateportCity[];
+extern const u8 gText_ChunYu[];
+extern const u8 gText_Chenxi[];
+extern const u8 gText_Wuye[];
+extern const u8 gText_Luoxia[];
+extern const u8 gText_HealParty[];
 extern const u8 gText_BattleFrontier[];
 extern const u8 gText_SouthernIsland[];
 extern const u8 gText_NavelRock[];

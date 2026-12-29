@@ -1852,9 +1852,9 @@ const u16 gSummaryScreen_MoveEffect_Battle_Tilemap[] = INCBIN_U16("graphics/summ
 const u16 gSummaryScreen_MoveEffect_Contest_Tilemap[] = INCBIN_U16("graphics/summary_screen/effect_contest.bin");
 const u16 gSummaryScreen_MoveEffect_Cancel_Tilemap[] = INCBIN_U16("graphics/summary_screen/effect_cancel.bin");
 
-const u16 gIntroCopyright_Pal[] = INCGFX_U16("graphics/intro/copyright.png", ".gbapal");
-const u32 gIntroCopyright_Gfx[] = INCGFX_U32("graphics/intro/copyright.png", ".4bpp.smol");
-const u32 gIntroCopyright_Tilemap[] = INCGFX_U32("graphics/intro/copyright.bin", ".smolTM");
+const u16 gIntroCopyright_Pal[] = INCGFX_U16("graphics/title_screen/bg/copyright.png", ".gbapal");
+const u32 gIntroCopyright_Gfx[] = INCGFX_U32("graphics/title_screen/bg/copyright.png", ".8bpp.lz");
+const u32 gIntroCopyright_Tilemap[] = INCGFX_U32("graphics/title_screen/bg/full.bin", ".lz");
 
 const u16 gPokedexAreaScreenAreaUnknown_Pal[] = INCGFX_U16("graphics/pokedex/area_unknown.png", ".gbapal");
 const u32 gPokedexAreaScreenAreaUnknown_Gfx[] = INCGFX_U32("graphics/pokedex/area_unknown.png", ".4bpp.smol");

@@ -51,18 +51,18 @@
 
 #else
 
-#define FLAG_UNUSED_0x020    0x20 // Unused Flag
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
+#define FLAG_TrainerCard                                   0x20
+#define FLAG_removeKaiYi_1                                 0x21
+#define FLAG_SlateportCity_PokemonCenter_1F_Memories_Text  0x22
+#define FLAG_BADGE05                                       0x23 // Badge 5 obtained
+#define FLAG_RustboroCity_EventScript_01                   0x24
+#define FLAG_RustboroCity_EventScript_ShiTi                0x25
+#define FLAG_ROUTE104_01                                   0x26 // Gym Leader side quest 01
+#define FLAG_GUANZHU_01                                    0x27
+#define FLAG_GUANZHU_02                                    0x28
+#define FLAG_102ROUTE_NPC                                  0x29
+#define FLAG_XiaoXuan_0x02A                                0x2A
+#define FLAG_Guanzhu_0x02B                                 0x2B
 #define FLAG_UNUSED_0x02C    0x2C // Unused Flag
 #define FLAG_UNUSED_0x02D    0x2D // Unused Flag
 #define FLAG_UNUSED_0x02E    0x2E // Unused Flag
@@ -97,8 +97,8 @@
 #define FLAG_UNUSED_0x04B    0x4B // Unused Flag
 #define FLAG_UNUSED_0x04C    0x4C // Unused Flag
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag
-#define FLAG_UNUSED_0x04E    0x4E // Unused Flag
-#define FLAG_UNUSED_0x04F    0x4F // Unused Flag
+#define FLAG_SHOW_BLACK_TEXT    0x4E // Higanbana blackscreen text mode
+#define FLAG_SHOW_NPC_PICTURE   0x4F // Higanbana NPC portrait display mode
 
 // Scripts
 #define FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL  0x50

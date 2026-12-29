@@ -394,3 +394,17 @@ RivalsHouse_2F_Text_BrendanWhereShouldIGoNext:
 	.string "Hey, {PLAYER}, if I see you while I'm out\n"
 	.string "catching POKéMON, I can pitch you a\l"
 	.string "battle if you'd like.$"
+
+LittlerootTown_MaysHouse_2F_Scripts_1::
+	namebox Note_MSG
+	shownpcpic2 4, 208, 127, 0
+	msgbox LittlerootTown_MaysHouse_2F_MSG_1, MSGBOX_AUTOCLOSE
+	hidenpc2
+	hidenamebox
+	removeobject 1
+	setflag FLAG_UNUSED_0x1DF
+	end
+
+LittlerootTown_MaysHouse_2F_MSG_1:
+	@ .string "为什么一定要一男一女呢……\n不管怎么样，\l千万别选中我……$"
+	.string "Why does it have to be a boy and a girl...\nNo matter what,\lplease don't choose me...$"

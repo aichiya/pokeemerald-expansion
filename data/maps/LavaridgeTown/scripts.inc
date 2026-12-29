@@ -1,406 +1,381 @@
 LavaridgeTown_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, LavaridgeTown_OnTransition
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, LavaridgeTown_OnFrame
+	map_script MAP_SCRIPT_ON_TRANSITION, LavaridgeTown_Kaiyi_X
 	.byte 0
 
-LavaridgeTown_OnTransition:
-	setflag FLAG_VISITED_LAVARIDGE_TOWN
-	call_if_set FLAG_WHITEOUT_TO_LAVARIDGE, LavaridgeTown_EventScript_ClearLavaridgeWhiteOut
-	call_if_set FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, LavaridgeTown_EventScript_ShowMtChimneyTrainers
-	call Common_EventScript_SetupRivalGfxId
-	call Common_EventScript_SetupRivalOnBikeGfxId
-	call_if_eq VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_CheckSetRivalPos
-	call_if_eq VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_HideMapNamePopup
+LavaridgeTown_Kaiyi_X:
+	call LavaridgeTown_Kaiyi
+	call LavaridgeTown_Xiaoxuan
 	end
 
-LavaridgeTown_EventScript_ClearLavaridgeWhiteOut::
-	clearflag FLAG_WHITEOUT_TO_LAVARIDGE
+LavaridgeTown_Kaiyi:
+	checkflag FLAG_UNUSED_0x038
+	goto_if TRUE, LavaridgeTown_Kaiyi_Show
+	setflag FLAG_UNUSED_0x039
+	setvar VAR_ROUTE112_STATE, 1
 	return
 
-LavaridgeTown_EventScript_CheckSetRivalPos::
-	getplayerxy VAR_0x8004, VAR_0x8005
-	goto_if_eq VAR_0x8004, 9, LavaridgeTown_EventScript_SetRivalPos
+LavaridgeTown_Kaiyi_Show:
+	clearflag FLAG_UNUSED_0x039
+	checkflag FLAG_UNUSED_0x03A
+	goto_if TRUE, LavaridgeTown_Kaiyi_Show_2
 	return
 
-LavaridgeTown_EventScript_SetRivalPos::
-	setobjectxyperm LOCALID_LAVARIDGE_RIVAL, 11, 9
-	setobjectxyperm LOCALID_LAVARIDGE_RIVAL_ON_BIKE, 9, 8
-	setobjectmovementtype LOCALID_LAVARIDGE_RIVAL_ON_BIKE, MOVEMENT_TYPE_FACE_UP
-	clearflag FLAG_HIDE_LAVARIDGE_TOWN_RIVAL
+LavaridgeTown_Kaiyi_Show_2:
+	setflag FLAG_UNUSED_0x039
 	return
 
-LavaridgeTown_EventScript_ShowMtChimneyTrainers::
-	clearflag FLAG_HIDE_MT_CHIMNEY_TRAINERS
+LavaridgeTown_Xiaoxuan:
+	checkflag FLAG_UNUSED_0x040
+	goto_if TRUE, LavaridgeTown_Xiaoxuan_2
+	setflag FLAG_UNUSED_0x045
+	setvar VAR_ROUTE122_STATE, 1
 	return
 
-LavaridgeTown_EventScript_HideMapNamePopup::
-	setflag FLAG_HIDE_MAP_NAME_POPUP
+LavaridgeTown_Xiaoxuan_2:
+	checkflag FLAG_UNUSED_0x046
+	goto_if TRUE, LavaridgeTown_Xiaoxuan_3
+	clearflag FLAG_UNUSED_0x045
+	setvar VAR_ROUTE122_STATE, 0
 	return
 
-LavaridgeTown_OnFrame:
-	map_script_2 VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_RivalGiveGoGoggles
-	.2byte 0
-
-LavaridgeTown_EventScript_RivalGiveGoGoggles::
-	lockall
-	getplayerxy VAR_0x8008, VAR_0x8009
-	call_if_eq VAR_0x8008, 9, LavaridgeTown_EventScript_RivalNoticePlayer
-	call_if_ne VAR_0x8008, 9, LavaridgeTown_EventScript_RivalExitHerbShop
-	delay 20
-	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LavaridgeTown_EventScript_PlayMayMusic
-	call_if_eq VAR_RESULT, FEMALE, LavaridgeTown_EventScript_PlayBrendanMusic
-	call_if_eq VAR_0x8008, 9, LavaridgeTown_EventScript_RivalApproachPlayer1
-	call_if_ne VAR_0x8008, 9, LavaridgeTown_EventScript_RivalApproachPlayer2
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, LavaridgeTown_EventScript_MayGiveGoGoggles
-	goto_if_eq VAR_RESULT, FEMALE, LavaridgeTown_EventScript_BrendanGiveGoGoggles
-	end
-
-LavaridgeTown_EventScript_MayGiveGoGoggles::
-	msgbox LavaridgeTown_Text_MayNiceBadgesTakeThis, MSGBOX_DEFAULT
-	giveitem ITEM_GO_GOGGLES
-	setflag FLAG_RECEIVED_GO_GOGGLES
-	msgbox LavaridgeTown_Text_MayExplainGoGogglesChallengeDad, MSGBOX_DEFAULT
-	goto LavaridgeTown_EventScript_RivalExit
-	end
-
-LavaridgeTown_EventScript_BrendanGiveGoGoggles::
-	msgbox LavaridgeTown_Text_BrendanNiceBadgesTakeThis, MSGBOX_DEFAULT
-	giveitem ITEM_GO_GOGGLES
-	setflag FLAG_RECEIVED_GO_GOGGLES
-	msgbox LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad, MSGBOX_DEFAULT
-	goto LavaridgeTown_EventScript_RivalExit
-	end
-
-LavaridgeTown_EventScript_RivalExit::
-	closemessage
-	removeobject LOCALID_LAVARIDGE_RIVAL
-	addobject LOCALID_LAVARIDGE_RIVAL_ON_BIKE
-	delay 30
-	call_if_eq VAR_0x8008, 9, LavaridgeTown_EventScript_RivalExit1
-	call_if_ne VAR_0x8008, 9, LavaridgeTown_EventScript_RivalExit2
-	removeobject LOCALID_LAVARIDGE_RIVAL_ON_BIKE
-	setvar VAR_LAVARIDGE_TOWN_STATE, 2
-	clearflag FLAG_HIDE_MAP_NAME_POPUP
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	releaseall
-	end
-
-LavaridgeTown_EventScript_PlayMayMusic::
-	playbgm MUS_ENCOUNTER_MAY, TRUE
+LavaridgeTown_Xiaoxuan_3:
+	setflag FLAG_UNUSED_0x045
+	setvar VAR_ROUTE122_STATE, 1
 	return
 
-LavaridgeTown_EventScript_PlayBrendanMusic::
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
-	return
-
-LavaridgeTown_EventScript_RivalNoticePlayer::
-	applymovement LOCALID_LAVARIDGE_RIVAL, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
+LavaridgeTown_Xiaoxuan_4::
+	applymovement 3, LavaridgeTown_Xiaoxuan_Move_1
+	waitmovement 3
+	delay 60
+	applymovement 3, LavaridgeTown_Xiaoxuan_Move_2
+	waitmovement 3
+	removeobject 3
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox LavaridgeTown_Xiaoxuan_MSG_1, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	delay 60
+	applymovement 2, LavaridgeTown_Xiaoxuan_Move_3
+	waitmovement 2
 	playse SE_PIN
-	applymovement LOCALID_LAVARIDGE_RIVAL, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_LAVARIDGE_RIVAL, Common_Movement_Delay48
-	waitmovement 0
-	return
+	applymovement LOCALID_PLAYER, LavaridgeTown_Xiaoxuan_Move_4
+	waitmovement LOCALID_PLAYER
+	namebox Route108_LuoXi
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox LavaridgeTown_Xiaoxuan_MSG_2, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	applymovement 2, LavaridgeTown_Xiaoxuan_Move_5
+	waitmovement 2
+	applymovement LOCALID_PLAYER, LavaridgeTown_Xiaoxuan_Move_6
+	waitmovement LOCALID_PLAYER
+	namebox Route108_LuoXi
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox LavaridgeTown_Xiaoxuan_MSG_3, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	removeobject 2
+	applymovement LOCALID_PLAYER, LavaridgeTown_Xiaoxuan_Move_7
+	waitmovement LOCALID_PLAYER
+	namebox Route108_LuoXi
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox LavaridgeTown_Xiaoxuan_MSG_4, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	removeobject 2
+	fadescreen FADE_TO_BLACK
+	blacktext 0xe0, 50, LavaridgeTown_Xiaoxuan_MSG_5
+	closeblacktext
+	fadescreen FADE_FROM_BLACK
+	setflag FLAG_UNUSED_0x046
+	addvar VAR_EVENT_COUNTER, 1
+	setvar VAR_ROUTE122_STATE, 1
+	end
 
-LavaridgeTown_EventScript_RivalExitHerbShop::
-	opendoor 12, 15
-	waitdooranim
-	addobject LOCALID_LAVARIDGE_RIVAL
-	applymovement LOCALID_LAVARIDGE_RIVAL, LavaridgeTown_Movement_RivalExitHerbShop
-	waitmovement 0
-	closedoor 12, 15
-	waitdooranim
-	applymovement LOCALID_LAVARIDGE_RIVAL, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	playse SE_PIN
-	applymovement LOCALID_LAVARIDGE_RIVAL, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_LAVARIDGE_RIVAL, Common_Movement_Delay48
-	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
-	return
-
-LavaridgeTown_EventScript_RivalApproachPlayer1::
-	applymovement LOCALID_LAVARIDGE_RIVAL, LavaridgeTown_Movement_RivalApproachPlayer1
-	waitmovement 0
-	return
-
-LavaridgeTown_EventScript_RivalApproachPlayer2::
-	applymovement LOCALID_LAVARIDGE_RIVAL, LavaridgeTown_Movement_RivalApproachPlayer2
-	waitmovement 0
-	return
-
-LavaridgeTown_EventScript_RivalExit1::
-	applymovement LOCALID_PLAYER, LavaridgeTown_Movement_PlayerWatchRivalExit
-	applymovement LOCALID_LAVARIDGE_RIVAL_ON_BIKE, LavaridgeTown_Movement_RivalExit1
-	waitmovement 0
-	return
-
-LavaridgeTown_EventScript_RivalExit2::
-	applymovement LOCALID_LAVARIDGE_RIVAL_ON_BIKE, LavaridgeTown_Movement_RivalExit2
-	waitmovement 0
-	return
-
-LavaridgeTown_Movement_RivalExit2:
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
+LavaridgeTown_Xiaoxuan_Move_1:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	face_up
 	step_end
 
-LavaridgeTown_Movement_PlayerWatchRivalExit:
-	delay_16
-	delay_8
-	walk_in_place_faster_right
-	step_end
-
-LavaridgeTown_Movement_RivalExit1:
-	walk_fast_down
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	step_end
-
-LavaridgeTown_Movement_RivalApproachPlayer2:
+LavaridgeTown_Xiaoxuan_Move_2:
 	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	step_end
-
-LavaridgeTown_Movement_RivalApproachPlayer1:
 	walk_left
 	walk_left
 	walk_up
+	walk_up
 	step_end
 
-LavaridgeTown_Movement_RivalExitHerbShop:
+LavaridgeTown_Xiaoxuan_Move_3:
+	walk_left
+	walk_left
+	walk_left
+	face_up
+	step_end
+
+LavaridgeTown_Xiaoxuan_Move_4:
+	emote_question_mark
+	delay_16
+	walk_up
+	walk_up
+	walk_up
+	face_right
+	step_end
+
+LavaridgeTown_Xiaoxuan_Move_5:
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	face_up
+	step_end
+
+LavaridgeTown_Xiaoxuan_Move_6:
+	face_left
+	step_end
+
+LavaridgeTown_Xiaoxuan_Move_7:
+	walk_left
+	face_up
+	step_end
+
+LavaridgeTown_Xiaoxuan_MSG_5:
+	@ .string "我怄气同意了琰星的表白……\n甚至跟他后来的事情也……$"
+	.string "Out of spite, I accepted Yanxing's confession...\nAnd even everything that happened with him afterward...$"
+
+LavaridgeTown_Xiaoxuan_MSG_4:
+	@ .string "凯伊……\n是我误会你了……$"
+	.string "Kaiyi...\nI misunderstood you all along...$"
+
+LavaridgeTown_Xiaoxuan_MSG_3:
+	@ .string "焚烧炉？\n等等，\l她手里拿的是我给凯伊写的信？\p为什么你要这么做……\n难道说我和凯伊从始至终\l都是一场蒙在鼓里的误会么？\p这封信当时在我房间写了好久……$"
+	.string "An incinerator?\nWait--\lis she holding the letter I wrote to Kaiyi?!\pWhy would you do that...\nDoes that mean Kaiyi and I were kept in the dark\lby a misunderstanding from start to finish?\pI spent so long writing that letter in my room back then...$"
+
+LavaridgeTown_Xiaoxuan_MSG_1:
+	@ .string "这好像是我给凯伊送信的时候……\n那天他家里没有人，\l我就把信塞在了他家的门缝里了。$"
+	.string "This looks like the day I delivered my letter to Kaiyi...\nNobody was home that day,\lso I slipped the letter through the crack of his door.$"
+
+LavaridgeTown_Xiaoxuan_MSG_2:
+	@ .string "晓暄怎么也在……她在干什么？$"
+	.string "Why is Xiaoxuan here too... What is she doing?$"
+
+LavaridgeTown_Kaiyi_Script::
+	applymovement LOCALID_PLAYER, LavaridgeTown_Kaiyi_Script_Move_1
+	waitmovement LOCALID_PLAYER
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, RustboroCity_EventScript_01_Movement
+	waitmovement LOCALID_PLAYER
+	applymovement 1, LavaridgeTown_Kaiyi_Script_Move_2
+	waitmovement 1
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox LavaridgeTown_Kaiyi_Script_MSG_1, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	removeobject 1
+	setvar VAR_ROUTE112_STATE, 1
+	setflag FLAG_UNUSED_0x039
+	setflag FLAG_UNUSED_0x03A
+	end
+
+LavaridgeTown_Kaiyi_Script_Move_1:
+	walk_up
+	face_right
+	step_end
+
+LavaridgeTown_Kaiyi_Script_Move_2:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+LavaridgeTown_Kaiyi_Script_MSG_1:
+	@ .string "刚刚那个是凯伊？$"
+	.string "Was that Kaiyi just now?$"
+
+LavaridgeTown_LXHouse_T::
+	call_if_set 0x3F, LavaridgeTown_LXHouse_T_2
+	delay 60
+	applymovement LOCALID_PLAYER, LavaridgeTown_Movement_2
+	waitmovement LOCALID_PLAYER
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox LavaridgeTown_Text_1, MSGBOX_DEFAULT
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	closemessage
+	applymovement LOCALID_PLAYER, LavaridgeTown_Movement_1
+	waitmovement LOCALID_PLAYER
+	end
+
+LavaridgeTown_Text_1:
+	@ .string "门被锁了，进不去……$"
+	.string "The door is locked; I can't go inside...$"
+
+LavaridgeTown_Movement_1:
 	walk_down
 	step_end
 
-LavaridgeTown_EventScript_HotSpringsTrigger::
-	specialvar VAR_RESULT, GetPlayerFacingDirection
-	goto_if_eq VAR_RESULT, DIR_SOUTH, LavaridgeTown_EventScript_EnteredHotSprings
+LavaridgeTown_Movement_2:
+	face_up
+	delay_16
+	emote_exclamation_mark
+	step_end
+
+LavaridgeTown_LXHouse_T_2:
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox LavaridgeTown_Text_2, MSGBOX_DEFAULT
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	closemessage
+	setvar 0x4067, 1
 	end
 
-LavaridgeTown_EventScript_EnteredHotSprings::
-	incrementgamestat GAME_STAT_ENTERED_HOT_SPRINGS
+LavaridgeTown_Text_2:
+	@ .string "门可以打开了。$"
+	.string "The door can be opened now.$"
+
+LavaridgeTown_LXHouse_T_3::
+	delay 60
+	fadescreen FADE_TO_BLACK
+	delay 60
+	blacktext 0xe0, 50, LavaridgeTown_Text_3
+	closeblacktext
+	delay 60
+	fadescreen FADE_FROM_BLACK
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox LavaridgeTown_Text_4, MSGBOX_DEFAULT
+	hidenpc2
+	hidemonpic
+	closemessage
+	setvar 0x4068, 1
+	delay 60
+	playbgm MUS_RUSTBORO, FALSE
+	fadescreen FADE_TO_BLACK
+	setvar 0x8004, 0
+	special ShowCG
+	waitstate
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox LavaridgeTown_Text_5, MSGBOX_AUTOCLOSE
+	delay 60
+	msgbox LavaridgeTown_Text_6, MSGBOX_AUTOCLOSE
+	hidenpc2
+	hidemonpic
+	warpdoor MAP_SOOTOPOLIS_CITY, 10
 	end
 
-LavaridgeTown_EventScript_ExpertM::
-	msgbox LavaridgeTown_Text_HotSpringsNeverRunDry, MSGBOX_NPC
-	end
+LavaridgeTown_Text_3:
+	@ .string "还记得启明星公主的约定吗？\n这可能是我临走前\l最后能做的事情了……$"
+	.string "Do you still remember the Morning Star Princess promise?\nThis might be the last thing\lI can do before I leave...$"
 
-LavaridgeTown_EventScript_OldMan::
-	msgbox LavaridgeTown_Text_PokemonNippedBackside, MSGBOX_SIGN
-	end
+LavaridgeTown_Text_4:
+	@ .string "你是谁……那个约定……\n我想不起来了……\l头好痛……$"
+	.string "Who are you... That promise...\nI can't remember...\lMy head hurts so much...$"
 
-LavaridgeTown_EventScript_Twin::
-	msgbox LavaridgeTown_Text_BatheInHotSpringsEveryDay, MSGBOX_NPC
-	end
+LavaridgeTown_Text_5:
+	@ .string "你是谁……我想不起来了……$"
+	.string "Who are you... I can't remember...$"
 
-LavaridgeTown_EventScript_HotSpringsOldWoman1::
-	msgbox LavaridgeTown_Text_IfPokemonInHotSprings, MSGBOX_NPC
-	end
+LavaridgeTown_Text_6:
+	@ .string "先进去看看吧……$"
+	.string "Let's go inside and take a look first...$"
 
-LavaridgeTown_EventScript_HotSpringsOldWoman2::
-	msgbox LavaridgeTown_Text_HotSpringsClaims, MSGBOX_NPC
-	end
-
-LavaridgeTown_EventScript_ExpertF::
-	msgbox LavaridgeTown_Text_OhYouLikeHotSprings, MSGBOX_NPC
-	end
-
-LavaridgeTown_EventScript_EggWoman::
-	lock
-	faceplayer
-	goto_if_set FLAG_RECEIVED_LAVARIDGE_EGG, LavaridgeTown_EventScript_ReceivedEgg
-	msgbox LavaridgeTown_Text_HaveEggWillYouTakeIt, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, LavaridgeTown_EventScript_DeclineEgg
-	getpartysize
-	goto_if_eq VAR_RESULT, PARTY_SIZE, LavaridgeTown_EventScript_NoRoomForEgg
-	msgbox LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg, MSGBOX_DEFAULT
-	setflag FLAG_RECEIVED_LAVARIDGE_EGG
-	playfanfare MUS_OBTAIN_ITEM
-	message LavaridgeTown_Text_ReceivedTheEgg
+LavaridgeTown_HealPlayerParty_Scripts::
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox Rest_MSG, MSGBOX_DEFAULT
+	hidenamebox
+	closemessage
+	hidenpc2
+	hidemonpic
+	checkflag FLAG_UNUSED_0x03C
+	goto_if_eq LavaridgeTown_HealPlayerParty_Loop
+	fadescreen FADE_TO_BLACK
+	playfanfare MUS_HEAL
 	waitfanfare
-	giveegg SPECIES_WYNAUT
-	release
+	special HealPlayerParty
+	setrespawn HEAL_LOCATION_LAVARIDGE_TOWN
+	fadescreen FADE_FROM_BLACK
 	end
 
-LavaridgeTown_EventScript_ReceivedEgg::
-	msgbox LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare, MSGBOX_DEFAULT
-	release
+LavaridgeTown_HealPlayerParty_Loop:
+	multichoice 20, 2, MULTI_LAVARIDGE_HEAL_WARP, TRUE
+	compare VAR_RESULT, 0
+	goto_if_eq LavaridgeTown_HealPlayerParty_Heal
+	compare VAR_RESULT, 1
+	goto_if_eq LavaridgeTown_HealPlayerParty_WarpChunyu
+	compare VAR_RESULT, 2
+	goto_if_eq LavaridgeTown_HealPlayerParty_WarpChenxi
+	compare VAR_RESULT, 3
+	goto_if_eq LavaridgeTown_HealPlayerParty_WarpLuoxia
+	compare VAR_RESULT, 4
+	goto_if_eq LavaridgeTown_HealPlayerParty_Exit
+	goto LavaridgeTown_HealPlayerParty_Loop
+
+LavaridgeTown_HealPlayerParty_Heal:
+	fadescreen FADE_TO_BLACK
+	playfanfare MUS_HEAL
+	waitfanfare
+	special HealPlayerParty
+	setrespawn HEAL_LOCATION_LAVARIDGE_TOWN
+	fadescreen FADE_FROM_BLACK
+	goto LavaridgeTown_HealPlayerParty_Loop
+
+LavaridgeTown_HealPlayerParty_WarpChunyu:
+	fadescreen FADE_TO_BLACK
+	warp MAP_SLATEPORT_CITY, 28, 45
+	waitstate
+	fadescreen FADE_FROM_BLACK
 	end
 
-LavaridgeTown_EventScript_NoRoomForEgg::
-	msgbox LavaridgeTown_Text_NoRoomForThisEgg, MSGBOX_DEFAULT
-	release
+LavaridgeTown_HealPlayerParty_WarpChenxi:
+	fadescreen FADE_TO_BLACK
+	warp MAP_LITTLEROOT_TOWN, 29, 32
+	waitstate
+	fadescreen FADE_FROM_BLACK
 	end
 
-LavaridgeTown_EventScript_DeclineEgg::
-	msgbox LavaridgeTown_Text_AsYouWishThen, MSGBOX_DEFAULT
-	release
+LavaridgeTown_HealPlayerParty_WarpLuoxia:
+	fadescreen FADE_TO_BLACK
+	warp MAP_LILYCOVE_CITY, 32, 15
+	waitstate
+	fadescreen FADE_FROM_BLACK
 	end
 
-LavaridgeTown_EventScript_TownSign::
-	msgbox LavaridgeTown_Text_TownSign, MSGBOX_SIGN
+LavaridgeTown_HealPlayerParty_Exit:
 	end
-
-LavaridgeTown_EventScript_GymSign::
-	msgbox LavaridgeTown_Text_GymSign, MSGBOX_SIGN
-	end
-
-LavaridgeTown_EventScript_HerbShopSign::
-	msgbox LavaridgeTown_Text_HerbShopSign, MSGBOX_SIGN
-	end
-
-LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "MAY: {PLAYER}{KUN}! Long time no see!\p"
-	.string "Oh? While I visited the hot springs,\n"
-	.string "you got the LAVARIDGE GYM BADGE.\p"
-	.string "You must have collected\n"
-	.string "good POKéMON…\l"
-	.string "No, I believe you raised some.\p"
-	.string "I guess it would be okay for you to\n"
-	.string "have this.$"
-
-LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
-	.string "MAY: With those GO-GOGGLES, you'll\n"
-	.string "have no trouble getting through the\l"
-	.string "desert near ROUTE 111.\p"
-	.string "But, wow, {PLAYER}{KUN}…\n"
-	.string "Challenging GYMS…\p"
-	.string "You're trying hard because you don't\n"
-	.string "want to lose to me, I bet!\p"
-	.string "{PLAYER}{KUN}, I think I should challenge\n"
-	.string "your dad in PETALBURG GYM.\p"
-	.string "See you again!$"
-
-LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "BRENDAN: {PLAYER}, hey, it's been a while.\n"
-	.string "How's it going?\p"
-	.string "Hmm…\n"
-	.string "That's a decent collection of BADGES.\p"
-	.string "All right, then.\n"
-	.string "You may as well have this.$"
-
-LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
-	.string "BRENDAN: Keep those with you if you're\n"
-	.string "planning on going into that desert near\l"
-	.string "ROUTE 111.\p"
-	.string "There should be some POKéMON that\n"
-	.string "are exclusively desert-dwellers.\l"
-	.string "You might look around for those.\p"
-	.string "As for me…\n"
-	.string "I'm considering challenging NORMAN,\l"
-	.string "the GYM LEADER of PETALBURG.\p"
-	.string "Unlike you, {PLAYER}, your dad looks like\n"
-	.string "he really is tough.\p"
-	.string "See you around!$"
-
-LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "I have here an EGG.\p"
-	.string "I'd hoped to hatch it by covering it in\n"
-	.string "hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be enough…\p"
-	.string "I've heard it would be best if it were\n"
-	.string "kept together with POKéMON and\l"
-	.string "carried about.\p"
-	.string "You are a TRAINER, yes?\n"
-	.string "And your POKéMON radiate vitality.\p"
-	.string "So, what say you?\n"
-	.string "Will you take this EGG to hatch?$"
-
-LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "Good! I hope you'll walk plenty with\n"
-	.string "this here EGG!$"
-
-LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} received the EGG.$"
-
-LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Oh? You've too many POKéMON.\n"
-	.string "There's no room for this EGG…$"
-
-LavaridgeTown_Text_AsYouWishThen:
-	.string "As you wish, then…\p"
-	.string "If you have a change of heart about\n"
-	.string "hatching this EGG, I will be here.$"
-
-LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "Every so often, an EGG will be found at\n"
-	.string "the POKéMON DAY CARE.\p"
-	.string "Or at least that's how the rumor goes.$"
-
-LavaridgeTown_Text_HotSpringsNeverRunDry:
-	.string "We draw as much hot water as we need,\n"
-	.string "and yet the hot springs never run dry.\p"
-	.string "Isn't it magical?\p"
-	.string "These hot springs appear near active\n"
-	.string "volcanoes. Veins of water under the\l"
-	.string "ground are heated by magma to well up\l"
-	.string "as hot springs.$"
-
-LavaridgeTown_Text_PokemonNippedBackside:
-	.string "Being buried in this hot sand is…\n"
-	.string "Sigh…\p"
-	.string "So warm and heavenly…\p"
-	.string "Eh? Gyaah! Ouch!\p"
-	.string "A POKéMON nipped my backside!$"
-
-LavaridgeTown_Text_OhYouLikeHotSprings:
-	.string "Oh, you like hot springs, do you?\p"
-	.string "That's surprising for one as young\n"
-	.string "as you.$"
-
-LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-	.string "I bathe in the hot springs every day.\p"
-	.string "I want to become a beautiful and strong\n"
-	.string "GYM LEADER like FLANNERY.$"
-
-LavaridgeTown_Text_IfPokemonInHotSprings:
-	.string "If people put POKéMON in hot springs,\n"
-	.string "it might be seriously strange.\p"
-	.string "Why, it might be an electric bath, or\n"
-	.string "a bubble bath, or even a lava bath…$"
-
-LavaridgeTown_Text_HotSpringsClaims:
-	.string "They're claiming that these hot springs\n"
-	.string "are good for calming nervous tension,\l"
-	.string "relieving aching muscles, solving\l"
-	.string "romantic problems, and attracting\l"
-	.string "money…$"
-
-LavaridgeTown_Text_TownSign:
-	.string "LAVARIDGE TOWN\p"
-	.string "“POKéMON CENTER HOT SPRINGS\n"
-	.string "An excellent place for relaxing!”$"
-
-LavaridgeTown_Text_GymSign:
-	.string "LAVARIDGE TOWN POKéMON GYM\n"
-	.string "LEADER: FLANNERY\l"
-	.string "“One with a fiery passion that burns!”$"
-
-LavaridgeTown_Text_HerbShopSign:
-	.string "POKéMON HERB SHOP\n"
-	.string "“Bitter taste--better cure!”$"
-

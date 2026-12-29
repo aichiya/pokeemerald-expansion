@@ -69,6 +69,8 @@ PlayersHouse_2F_EventScript_WallClock::
 	releaseall
 	end
 
+.set LOCALID_PLAYERS_HOUSE_2F_MOM, 1
+
 PlayersHouse_2F_EventScript_MomComesUpstairsMale::
 	setvar VAR_0x8008, LOCALID_PLAYERS_HOUSE_2F_MOM
 	addobject VAR_0x8008
@@ -482,6 +484,8 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 PlayersHouse_1F_EventScript_AirLatiBroadcast::
 	setflag FLAG_SYS_TV_LATIAS_LATIOS
 	return
+
+.set LOCALID_PLAYERS_HOUSE_1F_DAD, 5
 
 PlayersHouse_1F_EventScript_SetUpObjectEventVarsMale::
 	setvar VAR_0x8008, MALE

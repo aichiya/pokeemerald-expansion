@@ -253,6 +253,13 @@ gScriptCmdTable::
 	script_cmd_table_entry SCR_OP_DYNMULTIPUSH                  ScrCmd_dynmultipush,                requests_effects=1
 	script_cmd_table_entry SCR_OP_HIDEFOLLOWER                  ScrCmd_hidefollower,                requests_effects=1
 	script_cmd_table_entry SCR_OP_GETBRAILLESTRINGWIDTH         ScrCmd_getbraillestringwidth,       requests_effects=1
+	script_cmd_table_entry SCR_OP_SHOWNPCPIC                    ScrCmd_shownpcpic,                  requests_effects=1
+	script_cmd_table_entry SCR_OP_BLACKTEXT                     ScrCmd_blacktext,                   requests_effects=1
+	script_cmd_table_entry SCR_OP_CLOSEBLACKTEXT                ScrCmd_closeblacktext,              requests_effects=1
+	script_cmd_table_entry SCR_OP_SHOWNPCPIC2                   ScrCmd_shownpcpic2,                 requests_effects=1
+	script_cmd_table_entry SCR_OP_HIDENPC2                      ScrCmd_hidenpc2,                    requests_effects=1
+	script_cmd_table_entry SCR_OP_NAMEBOX                       ScrCmd_namebox,                     requests_effects=1
+	script_cmd_table_entry SCR_OP_HIDENAMEBOX                   ScrCmd_hidenamebox,                 requests_effects=1
 
 	.if ALLOCATE_SCRIPT_CMD_TABLE
 gScriptCmdTableEnd::

@@ -789,3 +789,15 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "Yeah, absolutely right!\p"
 	.string "“{STR_VAR_1}” is the\n"
 	.string "definition of “in” right now.$"
+
+DewfordTown_Scritps::
+	checkflag FLAG_UNUSED_0x1DE
+	goto_if TRUE, DewfordTown_Scritps_2
+	applymovement LOCALID_PLAYER, RustboroCity_EventScript_ShiTi_Movement
+	waitmovement LOCALID_PLAYER
+	warpsilent MAP_DEWFORD_TOWN, 8, 0
+	end
+
+DewfordTown_Scritps_2:
+	setvar VAR_ROUTE125_STATE, 1
+	end

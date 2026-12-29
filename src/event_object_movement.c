@@ -497,6 +497,14 @@ const u8 gInitialMovementTypeFacingDirections[NUM_MOVEMENT_TYPES] = {
 #include "data/object_events/object_event_graphics_info_followers.h"
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
+    {gObjectEventPal_Black2,                OBJ_EVENT_PAL_TAG_BLACK_2},
+    {gObjectEventPal_Black,                 OBJ_EVENT_PAL_TAG_BLACK},
+    {gObjectEventPal_Luoman,                OBJ_EVENT_PAL_TAG_LUOMAN},
+    {gObjectEventPal_Kaiyi2,                OBJ_EVENT_PAL_TAG_KAIYI_2},
+    {gObjectEventPal_MD,                    OBJ_EVENT_PAL_TAG_MD},
+    {gObjectEventPal_KaiYi,                 OBJ_EVENT_PAL_TAG_KAIYI},
+    {gObjectEventPal_Luoxi,                 OBJ_EVENT_PAL_TAG_LUOXI},
+    {gObjectEventPal_Xiaoxuan,              OBJ_EVENT_PAL_TAG_XIAOXUAN},
     {gObjectEventPal_Npc1,                  OBJ_EVENT_PAL_TAG_NPC_1},
     {gObjectEventPal_Npc2,                  OBJ_EVENT_PAL_TAG_NPC_2},
     {gObjectEventPal_Npc3,                  OBJ_EVENT_PAL_TAG_NPC_3},

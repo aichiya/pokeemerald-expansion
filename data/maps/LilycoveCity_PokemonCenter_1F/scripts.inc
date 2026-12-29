@@ -1,66 +1,32 @@
+.set LOCALID_NURSE, 1
+
 LilycoveCity_PokemonCenter_1F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, LilycoveCity_PokemonCenter_1F_OnTransition
-	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
 	.byte 0
 
-LilycoveCity_PokemonCenter_1F_OnTransition:
-	setrespawn HEAL_LOCATION_LILYCOVE_CITY
-	goto LilycoveCity_PokemonCenter_1F_EventScript_SetLilycoveLadyGfx
+LilycoveCity_PokemonCenter_1F_1::
+	shownpcpic2 4, 208, 127, 0
+	namebox Note_MSG_BIJI
+	msgbox LilycoveCity_PokemonCenter_1F_MSG_1, MSGBOX_AUTOCLOSE
+	hidenamebox
+	closemessage
+	hidenpc2
 	end
 
-@ SetLilycoveLadyGfx returns TRUE if its the Contest Lady
-LilycoveCity_PokemonCenter_1F_EventScript_SetLilycoveLadyGfx::
-	special SetLilycoveLadyGfx
-	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_PokemonCenter_1F_EventScript_HideContestLadyMon
-	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_PokemonCenter_1F_EventScript_ShowContestLadyMon
+LilycoveCity_PokemonCenter_1F_MSG_1:
+	@ .string "……二人之遗体，\n需共同沉于神坛深渊，\l此为‘同归’。\p以此向GHOST展示，\n世间最纯粹之联结亦可被其拆散，\l满足其怨念，\l使其重归沉寂。\l若二人未能‘同归’，或一方缺失，\l则GHOST将破封而出，\l视其为彻底的背叛与嘲弄，\l灾祸将降临大地……$"
+	.string "...The bodies of both must sink together\ninto the abyss of the altar.\lThis is called 'Shared Return.'\pBy this, GHOST is shown that even the purest bond\nin this world can be torn apart by it,\lsatisfying its grudge\land returning it to slumber.\lIf the two fail to 'return together,' or if one is missing,\lGHOST will break free from its seal,\lseeing it as utter betrayal and mockery,\land calamity will descend upon the land...$"
+
+LilycoveCity_PokemonCenter_1F_2::
+	shownpcpic2 4, 208, 127, 0
+	namebox Note_MSG
+	msgbox LilycoveCity_PokemonCenter_1F_MSG_2, MSGBOX_AUTOCLOSE
+	hidenamebox
+	closemessage
+	hidenpc2
+	removeobject 1
+	setflag FLAG_UNUSED_0x271
 	end
 
-LilycoveCity_PokemonCenter_1F_EventScript_HideContestLadyMon::
-	setflag FLAG_HIDE_LILYCOVE_POKEMON_CENTER_CONTEST_LADY_MON
-	end
-
-LilycoveCity_PokemonCenter_1F_EventScript_ShowContestLadyMon::
-	clearflag FLAG_HIDE_LILYCOVE_POKEMON_CENTER_CONTEST_LADY_MON
-	end
-
-LilycoveCity_PokemonCenter_1F_EventScript_Nurse::
-	setvar VAR_0x800B, LOCALID_LILYCOVE_NURSE
-	call Common_EventScript_PkmnCenterNurse
-	waitmessage
-	waitbuttonpress
-	release
-	end
-
-LilycoveCity_PokemonCenter_1F_EventScript_Boy::
-	msgbox LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon, MSGBOX_NPC
-	end
-
-LilycoveCity_PokemonCenter_1F_EventScript_Maniac::
-	lock
-	faceplayer
-	goto_if_set FLAG_BADGE07_GET, LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone
-	msgbox LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels, MSGBOX_DEFAULT
-	release
-	end
-
-LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone::
-	msgbox LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels, MSGBOX_DEFAULT
-	release
-	end
-
-LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
-	.string "I wonder how many kinds of POKéMON\n"
-	.string "there are in the world.\p"
-	.string "It'd be great to cross seas and\n"
-	.string "trade POKéMON with people far away.$"
-
-LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
-	.string "I've been hearing about some rotten\n"
-	.string "scoundrels who steal POKéMON and rip\l"
-	.string "off METEORITES.$"
-
-LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
-	.string "Those rotten scoundrels who steal\n"
-	.string "POKéMON and rip off METEORITES…\p"
-	.string "I haven't seen them around recently.$"
-
+LilycoveCity_PokemonCenter_1F_MSG_2:
+	@ .string "我们什么都不知道，\n我们只是……遵从传统。$"
+	.string "We don't know anything...\nWe were only... following tradition.$"

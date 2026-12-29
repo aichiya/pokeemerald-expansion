@@ -2255,10 +2255,13 @@ static void UpdateSandstormSwirlSprite(struct Sprite *sprite)
 
 void Shade_InitVars(void)
 {
+    if (IsShadowMapLayout())
+        Weather_SetBlendCoeffs(4, 7); // Indoor shadows
     gWeatherPtr->initStep = 0;
     gWeatherPtr->targetColorMapIndex = 3;
     gWeatherPtr->colorMapStepDelay = 20;
-    Weather_SetBlendCoeffs(8, BASE_SHADOW_INTENSITY); // preserve shadow darkness
+    if (!IsShadowMapLayout())
+        Weather_SetBlendCoeffs(8, BASE_SHADOW_INTENSITY); // preserve shadow darkness
     gWeatherPtr->noShadows = FALSE;
 }
 

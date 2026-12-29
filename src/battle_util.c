@@ -5118,6 +5118,8 @@ bool32 CanBattlerEscape(enum BattlerId battler)
         return FALSE;
     else if (gBattleMons[battler].volatiles.semiInvulnerable == STATE_SKY_DROP_TARGET)
         return FALSE;
+    else if (B_FLAG_NO_ESCAPE_WILD != 0 && FlagGet(B_FLAG_NO_ESCAPE_WILD) && !(gBattleTypeFlags & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER)))
+        return FALSE;
     else
         return TRUE;
 }

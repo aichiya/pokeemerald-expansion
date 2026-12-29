@@ -1,54 +1,47 @@
 Route107_MapScripts::
 	.byte 0
 
-Route107_EventScript_Darrin::
-	trainerbattle_single TRAINER_DARRIN, Route107_Text_DarrinIntro, Route107_Text_DarrinDefeated
-	msgbox Route107_Text_DarrinPostBattle, MSGBOX_AUTOCLOSE
+Route107_EventScript_1::
+	namebox xiaoxuan_MSG
+	shownpc 2, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox Route107_MSG_1, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	removeobject 1
+	setflag FLAG_UNUSED_0x272
+	addvar VAR_EVENT_COUNTER, 1
 	end
 
-Route107_EventScript_Tony::
-	trainerbattle_single TRAINER_TONY_1, Route107_Text_TonyIntro, Route107_Text_TonyDefeated, Route107_EventScript_TonyRegisterMatchCallAfterBattle
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route107_EventScript_TonyRematch
-	msgbox Route107_Text_TonyPostBattle, MSGBOX_DEFAULT
-	release
+Route107_MSG_1:
+	@ .string "我会为你报仇的……$"
+	.string "I will avenge you...$"
+
+Route107_EventScript_2::
+	namebox Note_MSG
+	shownpcpic2 4, 208, 127, 0
+	msgbox Route107_MSG_2, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	removeobject 2
+	setflag FLAG_UNUSED_0x273
 	end
 
-Route107_EventScript_TonyRegisterMatchCallAfterBattle::
-	special PlayerFaceTrainerAfterBattle
-	waitmovement 0
-	msgbox Route107_Text_TonyRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_TONY_1
-	release
+Route107_MSG_2:
+	@ .string "那孩子还那么年轻……$"
+	.string "That child was still so young...$"
+
+Route107_EventScript_3::
+	namebox Note_MSG
+	shownpcpic2 4, 208, 127, 0
+	msgbox Route107_MSG_3, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	removeobject 3
+	setflag FLAG_UNUSED_0x274
 	end
 
-Route107_EventScript_TonyRematch::
-	trainerbattle_rematch TRAINER_TONY_1, Route107_Text_TonyRematchIntro, Route107_Text_TonyRematchDefeated
-	msgbox Route107_Text_TonyRematchPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route107_EventScript_Denise::
-	trainerbattle_single TRAINER_DENISE, Route107_Text_DeniseIntro, Route107_Text_DeniseDefeated
-	msgbox Route107_Text_DenisePostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route107_EventScript_Beth::
-	trainerbattle_single TRAINER_BETH, Route107_Text_BethIntro, Route107_Text_BethDefeated
-	msgbox Route107_Text_BethPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route107_EventScript_Lisa::
-	trainerbattle_double TRAINER_LISA_AND_RAY, Route107_Text_LisaIntro, Route107_Text_LisaDefeated, Route107_Text_LisaNotEnoughPokemon
-	msgbox Route107_Text_LisaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route107_EventScript_Ray::
-	trainerbattle_double TRAINER_LISA_AND_RAY, Route107_Text_RayIntro, Route107_Text_RayDefeated, Route107_Text_RayNotEnoughPokemon
-	msgbox Route107_Text_RayPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route107_EventScript_Camron::
-	trainerbattle_single TRAINER_CAMRON, Route107_Text_CamronIntro, Route107_Text_CamronDefeated
-	msgbox Route107_Text_CamronPostBattle, MSGBOX_AUTOCLOSE
-	end
-
+Route107_MSG_3:
+	@ .string "这不是谋杀，\n是神圣的归化。\l你们的灵魂\l将与这片土地同在，\l成为GHOST永恒的沉眠曲。$"
+	.string "This is not murder,\nit is a sacred consecration.\lYour souls\lshall remain with this land,\lbecoming GHOST's eternal lullaby.$"

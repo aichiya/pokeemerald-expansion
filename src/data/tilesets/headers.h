@@ -93,7 +93,7 @@ const struct Tileset gTileset_Mauville =
     .palettes = gTilesetPalettes_Mauville,
     .metatiles = gMetatiles_Mauville,
     .metatileAttributes = gMetatileAttributes_Mauville,
-    .callback = InitTilesetAnim_Mauville,
+    .callback = NULL,
 };
 
 const struct Tileset gTileset_Lavaridge =
@@ -830,6 +830,171 @@ const struct Tileset gTileset_UnionRoom =
     .palettes = gTilesetPalettes_UnionRoom,
     .metatiles = gMetatiles_UnionRoom,
     .metatileAttributes = gMetatileAttributes_UnionRoom,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Test =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_Test,
+    .palettes = gTilesetPalettes_Test,
+    .metatiles = gMetatiles_Test,
+    .metatileAttributes = gMetatileAttributes_Test,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Test2 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Test2,
+    .palettes = gTilesetPalettes_Test2,
+    .metatiles = gMetatiles_Test2,
+    .metatileAttributes = gMetatileAttributes_Test2,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_BubbleTilieset1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_BubbleTilieset1,
+    .palettes = gTilesetPalettes_BubbleTilieset1,
+    .metatiles = gMetatiles_BubbleTilieset1,
+    .metatileAttributes = gMetatileAttributes_BubbleTilieset1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MAP01 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_MAP01,
+    .palettes = gTilesetPalettes_MAP01,
+    .metatiles = gMetatiles_MAP01,
+    .metatileAttributes = gMetatileAttributes_MAP01,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_map01t1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_map01t1,
+    .palettes = gTilesetPalettes_map01t1,
+    .metatiles = gMetatiles_map01t1,
+    .metatileAttributes = gMetatileAttributes_map01t1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MAP02 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_MAP02,
+    .palettes = gTilesetPalettes_MAP02,
+    .metatiles = gMetatiles_MAP02,
+    .metatileAttributes = gMetatileAttributes_MAP02,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CAVE =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_CAVE,
+    .palettes = gTilesetPalettes_CAVE,
+    .metatiles = gMetatiles_CAVE,
+    .metatileAttributes = gMetatileAttributes_CAVE,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CAVET1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_CAVET1,
+    .palettes = gTilesetPalettes_CAVET1,
+    .metatiles = gMetatiles_CAVET1,
+    .metatileAttributes = gMetatileAttributes_CAVET1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_room =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_room,
+    .palettes = gTilesetPalettes_room,
+    .metatiles = gMetatiles_room,
+    .metatileAttributes = gMetatileAttributes_room,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_roomT1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_roomT1,
+    .palettes = gTilesetPalettes_roomT1,
+    .metatiles = gMetatiles_roomT1,
+    .metatileAttributes = gMetatileAttributes_roomT1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_MAP03 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_MAP03,
+    .palettes = gTilesetPalettes_MAP03,
+    .metatiles = gMetatiles_MAP03,
+    .metatileAttributes = gMetatileAttributes_MAP03,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_map03t1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_map03t1,
+    .palettes = gTilesetPalettes_map03t1,
+    .metatiles = gMetatiles_map03t1,
+    .metatileAttributes = gMetatileAttributes_map03t1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_map04 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_map04,
+    .palettes = gTilesetPalettes_map04,
+    .metatiles = gMetatiles_map04,
+    .metatileAttributes = gMetatileAttributes_map04,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_mapg =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_mapg,
+    .palettes = gTilesetPalettes_mapg,
+    .metatiles = gMetatiles_mapg,
+    .metatileAttributes = gMetatileAttributes_mapg,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_pokecenter =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_pokecenter,
+    .palettes = gTilesetPalettes_pokecenter,
+    .metatiles = gMetatiles_pokecenter,
+    .metatileAttributes = gMetatileAttributes_pokecenter,
     .callback = NULL,
 };
 

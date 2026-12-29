@@ -2,28 +2,15 @@ LilycoveCity_House2_MapScripts::
 	.byte 0
 
 LilycoveCity_House2_EventScript_FatMan::
-	lock
-	faceplayer
-	goto_if_set FLAG_RECEIVED_TM_REST, LilycoveCity_House2_EventScript_ReceivedRest
-	msgbox LilycoveCity_House2_Text_NotAwakeYetHaveThis, MSGBOX_DEFAULT
-	giveitem ITEM_TM_REST
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM_REST
-	msgbox LilycoveCity_House2_Text_SleepIsEssential, MSGBOX_DEFAULT
-	release
+	namebox Note_MSG
+	shownpcpic2 4, 208, 127, 0
+	msgbox LilycoveCity_House2_1, MSGBOX_AUTOCLOSE
+	hidenpc2
+	hidenamebox
+	removeobject 1
+	setflag FLAG_UNUSED_0x26D
 	end
 
-LilycoveCity_House2_EventScript_ReceivedRest::
-	msgbox LilycoveCity_House2_Text_SleepIsEssential, MSGBOX_DEFAULT
-	release
-	end
-
-LilycoveCity_House2_Text_NotAwakeYetHaveThis:
-	.string "Huh? What? What's that?\p"
-	.string "I'm not near awake yet…\n"
-	.string "You can have this…$"
-
-LilycoveCity_House2_Text_SleepIsEssential:
-	.string "Yawn…\p"
-	.string "Sleep is essential for good health…\n"
-	.string "Sleep and regain health…$"
+LilycoveCity_House2_1:
+	@ .string "贡品准备好了吗？\n要最好的果实和纯净的泉水……\l不是给GHOST吃的，\l是给那两个孩子的……\l让他们上路前，\l能尝到人世间最后一丝甜。$"
+	.string "Are the offerings ready?\nWe need the finest fruits and purest spring water...\lThey're not for GHOST to eat,\lthey're for those two children...\lSo before they set off,\lthey can taste one last bit of sweetness in this world.$"

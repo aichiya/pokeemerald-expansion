@@ -1,109 +1,99 @@
 Route102_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route102_OnEnter
 	.byte 0
 
-Route102_EventScript_LittleBoy::
-	msgbox Route102_Text_ImNotVeryTall, MSGBOX_NPC
+Route102_OnEnter:
+	call_if_set FLAG_102ROUTE_NPC, Route102_True_Tile
 	end
 
-Route102_EventScript_RouteSignOldale::
-	msgbox Route102_Text_RouteSignOldale, MSGBOX_SIGN
+Route102_True_Tile:
+	setmetatile 19, 14, 629, TRUE
+	setmetatile 19, 13, 621, FALSE
+	return
+
+Route102_Tig::
+	applymovement LOCALID_PLAYER, Route102_Tig_1
+	waitmovement LOCALID_PLAYER
+	shownpcpic2 4, 208, 127, 0
+	namebox Wenhao
+	msgbox Route102_MSG_1, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	playmoncry 92, CRY_MODE_NORMAL
+	waitmoncry
+	delay 60
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, MapEventScript102_1
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox Route102_MSG_2, MSGBOX_AUTOCLOSE
+	hidenamebox
+	setflag FLAG_102ROUTE_NPC
+	removeobject 1
+	delay 60
+	namebox Route108_LuoXi
+	msgbox Route102_MSG_3, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	setvar VAR_ROUTE102_STATE, 1
 	end
 
-Route102_EventScript_RouteSignPetalburg::
-	msgbox Route102_Text_RouteSignPetalburg, MSGBOX_SIGN
+Route102_MSG_1:
+	@ .string "眨眼间就走散了，\n刚刚他们是往哪儿……$"
+	.string "We got separated in the blink of an eye.\nWhere did they just go...$"
+
+Route102_MSG_2:
+	@ .string "什么声音?$"
+	.string "What was that sound?$"
+
+Route102_MSG_3:
+	@ .string "人不见了?$"
+	.string "They vanished?$"
+
+MapEventScript102_1:
+	emote_exclamation_mark
+	step_end
+
+Route102_Tig_1:
+	face_left
+	step_end
+
+Wild_Battle01::
+	setwildbattle 92, 10, 0
+	playmoncry 92, CRY_MODE_NORMAL
+	delay 28
+	waitmoncry
+	shownpc 0, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox Route108_LuoXi
+	msgbox Route102_MSG_4, MSGBOX_DEFAULT
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	closemessage
+	special StartRegiBattle
+	playbgm MUS_RG_LAVENDER, FALSE
+	waitstate
+	setvar VAR_ROUTE103_STATE, 1
+	warpsilent MAP_ROUTE102, 19, 15
 	end
 
-Route102_EventScript_Boy::
-	msgbox Route102_Text_CatchWholeBunchOfPokemon, MSGBOX_NPC
+Route102_MSG_4:
+	@ .string "有什么东西在靠近……$"
+	.string "Something is approaching...$"
+
+Route102_Scripts_1::
+	namebox Note_MSG
+	shownpcpic2 4, 208, 127, 0
+	msgbox Route102_MSG_5, MSGBOX_AUTOCLOSE
+	hidenpc2
+	hidenamebox
+	setflag FLAG_UNUSED_0x1DA
+	removeobject 2
 	end
 
-Route102_EventScript_Calvin::
-	trainerbattle_single TRAINER_CALVIN_1, Route102_Text_CalvinIntro, Route102_Text_CalvinDefeated, Route102_EventScript_CalvinRegisterMatchCallAfterBattle
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route102_EventScript_CalvinRematch
-	setvar VAR_0x8004, TRAINER_CALVIN_1
-	specialvar VAR_RESULT, IsTrainerRegistered
-	goto_if_eq VAR_RESULT, FALSE, Route102_EventScript_CalvinTryRegister
-	msgbox Route102_Text_CalvinPostBattle, MSGBOX_DEFAULT
-	release
-	end
-
-Route102_EventScript_CalvinRegisterMatchCallAfterBattle::
-	special PlayerFaceTrainerAfterBattle
-	waitmovement 0
-	goto_if_set FLAG_HAS_MATCH_CALL, Route102_EventScript_CalvinRegisterMatchCall
-	release
-	end
-
-Route102_EventScript_CalvinRegisterMatchCall::
-	msgbox Route102_Text_CalvinRegisterShort, MSGBOX_DEFAULT
-	register_matchcall TRAINER_CALVIN_1
-	release
-	end
-
-Route102_EventScript_CalvinTryRegister::
-	goto_if_set FLAG_HAS_MATCH_CALL, Route102_EventScript_CalvinRegister
-	msgbox Route102_Text_CalvinPostBattle, MSGBOX_DEFAULT
-	release
-	end
-
-Route102_EventScript_CalvinRegister::
-	msgbox Route102_Text_CalvinRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_CALVIN_1
-	release
-	end
-
-Route102_EventScript_CalvinRematch::
-	trainerbattle_rematch TRAINER_CALVIN_1, Route102_Text_CalvinRematchIntro, Route102_Text_CalvinRematchDefeated
-	msgbox Route102_Text_CalvinRematchPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route102_EventScript_Rick::
-	trainerbattle_single TRAINER_RICK, Route102_Text_RickIntro, Route102_Text_RickDefeated
-	msgbox Route102_Text_RickPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route102_EventScript_Tiana::
-	trainerbattle_single TRAINER_TIANA, Route102_Text_TianaIntro, Route102_Text_TianaDefeated
-	msgbox Route102_Text_TianaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route102_EventScript_Allen::
-	trainerbattle_single TRAINER_ALLEN, Route102_Text_AllenIntro, Route102_Text_AllenDefeated
-	msgbox Route102_Text_AllenPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route102_Text_WatchMeCatchPokemon:
-	.string "WALLY: {PLAYER}…\n"
-	.string "POKéMON hide in tall grass like this,\l"
-	.string "don't they?\p"
-	.string "Please watch me and see if I can\n"
-	.string "catch one properly.\p"
-	.string "…Whoa!$"
-
-Route102_Text_WallyIDidIt:
-	.string "WALLY: I did it… It's my…\n"
-	.string "My POKéMON!$"
-
-Route102_Text_LetsGoBack:
-	.string "{PLAYER}, thank you!\n"
-	.string "Let's go back to the GYM!$"
-
-Route102_Text_ImNotVeryTall:
-	.string "I'm…not very tall, so I sink right\n"
-	.string "into tall grass.\p"
-	.string "The grass goes up my nose and…\n"
-	.string "Fwafwafwafwafwa…\p"
-	.string "Fwatchoo!$"
-
-Route102_Text_CatchWholeBunchOfPokemon:
-	.string "I'm going to catch a whole bunch of\n"
-	.string "POKéMON!$"
-
-Route102_Text_RouteSignOldale:
-	.string "ROUTE 102\n"
-	.string "{RIGHT_ARROW} OLDALE TOWN$"
-
-Route102_Text_RouteSignPetalburg:
-	.string "ROUTE 102\n"
-	.string "{LEFT_ARROW} PETALBURG CITY$"
+Route102_MSG_5:
+	@ .string "暗古神坛的祭品，\n需要一男一女两人才能正常执行。$"
+	.string "The sacrifice at the Dark Ancient Altar\nrequires both a man and a woman to proceed properly.$"

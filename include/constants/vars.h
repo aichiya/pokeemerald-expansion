@@ -109,13 +109,21 @@
 #define VAR_LAVARIDGE_TOWN_STATE                         0x4053
 #define VAR_CURRENT_SECRET_BASE                          0x4054 // was probably allocated for VAR_FALLARBOR_TOWN_STATE at one point
 #define VAR_VERDANTURF_TOWN_STATE                        0x4055 // Unused Var
+#define VAR_BAG                                          VAR_VERDANTURF_TOWN_STATE
 #define VAR_PACIFIDLOG_TOWN_STATE                        0x4056 // Unused Var
+#define VAR_ChunYu_KaiYi                                 VAR_PACIFIDLOG_TOWN_STATE
 #define VAR_PETALBURG_CITY_STATE                         0x4057
+#define VAR_SLATEPORT_CITY_POKEMON_CENTER_1F_MEMORIES    VAR_PETALBURG_CITY_STATE
 #define VAR_SLATEPORT_CITY_STATE                         0x4058
+#define VAR_RustboroCity_EventScript_01                  VAR_SLATEPORT_CITY_STATE
 #define VAR_MAUVILLE_CITY_STATE                          0x4059 // Unused Var
+#define VAR_RustboroCity_EventScript_02                  VAR_MAUVILLE_CITY_STATE
 #define VAR_RUSTBORO_CITY_STATE                          0x405A
+#define VAR_GuanZhu_1                                    VAR_RUSTBORO_CITY_STATE
 #define VAR_FORTREE_CITY_STATE                           0x405B // Unused Var
+#define VAR_ROUTE104_001                                 VAR_FORTREE_CITY_STATE
 #define VAR_LILYCOVE_CITY_STATE                          0x405C // Unused Var
+#define VAR_ROUTE104_002                                 VAR_LILYCOVE_CITY_STATE
 #define VAR_MOSSDEEP_CITY_STATE                          0x405D
 #define VAR_SOOTOPOLIS_CITY_STATE                        0x405E
 #define VAR_EVER_GRANDE_CITY_STATE                       0x405F // Unused Var
@@ -127,6 +135,7 @@
 #define VAR_ROUTE106_STATE                               0x4065 // Unused Var
 #define VAR_ROUTE107_STATE                               0x4066 // Unused Var
 #define VAR_ROUTE108_STATE                               0x4067 // Unused Var
+#define VAR_LUOXI_DOOR                                   VAR_ROUTE108_STATE
 #define VAR_ROUTE109_STATE                               0x4068 // Unused Var
 #define VAR_ROUTE110_STATE                               0x4069
 #define VAR_ROUTE111_STATE                               0x406A // Unused Var
@@ -149,6 +158,7 @@
 #define VAR_ROUTE128_STATE                               0x407B
 #define VAR_ROUTE129_STATE                               0x407C // Unused Var
 #define VAR_ROUTE130_STATE                               0x407D // Unused Var
+#define VAR_EVENT_COUNTER                                VAR_ROUTE130_STATE
 #define VAR_ROUTE131_STATE                               0x407E // Unused Var
 #define VAR_ROUTE132_STATE                               0x407F // Unused Var
 #define VAR_ROUTE133_STATE                               0x4080 // Unused Var

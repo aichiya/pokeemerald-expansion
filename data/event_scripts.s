@@ -132,6 +132,33 @@ gStdScripts::
 gStdScripts_End::
 
 
+@ Fallback LOCALIDs for unused vanilla scripts whose maps were replaced by Higanbana
+.set LOCALID_BIRCHS_LAB_AIDE, 1
+.set LOCALID_BIRCHS_LAB_BIRCH, 2
+.set LOCALID_BIRCHS_LAB_CHIKORITA_BALL, 3
+.set LOCALID_BIRCHS_LAB_CYNDAQUIL_BALL, 4
+.set LOCALID_BIRCHS_LAB_RIVAL, 5
+.set LOCALID_BIRCHS_LAB_TOTODILE_BALL, 6
+.set LOCALID_DEWFORD_BOAT, 1
+.set LOCALID_DEWFORD_BRINEY, 2
+.set LOCALID_DOCK, 1
+.set LOCALID_LILYCOVE_LADY, 1
+.set LOCALID_LILYCOVE_LADYS_MON, 2
+.set LOCALID_MAUVILLE_SCOTT, 1
+.set LOCALID_MAUVILLE_WALLY, 2
+.set LOCALID_MAUVILLE_WALLYS_UNCLE, 3
+.set LOCALID_RIVALS_HOUSE_1F_MOM, 1
+.set LOCALID_RIVALS_HOUSE_1F_RIVAL, 2
+.set LOCALID_RIVALS_HOUSE_2F_RIVAL, 1
+.set LOCALID_ROUTE101_BIRCH, 1
+.set LOCALID_ROUTE101_ZIGZAGOON, 2
+.set LOCALID_ROUTE109_BOAT, 1
+.set LOCALID_ROUTE109_BRINEY, 2
+.set LOCALID_ROUTE128_ARCHIE, 1
+.set LOCALID_ROUTE128_MAXIE, 2
+.set LOCALID_ROUTE128_STEVEN, 3
+.set LOCALID_VERDANTURF_TWIN, 1
+
 	.include "data/maps/PetalburgCity/scripts.inc"
 	.include "data/maps/SlateportCity/scripts.inc"
 	.include "data/maps/MauvilleCity/scripts.inc"
@@ -1300,14 +1327,8 @@ EventScript_HideMrBriney::
 	setvar VAR_BRINEY_LOCATION, 0
 	return
 
-RusturfTunnel_EventScript_SetRusturfTunnelOpen::
-	removeobject LOCALID_RUSTURF_TUNNEL_WANDAS_BF
-	removeobject LOCALID_RUSTURF_TUNNEL_WANDA
-	clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WANDAS_BOYFRIEND
-	clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WANDA
-	setvar VAR_RUSTURF_TUNNEL_STATE, 6
-	setflag FLAG_RUSTURF_TUNNEL_OPENED
-	return
+@ Removed for Higanbana (RusturfTunnel map events replaced)
+@ RusturfTunnel_EventScript_SetRusturfTunnelOpen::
 
 EventScript_UnusedBoardFerry::
 	delay 30
@@ -1740,4 +1761,54 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
 	.include "data/scripts/wild_encounter.inc"
-	.include "data/scripts/bxpy.inc" 
+	.include "data/scripts/bxpy.inc"
+
+	.include "data/maps/NewMap1/scripts.inc"
+	.include "data/maps/NewGame/scripts.inc"
+	.include "data/maps/SlateportCity_House_2F/scripts.inc"
+	.include "data/maps/ChenXi_PokemonCenter/scripts.inc"
+
+@ Higanbana custom namebox speaker labels
+Route108_LuoXi::
+	@ .string "洛汐$"
+	.string "Luoxi$"
+
+Kaiyi_MSG::
+	@ .string "凯伊$"
+	.string "Kaiyi$"
+
+Yanxing_MSG::
+	@ .string "琰星$"
+	.string "Yanxing$"
+
+xiaoxuan_MSG::
+	@ .string "晓暄$"
+	.string "Xiaoxuan$"
+
+LuoMan_MSG::
+	@ .string "洛曼$"
+	.string "Luoman$"
+
+MD_MSG::
+	@ .string "冥帝$"
+	.string "Mingdi$"
+
+Note_MSG_ZL::
+	@ .string "长老$"
+	.string "Elder$"
+
+Zhenzhang_MSG::
+	@ .string "镇长$"
+	.string "Mayor$"
+
+Note_MSG::
+	@ .string "灵魂$"
+	.string "Soul$"
+
+Wenhao::
+	@ .string "???$"
+	.string "???$"
+
+Note_MSG_BIJI::
+	@ .string "笔记$"
+	.string "Note$"

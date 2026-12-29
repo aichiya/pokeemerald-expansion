@@ -1007,6 +1007,9 @@ static void LoadTilesetPalette(struct Tileset const *tileset, u16 destOffset, u1
     }
 }
 
+static const u16 shadowTile[] = INCGFX_U16("data/shadow/test.png", ".4bpp");
+static const u16 shadowPal[] = INCGFX_U16("data/shadow/test.png", ".gbapal");
+
 void CopyPrimaryTilesetToVram(struct MapLayout const *mapLayout)
 {
     CopyTilesetToVram(mapLayout->primaryTileset, GetNumTilesInPrimary(mapLayout), 0);
@@ -1015,6 +1018,10 @@ void CopyPrimaryTilesetToVram(struct MapLayout const *mapLayout)
 void CopySecondaryTilesetToVram(struct MapLayout const *mapLayout)
 {
     CopyTilesetToVram(mapLayout->secondaryTileset, NUM_TILES_TOTAL - GetNumTilesInPrimary(mapLayout), GetNumTilesInPrimary(mapLayout));
+    if (IsShadowMapLayout())
+    {
+        LoadBgTiles(2, shadowTile, 128 * 112 / 2, 0x240);
+    }
 }
 
 void CopySecondaryTilesetToVramUsingHeap(struct MapLayout const *mapLayout)
@@ -1030,6 +1037,8 @@ static void LoadPrimaryTilesetPalette(struct MapLayout const *mapLayout)
 void LoadSecondaryTilesetPalette(struct MapLayout const *mapLayout, bool8 skipFaded)
 {
     LoadTilesetPalette(mapLayout->secondaryTileset, GetNumPalsInPrimary(mapLayout) * 16, (NUM_PALS_TOTAL - GetNumPalsInPrimary(mapLayout)) * PLTT_SIZE_4BPP, skipFaded, GetNumPalsInPrimary(mapLayout));
+    if (IsShadowMapLayout())
+        LoadPalette(shadowPal, BG_PLTT_ID(13), 32);
 }
 
 void CopyMapTilesetsToVram(struct MapLayout const *mapLayout)
@@ -1038,6 +1047,10 @@ void CopyMapTilesetsToVram(struct MapLayout const *mapLayout)
     {
         CopyTilesetToVramUsingHeap(mapLayout->primaryTileset, GetNumTilesInPrimary(mapLayout), 0);
         CopyTilesetToVramUsingHeap(mapLayout->secondaryTileset, NUM_TILES_TOTAL - GetNumTilesInPrimary(mapLayout), GetNumTilesInPrimary(mapLayout));
+    }
+    if (IsShadowMapLayout())
+    {
+        LoadBgTiles(2, shadowTile, 128 * 112 / 2, 0x240);
     }
 }
 
@@ -1048,6 +1061,13 @@ void LoadMapTilesetPalettes(struct MapLayout const *mapLayout)
         LoadPrimaryTilesetPalette(mapLayout);
         LoadSecondaryTilesetPalette(mapLayout, FALSE);
     }
+}
+
+bool8 IsShadowMapLayout(void)
+{
+    if (gMapHeader.mapLayoutId == LAYOUT_SOOTOPOLIS_CITY)
+        return TRUE;
+    return FALSE;
 }
 
 bool32 AreCoordsInsideMap(u8 mapGroup, u8 mapNum, s16 x, s16 y)

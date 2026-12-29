@@ -2869,6 +2869,50 @@
 	.4byte \name
 	.endm
 
+	@ Higanbana custom macros
+	.macro shownpc species:req, x:req, y:req
+	.byte SCR_OP_SHOWNPCPIC
+	.2byte \species
+	.byte \x
+	.byte \y
+	.endm
+
+	.macro blacktext x:req, y:req, text:req
+	.byte SCR_OP_BLACKTEXT
+	.byte \x
+	.byte \y
+	.4byte \text
+	waitmessage
+	waitbuttonpress
+	closemessage
+	delay 16
+	.endm
+
+	.macro closeblacktext
+	.byte SCR_OP_CLOSEBLACKTEXT
+	.endm
+
+	.macro shownpcpic2 species:req, x:req, y:req, isleft:req
+	.byte SCR_OP_SHOWNPCPIC2
+	.2byte \species
+	.byte \x
+	.byte \y
+	.byte \isleft
+	.endm
+
+	.macro hidenpc2
+	.byte SCR_OP_HIDENPC2
+	.endm
+
+	.macro namebox name:req
+	.byte SCR_OP_NAMEBOX
+	.4byte \name
+	.endm
+
+	.macro hidenamebox
+	.byte SCR_OP_HIDENAMEBOX
+	.endm
+
 	@ Gives a random berry between the index ranges
 	.macro giverandomberry loBerry:req, hiBerry:req
 	.if \loBerry == 0 || \loBerry > NUM_BERRIES

@@ -11,6 +11,7 @@
 #include "battle_setup.h"
 #include "battle_tv.h"
 #include "cable_club.h"
+#include "decompress.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "item.h"
@@ -2438,23 +2439,146 @@ void BtlController_HandleReturnMonToBall(enum BattlerId battler)
 
 #define sSpeedX data[0]
 
+static const u32 g80x64QeTiles[] = INCGFX_U32("graphics/test/cycling_triathlete_f.png", ".4bpp.lz");
+static const u16 g80x64QePal[] = INCGFX_U16("graphics/test/cycling_triathlete_f.png", ".gbapal");
+
+static const u32 g80x64MonTiles[] = INCGFX_U32("graphics/test/Mom.png", ".4bpp.lz");
+static const u16 g80x64MonPal[] = INCGFX_U16("graphics/test/Mom.png", ".gbapal");
+
+const u32 g80x64GirlTiles[] = INCGFX_U32("graphics/test/MainGirl.png", ".4bpp.lz");
+const u16 g80x64GirlPal[] = INCGFX_U16("graphics/test/MainGirl.png", ".gbapal");
+
+static const u32 g80x64Girl2Tiles[] = INCGFX_U32("graphics/test/Girl2.png", ".4bpp.lz");
+static const u16 g80x64Girl2Pal[] = INCGFX_U16("graphics/test/Girl2.png", ".gbapal");
+
+static const u32 g80x64BoyTiles[] = INCGFX_U32("graphics/test/MainBoy.png", ".4bpp.lz");
+static const u16 g80x64BoyPal[] = INCGFX_U16("graphics/test/MainBoy.png", ".gbapal");
+
+static const u32 g80x64Boy2Tiles[] = INCGFX_U32("graphics/test/Boy2.png", ".4bpp.lz");
+static const u16 g80x64Boy2Pal[] = INCGFX_U16("graphics/test/Boy2.png", ".gbapal");
+
+static const u32 *const g80x64TrainerTable[TRAINER_PIC_COUNT] =
+{
+    [TRAINER_PIC_CYCLING_TRIATHLETE_F] = g80x64QeTiles,
+    [TRAINER_PIC_MAY] = g80x64GirlTiles,
+    [TRAINER_PIC_CHAMPION_WALLACE] = g80x64BoyTiles,
+    [TRAINER_PIC_ELITE_FOUR_GLACIA] = g80x64MonTiles,
+    [TRAINER_PIC_ELITE_FOUR_PHOEBE] = g80x64Girl2Tiles,
+    [TRAINER_PIC_ELITE_FOUR_SIDNEY] = g80x64Boy2Tiles,
+};
+
+static const u16 *const g80x64TrainerPalTable[TRAINER_PIC_COUNT] =
+{
+    [TRAINER_PIC_CYCLING_TRIATHLETE_F] = g80x64QePal,
+    [TRAINER_PIC_MAY] = g80x64GirlPal,
+    [TRAINER_PIC_CHAMPION_WALLACE] = g80x64BoyPal,
+    [TRAINER_PIC_ELITE_FOUR_GLACIA] = g80x64MonPal,
+    [TRAINER_PIC_ELITE_FOUR_PHOEBE] = g80x64Girl2Pal,
+    [TRAINER_PIC_ELITE_FOUR_SIDNEY] = g80x64Boy2Pal,
+};
+
+static const struct Subsprite s80x80Subsprites[] =
+{
+    {
+        .x = 0,
+        .y = 0,
+        .shape = SPRITE_SHAPE(64x64),
+        .size = SPRITE_SIZE(64x64),
+        .tileOffset = 0,
+        .priority = 2
+    },
+    {
+        .x = 0,
+        .y = 64,
+        .shape = SPRITE_SHAPE(32x8),
+        .size = SPRITE_SIZE(32x8),
+        .tileOffset = 64,
+        .priority = 2
+    },
+    {
+        .x = 32,
+        .y = 64,
+        .shape = SPRITE_SHAPE(32x8),
+        .size = SPRITE_SIZE(32x8),
+        .tileOffset = 68,
+        .priority = 2
+    },
+    {
+        .x = 0,
+        .y = 72,
+        .shape = SPRITE_SHAPE(32x8),
+        .size = SPRITE_SIZE(32x8),
+        .tileOffset = 72,
+        .priority = 2
+    },
+    {
+        .x = 32,
+        .y = 72,
+        .shape = SPRITE_SHAPE(32x8),
+        .size = SPRITE_SIZE(32x8),
+        .tileOffset = 76,
+        .priority = 2
+    },
+};
+
+static const struct SubspriteTable s80x80SubspriteTable[] =
+{
+    {ARRAY_COUNT(s80x80Subsprites), s80x80Subsprites},
+};
+
 void BtlController_HandleDrawTrainerPic(enum BattlerId battler, enum TrainerPicID trainerPicId, bool32 isFrontPic, s16 xPos, s16 yPos, s32 subpriority)
 {
     if (!IsOnPlayerSide(battler)) // Always the front sprite for the opponent.
     {
-        DecompressTrainerFrontPic(trainerPicId, battler);
-        SetMultiuseSpriteTemplateToTrainerFront(trainerPicId, GetBattlerPosition(battler));
-        if (subpriority == -1)
-            subpriority = GetBattlerSpriteSubpriority(battler);
-        gBattleStruct->trainerSlideSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,
-                                                   xPos,
-                                                   yPos,
-                                                   subpriority);
+        if (trainerPicId < TRAINER_PIC_COUNT && g80x64TrainerTable[trainerPicId] != NULL)
+        {
+            struct CompressedSpriteSheet mytest;
+            struct SpritePalette mytestPal;
 
-        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.paletteNum = IndexOfSpritePaletteTag(GetTrainerPicTag(trainerPicId, TRUE));
-        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].x2 = -DISPLAY_WIDTH;
-        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = 2;
-        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.affineParam = trainerPicId;
+            mytest.data = g80x64TrainerTable[trainerPicId];
+            mytest.size = 80 * 64 / 2;
+            mytest.tag = 0x4396;
+
+            mytestPal.data = g80x64TrainerPalTable[trainerPicId];
+            mytestPal.tag = 0x4396;
+
+            gMultiuseSpriteTemplate.tileTag = 0x4396;
+            gMultiuseSpriteTemplate.paletteTag = 0x4396;
+            gMultiuseSpriteTemplate.anims = gDummySpriteAnimTable;
+            gMultiuseSpriteTemplate.affineAnims = gDummySpriteAffineAnimTable;
+            gMultiuseSpriteTemplate.callback = SpriteCallbackDummy;
+
+            LoadCompressedSpriteSheet(&mytest);
+            LoadSpritePalette(&mytestPal);
+            if (subpriority == -1)
+                subpriority = GetBattlerSpriteSubpriority(battler);
+            gBattleStruct->trainerSlideSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,
+                                                       xPos - 32,
+                                                       yPos - 32,
+                                                       subpriority);
+
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.paletteNum = IndexOfSpritePaletteTag(0x4396);
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].x2 = -DISPLAY_WIDTH;
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = 2;
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.affineParam = trainerPicId;
+            SetSubspriteTables(&gSprites[gBattleStruct->trainerSlideSpriteIds[battler]], s80x80SubspriteTable);
+        }
+        else
+        {
+            DecompressTrainerFrontPic(trainerPicId, battler);
+            SetMultiuseSpriteTemplateToTrainerFront(trainerPicId, GetBattlerPosition(battler));
+            if (subpriority == -1)
+                subpriority = GetBattlerSpriteSubpriority(battler);
+            gBattleStruct->trainerSlideSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,
+                                                       xPos,
+                                                       yPos,
+                                                       subpriority);
+
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.paletteNum = IndexOfSpritePaletteTag(GetTrainerPicTag(trainerPicId, TRUE));
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].x2 = -DISPLAY_WIDTH;
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = 2;
+            gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.affineParam = trainerPicId;
+        }
     }
     else // Player's side
     {

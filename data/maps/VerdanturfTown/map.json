@@ -15,14 +15,9 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "map": "MAP_ROUTE116",
-      "offset": -80,
-      "direction": "up"
-    },
-    {
-      "map": "MAP_ROUTE117",
-      "offset": 0,
-      "direction": "right"
+      "map": "MAP_FALLARBOR_TOWN",
+      "offset": 47,
+      "direction": "left"
     }
   ],
   "object_events": [
@@ -40,7 +35,6 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_VERDANTURF_TWIN",
       "graphics_id": "OBJ_EVENT_GFX_TWIN",
       "x": 9,
       "y": 2,
@@ -131,7 +125,9 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+
+  ],
   "bg_events": [
     {
       "type": "sign",

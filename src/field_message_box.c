@@ -1,5 +1,11 @@
 #include "global.h"
+#include "bg.h"
+#include "decompress.h"
+#include "event_data.h"
+#include "gpu_regs.h"
 #include "menu.h"
+#include "palette.h"
+#include "sprite.h"
 #include "string_util.h"
 #include "task.h"
 #include "text.h"
@@ -8,12 +14,182 @@
 #include "text_window.h"
 #include "script.h"
 #include "field_name_box.h"
+#include "constants/flags.h"
+#include "constants/rgb.h"
 
 static EWRAM_DATA u8 sFieldMessageBoxMode = 0;
+static EWRAM_DATA u8 sFieldMessageClearBox = 0;
 EWRAM_DATA u8 gWalkAwayFromSignpostTimer = 0;
 
 static void ExpandStringAndStartDrawFieldMessage(const u8 *, bool32);
 static void StartDrawFieldMessage(void);
+static void SpriteCb_ClearBox(struct Sprite *sprite);
+
+static const u16 gWhiteMsgBoxPalette[] =
+{
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB(26, 26, 25),
+    RGB(12, 12, 12),
+    RGB(28, 1, 1),
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+    RGB_BLACK,
+};
+
+static const u16 gTransMsgBoxPalette[] =
+{
+    RGB_BLACK,
+    RGB(31, 31, 31),
+    RGB(111 / 8, 134 / 8, 146 / 8),
+};
+
+static const u32 gTextBoradGfx[] = INCGFX_U32("graphics/text_window/text_borad.png", ".4bpp.lz");
+static const u16 gTextBoradPal[] = INCGFX_U16("graphics/text_window/text_borad.png", ".gbapal");
+static const u32 gTextBorad_WindowGfx[] = INCGFX_U32("graphics/text_window/obj_windows.png", ".4bpp.lz");
+
+static const struct CompressedSpriteSheet gTextBoradSpriteSheet[] =
+{
+    {
+        .data = gTextBoradGfx,
+        .size = 64 * 192 / 2,
+        .tag = 0x4399
+    },
+    {
+        .data = gTextBorad_WindowGfx,
+        .size = 64 * 192 / 2,
+        .tag = 0x4398
+    },
+};
+
+static const struct SpritePalette gTextBoradSpritePalette =
+{
+    .data = gTextBoradPal,
+    .tag = 0x4399
+};
+
+static const struct OamData sOamData_Board =
+{
+    .size = SPRITE_SIZE(64x64),
+    .shape = SPRITE_SHAPE(64x64),
+    .priority = 0,
+};
+
+static const struct OamData sOamData_BoardWindow =
+{
+    .size = SPRITE_SIZE(64x64),
+    .shape = SPRITE_SHAPE(64x64),
+    .priority = 0,
+    .objMode = ST_OAM_OBJ_WINDOW,
+};
+
+static const struct SpriteTemplate gSpriteTemplate_BoxBorad =
+{
+    .tileTag = 0x4399,
+    .paletteTag = 0x4399,
+    .oam = &sOamData_Board,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCb_ClearBox
+};
+
+static const struct SpriteTemplate gSpriteTemplate_BoxBoradWindows =
+{
+    .tileTag = 0x4398,
+    .paletteTag = 0x4399,
+    .oam = &sOamData_BoardWindow,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCb_ClearBox
+};
+
+static const struct Subsprite sMsgBoard_Subsprites[] =
+{
+    {
+        .x = -64,
+        .y = 0,
+        .shape = SPRITE_SHAPE(64x64),
+        .size = SPRITE_SIZE(64x64),
+        .tileOffset = 0,
+        .priority = 1
+    },
+    {
+        .x = 0,
+        .y = 0,
+        .shape = SPRITE_SHAPE(64x64),
+        .size = SPRITE_SIZE(64x64),
+        .tileOffset = 64,
+        .priority = 1
+    },
+    {
+        .x = 64,
+        .y = 0,
+        .shape = SPRITE_SHAPE(64x64),
+        .size = SPRITE_SIZE(64x64),
+        .tileOffset = 128,
+        .priority = 1
+    }
+};
+
+static const struct SubspriteTable sMsgBoard_SubspriteTables[] =
+{
+    {ARRAY_COUNT(sMsgBoard_Subsprites), sMsgBoard_Subsprites}
+};
+
+static void SpriteCb_ClearBox(struct Sprite *sprite)
+{
+    if (sFieldMessageClearBox == TRUE)
+    {
+        DestroySpriteAndFreeResources(sprite);
+    }
+}
+
+static void DrawDialogueFrameNoBoard(u8 windowId, bool8 copyToVram)
+{
+    u8 spriteID;
+
+    sFieldMessageClearBox = FALSE;
+
+    LoadPalette(gTransMsgBoxPalette, BG_PLTT_ID(15) + 1, 2 * 3);
+
+    SetGpuRegBits(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_DARKEN);
+    SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
+    ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON);
+
+    SetGpuReg(REG_OFFSET_BLDY, 5);
+    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL);
+    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WINOBJ_ALL);
+
+    LoadCompressedSpriteSheet(&gTextBoradSpriteSheet[0]);
+    LoadCompressedSpriteSheet(&gTextBoradSpriteSheet[1]);
+    LoadSpritePalette(&gTextBoradSpritePalette);
+    spriteID = CreateSprite(&gSpriteTemplate_BoxBorad, 64, 114, 0);
+    SetSubspriteTables(&gSprites[spriteID], sMsgBoard_SubspriteTables);
+    if (FlagGet(FLAG_SHOW_BLACK_TEXT))
+    {
+        gSprites[spriteID].invisible = TRUE;
+    }
+    spriteID = CreateSprite(&gSpriteTemplate_BoxBoradWindows, 64, 114, 0);
+    SetSubspriteTables(&gSprites[spriteID], sMsgBoard_SubspriteTables);
+    if (FlagGet(FLAG_SHOW_BLACK_TEXT))
+    {
+        gSprites[spriteID].invisible = TRUE;
+    }
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+    PutWindowTilemap(windowId);
+    if (copyToVram == TRUE)
+        CopyWindowToVram(windowId, COPYWIN_FULL);
+}
 
 void InitFieldMessageBox(void)
 {
@@ -42,8 +218,12 @@ static void Task_DrawFieldMessage(u8 taskId)
     case 1:
     {
         u32 nameboxWinId = GetNameboxWindowId();
-        DrawDialogueFrame(0, TRUE);
-        if (nameboxWinId != WINDOW_NONE)
+        if (FlagGet(FLAG_SHOW_BLACK_TEXT))
+        {
+            LoadPalette(gWhiteMsgBoxPalette, BG_PLTT_ID(15), sizeof(gWhiteMsgBoxPalette));
+        }
+        DrawDialogueFrameNoBoard(0, TRUE);
+        if (nameboxWinId != WINDOW_NONE && !FlagGet(FLAG_SHOW_BLACK_TEXT))
             DrawNamebox(nameboxWinId, NAME_BOX_BASE_TILE_NUM - NAME_BOX_BASE_TILES_TOTAL, TRUE);
         task->tState++;
         break;
@@ -131,13 +311,13 @@ static void ExpandStringAndStartDrawFieldMessage(const u8 *str, bool32 allowSkip
 {
     StringExpandPlaceholders(gStringVar4, str);
     TrySpawnNamebox(gStringVar4, NAME_BOX_BASE_TILE_NUM);
-    AddTextPrinterForMessage(allowSkippingDelayWithButtonPress);
+    AddTextPrinterForMessage_3(allowSkippingDelayWithButtonPress);
     CreateTask_DrawFieldMessage();
 }
 
 static void StartDrawFieldMessage(void)
 {
-    AddTextPrinterForMessage(TRUE);
+    AddTextPrinterForMessage_3(TRUE);
     CreateTask_DrawFieldMessage();
 }
 
@@ -146,6 +326,7 @@ void HideFieldMessageBox(void)
     DestroyTask_DrawFieldMessage();
     ClearDialogWindowAndFrame(0, TRUE);
     DestroyNamebox();
+    sFieldMessageClearBox = TRUE;
     sFieldMessageBoxMode = FIELD_MESSAGE_BOX_HIDDEN;
 }
 

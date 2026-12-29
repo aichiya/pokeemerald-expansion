@@ -1,8 +1,55 @@
 LittlerootTown_ProfessorBirchsLab_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, LittlerootTown_ProfessorBirchsLab_OnTransition
-	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, LittlerootTown_ProfessorBirchsLab_OnWarp
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, LittlerootTown_ProfessorBirchsLab_OnFrame
+	map_script MAP_SCRIPT_ON_TRANSITION, LittlerootTown_ProfessorBirchsLab_Scripts_1
 	.byte 0
+
+LittlerootTown_ProfessorBirchsLab_Scripts_1:
+	call_if_set FLAG_UNUSED_0x055, LittlerootTown_ProfessorBirchsLab_Scripts_2
+	setflag FLAG_UNUSED_0x068
+	end
+
+LittlerootTown_ProfessorBirchsLab_Scripts_2:
+	call_if_set FLAG_UNUSED_0x0E9, LittlerootTown_ProfessorBirchsLab_Scripts_3
+	clearflag FLAG_UNUSED_0x068
+	end
+
+LittlerootTown_ProfessorBirchsLab_Scripts_3:
+	setflag FLAG_UNUSED_0x068
+	end
+
+Yinlang_battle::
+	trainerbattle_single TRAINER_YINLANG, gText_BrawlyDefeat, gText_BrawlyDefeat, LittlerootTown_ProfessorBirchsLab_Scripts_4
+	end
+
+LittlerootTown_ProfessorBirchsLab_Scripts_4:
+	namebox xiaoxuan_MSG
+	shownpc 2, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	msgbox LittlerootTown_ProfessorBirchsLab_MSG_1, MSGBOX_AUTOCLOSE
+	hidenamebox
+	hidenpc2
+	hidemonpic
+	removeobject 2
+	fadescreen FADE_TO_BLACK
+	givemon SPECIES_MIGHTYENA, 20, ITEM_LIFE_ORB, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31, MOVE_PLAY_ROUGH, MOVE_SHADOW_SNEAK, MOVE_CRUNCH, MOVE_FIRE_FANG, FALSE
+	blacktext 0xe0, 50, ChenXi_PokemonCenter_MSG_1
+	closeblacktext
+	fadescreen FADE_FROM_BLACK
+	setflag FLAG_UNUSED_0x068
+	setflag FLAG_UNUSED_0x0E9
+	addvar VAR_EVENT_COUNTER, 1
+	end
+
+gText_BrawlyDefeat:
+	@ .string "……$"
+	.string "...$"
+
+ChenXi_PokemonCenter_MSG_1:
+	@ .string "血祭银狼加入了队伍。$"
+	.string "Bloodsacrificial Silver Wolf joined the party.$"
+
+LittlerootTown_ProfessorBirchsLab_MSG_1:
+	@ .string "凭什么被选中的是我，\n该死的是洛汐……\l我没有做错……\l没有做错……\p我把名字偷偷改成洛汐了，\n这下子我不仅报仇了，\l说不定凯伊也会重新考虑我……\l哈哈哈哈……$"
+	.string "Why should I be the one chosen?!\nThe one who deserves to die is Luoxi...\lI did nothing wrong...\lNothing wrong...\pI secretly changed the name to Luoxi!\nNow not only did I get my revenge,\lmaybe Kaiyi will even reconsider me...\lHahaha...$"
 
 	@ State descriptions for VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
 	@ 1: Beat Elite Four, Dex upgrade ready
@@ -992,3 +1039,20 @@ LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
 	.string "we meet. I'll be waiting!\p"
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
+
+XiaoXuan_01::
+	shownpc 2, 208, 127
+	shownpcpic2 4, 208, 127, 0
+	namebox xiaoxuan_MSG
+	msgbox LittlerootTown_XiaoXuan_1, MSGBOX_DEFAULT
+	hidenamebox
+	closemessage
+	hidenpc2
+	hidemonpic
+	removeobject 1
+	setflag FLAG_XiaoXuan_0x02A
+	end
+
+LittlerootTown_XiaoXuan_1:
+	@ .string "灵魂记录:\n不要怪我……\l不要怪我……\l不要怪我……\l不要怪我……$"
+	.string "Soul Record:\nDon't blame me...\lDon't blame me...\lDon't blame me...\lDon't blame me...$"

@@ -8,7 +8,10 @@
 #include "trainer_pokemon_sprites.h"
 #include "data.h"
 #include "pokemon.h"
+#include "event_data.h"
+#include "constants/flags.h"
 #include "constants/trainers.h"
+#include "data/graphics/npc_sprite.h"
 
 #define PICS_COUNT 8
 
@@ -62,8 +65,15 @@ static bool16 DecompressPic(u16 picId, u32 personality, bool8 isFrontPic, u8 *de
 {
     if (!isTrainer)
     {
-        enum Species species = picId;
-        LoadSpecialPokePic(dest, species, personality, isFrontPic);
+        if (FlagGet(FLAG_SHOW_NPC_PICTURE))
+        {
+            DecompressDataWithHeaderWram(gNPCSpriteTable[picId].frontPic.data, dest);
+        }
+        else
+        {
+            enum Species species = picId;
+            LoadSpecialPokePic(dest, species, personality, isFrontPic);
+        }
     }
     else
     {
@@ -80,15 +90,18 @@ static void LoadPicPaletteByTagOrSlot(u16 species, bool8 isShiny, u32 personalit
 {
     if (!isTrainer)
     {
+        const u16 *palData = GetMonSpritePalFromSpeciesAndPersonality(species, isShiny, personality);
+        if (FlagGet(FLAG_SHOW_NPC_PICTURE))
+            palData = gNPCSpriteTable[species].palette;
         if (paletteTag == TAG_NONE)
         {
             sCreatingSpriteTemplate.paletteTag = TAG_NONE;
-            LoadPalette(GetMonSpritePalFromSpeciesAndPersonality(species, isShiny, personality), OBJ_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
+            LoadPalette(palData, OBJ_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
         }
         else
         {
             sCreatingSpriteTemplate.paletteTag = paletteTag;
-            LoadSpritePaletteWithTag(GetMonSpritePalFromSpeciesAndPersonality(species, isShiny, personality), species);
+            LoadSpritePaletteWithTag(palData, species);
         }
     }
     else
@@ -288,15 +301,19 @@ static u16 LoadPicSpriteInWindow(u16 species, bool8 isShiny, u32 personality, bo
     return 0;
 }
 
+extern const u32 g80x64GirlTiles[];
+extern const u16 g80x64GirlPal[];
+
 static u16 CreateTrainerCardSprite(u16 species, bool8 isShiny, u32 personality, bool8 isFrontPic, u16 destX, u16 destY, u8 paletteSlot, u8 windowId, bool8 isTrainer)
 {
     u8 *framePics;
 
     framePics = Alloc(TRAINER_PIC_SIZE * MAX_TRAINER_PIC_FRAMES);
-    if (framePics && !DecompressPic(species, personality, isFrontPic, framePics, isTrainer))
+    if (framePics)
     {
-        BlitBitmapRectToWindow(windowId, framePics, 0, 0, TRAINER_PIC_WIDTH, TRAINER_PIC_HEIGHT, destX, destY, TRAINER_PIC_WIDTH, TRAINER_PIC_HEIGHT);
-        LoadPicPaletteBySlot(species, isShiny, personality, paletteSlot, isTrainer);
+        DecompressDataWithHeaderWram(g80x64GirlTiles, framePics);
+        BlitBitmapRectToWindow(windowId, framePics, 0, 0, TRAINER_PIC_WIDTH, 80, destX, destY, TRAINER_PIC_WIDTH, 80);
+        LoadPalette(g80x64GirlPal, BG_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
         Free(framePics);
         return 0;
     }

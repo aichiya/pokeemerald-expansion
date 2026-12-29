@@ -2,11 +2,11 @@
   "id": "MAP_FALLARBOR_TOWN",
   "name": "FallarborTown",
   "layout": "LAYOUT_FALLARBOR_TOWN",
-  "music": "MUS_FALLARBOR",
+  "music": "MUS_ROUTE122",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FALLARBOR_TOWN",
   "requires_flash": false,
-  "weather": "WEATHER_SUNNY",
+  "weather": "WEATHER_SHADE",
   "map_type": "MAP_TYPE_TOWN",
   "allow_cycling": true,
   "allow_escaping": false,
@@ -15,13 +15,13 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "map": "MAP_ROUTE114",
-      "offset": 0,
+      "map": "MAP_ROUTE103",
+      "offset": 22,
       "direction": "left"
     },
     {
-      "map": "MAP_ROUTE113",
-      "offset": 0,
+      "map": "MAP_VERDANTURF_TOWN",
+      "offset": -47,
       "direction": "right"
     }
   ],
@@ -116,7 +116,9 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+
+  ],
   "bg_events": [
     {
       "type": "sign",

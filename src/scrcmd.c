@@ -2,6 +2,7 @@
 #include "frontier_util.h"
 #include "battle_setup.h"
 #include "battle_util.h"
+#include "bg.h"
 #include "berry.h"
 #include "clock.h"
 #include "coins.h"
@@ -39,6 +40,7 @@
 #include "move.h"
 #include "move_relearner.h"
 #include "mystery_event_script.h"
+#include "name_box.h"
 #include "palette.h"
 #include "party_menu.h"
 #include "pokedex.h"
@@ -48,6 +50,7 @@
 #include "rotating_tile_puzzle.h"
 #include "rtc.h"
 #include "safari_zone.h"
+#include "scanline_effect.h"
 #include "script.h"
 #include "script_menu.h"
 #include "script_movement.h"
@@ -55,9 +58,11 @@
 #include "shop.h"
 #include "slot_machine.h"
 #include "sound.h"
+#include "sprite.h"
 #include "string_util.h"
 #include "text.h"
 #include "text_window.h"
+#include "trainer_pokemon_sprites.h"
 #include "trainer_see.h"
 #include "tv.h"
 #include "window.h"
@@ -3452,4 +3457,730 @@ bool8 ScrCmd_normalmsg(struct ScriptContext *ctx)
 
     gMsgIsSignPost = FALSE;
     return FALSE;
+}
+
+bool8 ScrCmd_shownpcpic(struct ScriptContext *ctx)
+{
+    u16 species = VarGet(ScriptReadHalfword(ctx));
+    u8 x = ScriptReadByte(ctx);
+    u8 y = ScriptReadByte(ctx);
+
+    Script_RequestEffects(SCREFF_V1);
+
+    FlagSet(FLAG_SHOW_NPC_PICTURE);
+    ScriptMenu_ShowPokemonPic(species, x, y);
+    return FALSE;
+}
+
+bool8 ScrCmd_shownpcpic2(struct ScriptContext *ctx)
+{
+    u16 species = VarGet(ScriptReadHalfword(ctx));
+    u8 x = ScriptReadByte(ctx);
+    u8 y = ScriptReadByte(ctx);
+    u8 isLeft = ScriptReadByte(ctx);
+
+    Script_RequestEffects(SCREFF_V1);
+
+    FlagSet(FLAG_SHOW_NPC_PICTURE);
+    ScriptMenu_ShowPokemonPicSlot2(species, x, y, isLeft);
+    return FALSE;
+}
+
+bool8 ScrCmd_hidenpc2(struct ScriptContext *ctx)
+{
+    // The hide function returns a pointer to a function
+    // that returns true once the pic is hidden
+    bool8 (*func)(void) = ScriptMenu_HidePokemonPicSlot2();
+
+    Script_RequestEffects(SCREFF_V1);
+
+    if (func == NULL)
+        return FALSE;
+    SetupNativeScript(ctx, func);
+    return TRUE;
+}
+
+bool8 ScrCmd_blacktext(struct ScriptContext *ctx)
+{
+    u8 x = ScriptReadByte(ctx);
+    u8 y = ScriptReadByte(ctx);
+    const u8 *msg = (const u8 *)ScriptReadWord(ctx);
+
+    Script_RequestEffects(SCREFF_V1);
+
+    FlagSet(FLAG_SHOW_BLACK_TEXT);
+    ChangeBgX(0, x << 8, BG_COORD_SET);
+    ChangeBgY(0, y << 8, BG_COORD_SET);
+
+    ShowFieldMessage(msg);
+
+    return FALSE;
+}
+
+bool8 ScrCmd_closeblacktext(struct ScriptContext *ctx)
+{
+    Script_RequestEffects(SCREFF_V1);
+
+    LoadMessageBoxAndBorderGfx();
+    ChangeBgX(0, 0, BG_COORD_SET);
+    ChangeBgY(0, 0, BG_COORD_SET);
+    FlagClear(FLAG_SHOW_BLACK_TEXT);
+    return FALSE;
+}
+
+bool8 ScrCmd_namebox(struct ScriptContext *ctx)
+{
+    const u8 *name = (const u8 *)ScriptReadWord(ctx);
+
+    Script_RequestEffects(SCREFF_V1);
+
+    if (name == NULL)
+        return FALSE;
+
+    ShowHiganbanaNamebox(name);
+    return FALSE;
+}
+
+bool8 ScrCmd_hidenamebox(struct ScriptContext *ctx)
+{
+    Script_RequestEffects(SCREFF_V1);
+
+    if (IsHiganbanaNameboxDisplayed())
+        ClearHiganbanaNamebox();
+    return FALSE;
+}
+
+static const struct BgTemplate sCGBgTemplates[] =
+{
+    {
+        .bg = 0,
+        .charBaseIndex = 3,
+        .mapBaseIndex = 31,
+        .screenSize = 0,
+        .paletteMode = 0,
+        .priority = 0,
+        .baseTile = 0
+    },
+    {
+        .bg = 2,
+        .charBaseIndex = 0,
+        .mapBaseIndex = 29,
+        .screenSize = 0,
+        .paletteMode = 1,
+        .priority = 3,
+        .baseTile = 0
+    },
+};
+
+static const struct WindowTemplate sCGWindowTemplates[] =
+{
+    {
+        .bg = 0,
+        .tilemapLeft = 3,
+        .tilemapTop = 15,
+        .width = 24,
+        .height = 4,
+        .paletteNum = 15,
+        .baseBlock = 0x010
+    },
+    DUMMY_WIN_TEMPLATE,
+};
+
+#define PLAY_CG             (0)
+#define PLAY_MESSAGE        (1)
+#define WAIT_BUTTON         (2)
+#define PLAY_FADE           (3)
+#define PLAY_END            (4)
+#define PAUSE_TIME          (5)
+
+static const u32 sDefaultCG_TileMap[] = INCGFX_U32("graphics/cg/raw.bin", ".lz");
+static const u32 sCGA1_Tiles[] = INCGFX_U32("graphics/cg/A1.png", ".8bpp.lz");
+static const u16 sCGA1_Pal[] = INCGFX_U16("graphics/cg/A1.png", ".gbapal");
+static const u32 sCGA2_Tiles[] = INCGFX_U32("graphics/cg/A2.png", ".8bpp.lz");
+static const u16 sCGA2_Pal[] = INCGFX_U16("graphics/cg/A2.png", ".gbapal");
+static const u32 sCG1_Tiles[] = INCGFX_U32("graphics/cg/1.png", ".8bpp.lz");
+static const u16 sCG1_Pal[] = INCGFX_U16("graphics/cg/1.png", ".gbapal");
+static const u32 sCG2_Tiles[] = INCGFX_U32("graphics/cg/2.png", ".8bpp.lz");
+static const u16 sCG2_Pal[] = INCGFX_U16("graphics/cg/2.png", ".gbapal");
+static const u32 sCG3_Tiles[] = INCGFX_U32("graphics/cg/3.png", ".8bpp.lz");
+static const u16 sCG3_Pal[] = INCGFX_U16("graphics/cg/3.png", ".gbapal");
+static const u32 sCG4_Tiles[] = INCGFX_U32("graphics/cg/4.png", ".8bpp.lz");
+static const u16 sCG4_Pal[] = INCGFX_U16("graphics/cg/4.png", ".gbapal");
+static const u32 sCGS1_Tiles[] = INCGFX_U32("graphics/cg/S1.png", ".8bpp.lz");
+static const u16 sCGS1_Pal[] = INCGFX_U16("graphics/cg/S1.png", ".gbapal");
+static const u32 sCGS2_Tiles[] = INCGFX_U32("graphics/cg/S2.png", ".8bpp.lz");
+static const u16 sCGS2_Pal[] = INCGFX_U16("graphics/cg/S2.png", ".gbapal");
+static const u32 sCGS3_Tiles[] = INCGFX_U32("graphics/cg/S3.png", ".8bpp.lz");
+static const u16 sCGS3_Pal[] = INCGFX_U16("graphics/cg/S3.png", ".gbapal");
+static const u32 sCGS4_Tiles[] = INCGFX_U32("graphics/cg/S4.png", ".8bpp.lz");
+static const u16 sCGS4_Pal[] = INCGFX_U16("graphics/cg/S4.png", ".gbapal");
+static const u32 sCGB1_Tiles[] = INCGFX_U32("graphics/cg/B1.png", ".8bpp.lz");
+static const u16 sCGB1_Pal[] = INCGFX_U16("graphics/cg/B1.png", ".gbapal");
+static const u32 sCGB2_Tiles[] = INCGFX_U32("graphics/cg/B2.png", ".8bpp.lz");
+static const u16 sCGB2_Pal[] = INCGFX_U16("graphics/cg/B2.png", ".gbapal");
+static const u32 sCGB3_Tiles[] = INCGFX_U32("graphics/cg/B3.png", ".8bpp.lz");
+static const u16 sCGB3_Pal[] = INCGFX_U16("graphics/cg/B3.png", ".gbapal");
+static const u32 sCGB4_Tiles[] = INCGFX_U32("graphics/cg/B4.png", ".8bpp.lz");
+static const u16 sCGB4_Pal[] = INCGFX_U16("graphics/cg/B4.png", ".gbapal");
+static const u32 sCGB5_Tiles[] = INCGFX_U32("graphics/cg/B5.png", ".8bpp.lz");
+static const u16 sCGB5_Pal[] = INCGFX_U16("graphics/cg/B5.png", ".gbapal");
+static const u32 sCGB6_Tiles[] = INCGFX_U32("graphics/cg/B6.png", ".8bpp.lz");
+static const u16 sCGB6_Pal[] = INCGFX_U16("graphics/cg/B6.png", ".gbapal");
+static const u32 sCGC1_Tiles[] = INCGFX_U32("graphics/cg/C1.png", ".8bpp.lz");
+static const u16 sCGC1_Pal[] = INCGFX_U16("graphics/cg/C1.png", ".gbapal");
+static const u32 sCGC2_Tiles[] = INCGFX_U32("graphics/cg/C2.png", ".8bpp.lz");
+static const u16 sCGC2_Pal[] = INCGFX_U16("graphics/cg/C2.png", ".gbapal");
+static const u32 sCGC3_Tiles[] = INCGFX_U32("graphics/cg/C3.png", ".8bpp.lz");
+static const u16 sCGC3_Pal[] = INCGFX_U16("graphics/cg/C3.png", ".gbapal");
+static const u32 sCGD1_Tiles[] = INCGFX_U32("graphics/cg/D1.png", ".8bpp.lz");
+static const u16 sCGD1_Pal[] = INCGFX_U16("graphics/cg/D1.png", ".gbapal");
+static const u32 sCGD2_Tiles[] = INCGFX_U32("graphics/cg/D2.png", ".8bpp.lz");
+static const u16 sCGD2_Pal[] = INCGFX_U16("graphics/cg/D2.png", ".gbapal");
+static const u32 sCGD3_Tiles[] = INCGFX_U32("graphics/cg/D3.png", ".8bpp.lz");
+static const u16 sCGD3_Pal[] = INCGFX_U16("graphics/cg/D3.png", ".gbapal");
+static const u32 sCGD4_Tiles[] = INCGFX_U32("graphics/cg/D4.png", ".8bpp.lz");
+static const u16 sCGD4_Pal[] = INCGFX_U16("graphics/cg/D4.png", ".gbapal");
+static const u32 sCGD5_Tiles[] = INCGFX_U32("graphics/cg/D5.png", ".8bpp.lz");
+static const u16 sCGD5_Pal[] = INCGFX_U16("graphics/cg/D5.png", ".gbapal");
+static const u32 sCGE1_Tiles[] = INCGFX_U32("graphics/cg/E1.png", ".8bpp.lz");
+static const u16 sCGE1_Pal[] = INCGFX_U16("graphics/cg/E1.png", ".gbapal");
+static const u32 sCGE2_Tiles[] = INCGFX_U32("graphics/cg/E2.png", ".8bpp.lz");
+static const u16 sCGE2_Pal[] = INCGFX_U16("graphics/cg/E2.png", ".gbapal");
+static const u32 sCGF1_Tiles[] = INCGFX_U32("graphics/cg/F1.png", ".8bpp.lz");
+static const u16 sCGF1_Pal[] = INCGFX_U16("graphics/cg/F1.png", ".gbapal");
+static const u32 sCGG1_Tiles[] = INCGFX_U32("graphics/cg/G1.png", ".8bpp.lz");
+static const u16 sCGG1_Pal[] = INCGFX_U16("graphics/cg/G1.png", ".gbapal");
+static const u32 sCGG2_Tiles[] = INCGFX_U32("graphics/cg/G2.png", ".8bpp.lz");
+static const u16 sCGG2_Pal[] = INCGFX_U16("graphics/cg/G2.png", ".gbapal");
+static const u32 sCGG3_Tiles[] = INCGFX_U32("graphics/cg/G3.png", ".8bpp.lz");
+static const u16 sCGG3_Pal[] = INCGFX_U16("graphics/cg/G3.png", ".gbapal");
+static const u32 sCGH1_Tiles[] = INCGFX_U32("graphics/cg/H1.png", ".8bpp.lz");
+static const u16 sCGH1_Pal[] = INCGFX_U16("graphics/cg/H1.png", ".gbapal");
+static const u32 sCGJ1_Tiles[] = INCGFX_U32("graphics/cg/J1.png", ".8bpp.lz");
+static const u16 sCGJ1_Pal[] = INCGFX_U16("graphics/cg/J1.png", ".gbapal");
+static const u32 sCGK1_Tiles[] = INCGFX_U32("graphics/cg/K1.png", ".8bpp.lz");
+static const u16 sCGK1_Pal[] = INCGFX_U16("graphics/cg/K1.png", ".gbapal");
+static const u32 sCGK2_Tiles[] = INCGFX_U32("graphics/cg/K2.png", ".8bpp.lz");
+static const u16 sCGK2_Pal[] = INCGFX_U16("graphics/cg/K2.png", ".gbapal");
+static const u32 sCGK3_Tiles[] = INCGFX_U32("graphics/cg/K3.png", ".8bpp.lz");
+static const u16 sCGK3_Pal[] = INCGFX_U16("graphics/cg/K3.png", ".gbapal");
+static const u32 sCGZ_Tiles[] = INCGFX_U32("graphics/cg/Z.png", ".8bpp.lz");
+static const u16 sCGZ_Pal[] = INCGFX_U16("graphics/cg/Z.png", ".gbapal");
+static const u32 sCGI1_Tiles[] = INCGFX_U32("graphics/cg/I1.png", ".8bpp.lz");
+static const u16 sCGI1_Pal[] = INCGFX_U16("graphics/cg/I1.png", ".gbapal");
+static const u32 sCGI2_Tiles[] = INCGFX_U32("graphics/cg/I2.png", ".8bpp.lz");
+static const u16 sCGI2_Pal[] = INCGFX_U16("graphics/cg/I2.png", ".gbapal");
+static const u32 sCGI3_Tiles[] = INCGFX_U32("graphics/cg/I3.png", ".8bpp.lz");
+static const u16 sCGI3_Pal[] = INCGFX_U16("graphics/cg/I3.png", ".gbapal");
+static const u32 sCGI4_Tiles[] = INCGFX_U32("graphics/cg/I4.png", ".8bpp.lz");
+static const u16 sCGI4_Pal[] = INCGFX_U16("graphics/cg/I4.png", ".gbapal");
+static const u32 sCGI5_Tiles[] = INCGFX_U32("graphics/cg/I5.png", ".8bpp.lz");
+static const u16 sCGI5_Pal[] = INCGFX_U16("graphics/cg/I5.png", ".gbapal");
+static const u32 sCGL1_Tiles[] = INCGFX_U32("graphics/cg/L1.png", ".8bpp.lz");
+static const u16 sCGL1_Pal[] = INCGFX_U16("graphics/cg/L1.png", ".gbapal");
+static const u32 sCGL2_Tiles[] = INCGFX_U32("graphics/cg/L2.png", ".8bpp.lz");
+static const u16 sCGL2_Pal[] = INCGFX_U16("graphics/cg/L2.png", ".gbapal");
+
+struct CGEntry
+{
+    const u32 *tiles;
+    const u16 *pal;
+};
+
+static const struct CGEntry sCGTable[] =
+{
+    [0]  = {sCG1_Tiles, sCG1_Pal},
+    [1]  = {sCG2_Tiles, sCG2_Pal},
+    [2]  = {sCG3_Tiles, sCG3_Pal},
+    [3]  = {sCG4_Tiles, sCG4_Pal},
+    [4]  = {sCGS1_Tiles, sCGS1_Pal},
+    [5]  = {sCGS2_Tiles, sCGS2_Pal},
+    [6]  = {sCGS3_Tiles, sCGS3_Pal},
+    [7]  = {sCGS4_Tiles, sCGS4_Pal},
+    [8]  = {sCGA1_Tiles, sCGA1_Pal},
+    [9]  = {sCGA2_Tiles, sCGA2_Pal},
+    [10] = {sCGB1_Tiles, sCGB1_Pal},
+    [11] = {sCGB2_Tiles, sCGB2_Pal},
+    [12] = {sCGB3_Tiles, sCGB3_Pal},
+    [13] = {sCGB4_Tiles, sCGB4_Pal},
+    [14] = {sCGB5_Tiles, sCGB5_Pal},
+    [15] = {sCGB6_Tiles, sCGB6_Pal},
+    [16] = {sCGC1_Tiles, sCGC1_Pal},
+    [17] = {sCGC2_Tiles, sCGC2_Pal},
+    [18] = {sCGC3_Tiles, sCGC3_Pal},
+    [19] = {sCGD1_Tiles, sCGD1_Pal},
+    [20] = {sCGD2_Tiles, sCGD2_Pal},
+    [21] = {sCGD3_Tiles, sCGD3_Pal},
+    [22] = {sCGD4_Tiles, sCGD4_Pal},
+    [23] = {sCGD5_Tiles, sCGD5_Pal},
+    [24] = {sCGE1_Tiles, sCGE1_Pal},
+    [25] = {sCGE2_Tiles, sCGE2_Pal},
+    [26] = {sCGF1_Tiles, sCGF1_Pal},
+    [27] = {sCGG1_Tiles, sCGG1_Pal},
+    [28] = {sCGG2_Tiles, sCGG2_Pal},
+    [29] = {sCGG3_Tiles, sCGG3_Pal},
+    [30] = {sCGH1_Tiles, sCGH1_Pal},
+    [31] = {sCGJ1_Tiles, sCGJ1_Pal},
+    [34] = {sCGK1_Tiles, sCGK1_Pal},
+    [35] = {sCGK2_Tiles, sCGK2_Pal},
+    [36] = {sCGK3_Tiles, sCGK3_Pal},
+    [37] = {sCGZ_Tiles, sCGZ_Pal},
+    [38] = {sCGI1_Tiles, sCGI1_Pal},
+    [39] = {sCGI2_Tiles, sCGI2_Pal},
+    [40] = {sCGI3_Tiles, sCGI3_Pal},
+    [41] = {sCGI4_Tiles, sCGI4_Pal},
+    [42] = {sCGI5_Tiles, sCGI5_Pal},
+    [43] = {sCGL1_Tiles, sCGL1_Pal},
+    [44] = {sCGL2_Tiles, sCGL2_Pal},
+};
+
+static const u8 *const sCGMessage[] =
+{
+    // [0] = COMPOUND_STRING("?:如果时间能永远\n停留在这个时刻就好了。\p洛汐:是啊。"),
+    [0] = COMPOUND_STRING("?: If only time could\nfreeze at this moment forever.\pLuoxi: Yeah."),
+    // [1] = COMPOUND_STRING("洛汐:你知道启明星吗？\n就是在太阳升起前，\l最后那颗最亮的星星。\p?:当然知道啊。"),
+    [1] = COMPOUND_STRING("Luoxi: Do you know the Morning Star?\nThe last and brightest star\lbefore the sun rises.\p?: Of course I do."),
+    // [2] = COMPOUND_STRING("洛汐:那……在未来的某一天，\n如果我遇到危机，\l你会像启明星一样，\l将我从黑暗中拯救出来吗？”\p?:嗯，当然会啦。\n你也要当我的启明星公主，\l如果我哪天不小心踏入了黑暗，\l你也要来拯救我哦。"),
+    [2] = COMPOUND_STRING("Luoxi: Then... someday in the future,\nif I'm ever in danger,\lwill you be like the Morning Star\land save me from the darkness?\p?: Yeah, of course I will.\nAnd you'll be my Morning Star Princess too--\lif I ever slip into the darkness,\lyou have to come save me too."),
+    // [3] = COMPOUND_STRING("洛汐:那说好了，不许反悔。\p?:嗯，当然。"),
+    [3] = COMPOUND_STRING("Luoxi: It's a promise--no taking it back.\p?: Yeah, of course."),
+    // [4] = COMPOUND_STRING("洛汐:这是哪儿？\n我的名字……\l什么都想不起来……"),
+    [4] = COMPOUND_STRING("Luoxi: Where am I?\nMy name...\lI can't remember anything..."),
+    // [5] = COMPOUND_STRING("洛汐:前面是什么地方……"),
+    [5] = COMPOUND_STRING("Luoxi: What is that place up ahead..."),
+    // [6] = COMPOUND_STRING("凯伊:我是来跟你谈\n洛汐的事情的……"),
+    [6] = COMPOUND_STRING("Kaiyi: I came here to talk to you\nabout Luoxi..."),
+    // [7] = COMPOUND_STRING("琰星:明明就是个废物……"),
+    [7] = COMPOUND_STRING("Yanxing: You're nothing but a loser..."),
+    // [8] = COMPOUND_STRING("凯伊:!!!!!!!!!!!!"),
+    [8] = COMPOUND_STRING("Kaiyi: !!!!!!!!!!!!"),
+    // [9] = COMPOUND_STRING("………………………………"),
+    [9] = COMPOUND_STRING("............"),
+    // [10] = COMPOUND_STRING("琰星:(他拿出来他的手机，\n打开了一个视频放在了凯伊眼前。)"),
+    [10] = COMPOUND_STRING("Yanxing: (He pulls out his phone,\nopens a video, and holds it in front of Kaiyi.)"),
+    // [11] = COMPOUND_STRING("凯伊:你这个混蛋！\n你竟然敢对洛汐做这种事！\l你把洛汐当成什么了！\l我一定要让你付出代价！"),
+    [11] = COMPOUND_STRING("Kaiyi: You bastard!\nHow dare you do that to Luoxi!\lWhat do you even take her for?!\lI'll make you pay for this!"),
+    // [12] = COMPOUND_STRING("琰星:喂……你出够气了吧……\n你知道吗？如果你泄露出去……\l倒霉的可是洛汐啊，\l你不怕我手里的东西泄露出去吗？"),
+    [12] = COMPOUND_STRING("Yanxing: Hey... vented enough yet...?\nYou know, if you leak this...\lLuoxi's the one who'll suffer.\lAren't you afraid what I have will get out?"),
+    // [13] = COMPOUND_STRING("琰星:(站起身来，\n从凯伊的口袋里拿出手机)\l哈哈哈哈！！\l而且，你做的这些事情\l可是小偷才会做的啊！\l你居然偷我的手机，还查看我的隐私。\l我知道你喜欢洛汐，\l但是！不管你怎么揍我，\l我都不会和洛汐分手的！\l不管你再怎么喜欢洛汐，\l用暴力手段是无法获得真爱的呀！\p凯伊:(刚刚偷偷把手机\n放我口袋里的吗？\l事到如今，玩这种把戏……)\p洛汐……你还是早点\n和这个人渣分手比较好！\p洛汐:你才是人渣吧？\p围观群众:小偷啊。\n围观群众:暴力狂滚出去，丢人！"),
+    [13] = COMPOUND_STRING("Yanxing: (Gets up and pulls his phone\nout of Kaiyi's pocket)\lHahaha!!\lBesides, what you did\lis something only a thief would do!\lYou actually stole my phone and pried into my privacy.\lI know you like Luoxi,\lbut no matter how much you beat me,\lI'm never breaking up with her!\lNo matter how much you love Luoxi,\lyou can't win true love with violence!\pKaiyi: (He slipped his phone into my pocket\njust now?\lEven now, pulling a trick like this...)\pLuoxi... you really should\nbreak up with this scumbag right away!\pLuoxi: Aren't you the scumbag here?\pBystander: What a thief.\nBystander: Get out of here, violent creep! Disgraceful!"),
+    // [14] = COMPOUND_STRING("凯伊:洛汐！和他在一起\n你没有发现不对劲吗？\l你应该有感觉的吧？\p洛汐:不对劲的是你吧？\n(洛汐眼角凝聚着泪珠)"),
+    [14] = COMPOUND_STRING("Kaiyi: Luoxi! Being with him,\nhaven't you noticed something's wrong?\lYou must have felt it, right?\pLuoxi: The one acting wrong is you, isn't it?\n(Tears gather at the corners of Luoxi's eyes.)"),
+    // [15] = COMPOUND_STRING("凯伊:可恶……………………\n怎么会这样……\l(凯伊跪倒在地上，泪流满面)"),
+    [15] = COMPOUND_STRING("Kaiyi: Damn it........\nHow could this happen...\l(Kaiyi drops to his knees, tears streaming down his face.)"),
+    // [16] = COMPOUND_STRING("洛汐:呜呜呜呜……\n不要打了，疼……"),
+    [16] = COMPOUND_STRING("Luoxi: (Sob)...\nStop hitting me, it hurts..."),
+    // [17] = COMPOUND_STRING("洛汐:凯伊……我该怎么办……\n我好害怕……"),
+    [17] = COMPOUND_STRING("Luoxi: Kaiyi... what should I do...\nI'm so scared..."),
+    // [18] = COMPOUND_STRING("(洛汐悲伤的啜咽声在屋内环绕)"),
+    [18] = COMPOUND_STRING("(Luoxi's sorrowful sobbing echoes throughout the room.)"),
+    // [19] = COMPOUND_STRING("洛曼:\n反正你也成为祭品要死了……\l(她一边说出这样的话，\l一边对洛汐下了很重的手)"),
+    [19] = COMPOUND_STRING("Luoman:\nYou're going to die as a sacrifice anyway...\l(As she says those words,\lshe strikes Luoxi brutally.)"),
+    // [20] = COMPOUND_STRING("(洛汐倒在地上奄奄一息，\n在拳打脚踢中直到断气……)"),
+    [20] = COMPOUND_STRING("(Luoxi lies on the floor barely breathing,\nbeaten and kicked until her last breath...)"),
+    // [21] = COMPOUND_STRING("(随着回忆仿佛回到了那天一般，\n陷入在暴力中已经感觉不到任何痛觉，\l只是临死的那一刻，\l还在幻想着凯伊会来拯救自己。)"),
+    [21] = COMPOUND_STRING("(As the memory drags her back to that day,\nnumbed by the violence until she can no longer feel pain,\leven at the moment of death,\lshe still dreamed that Kaiyi would come save her.)"),
+    // [22] = COMPOUND_STRING("(最后一刻在幻觉中，\n看到了凯伊到身影，\l拉着自己的手。"),
+    [22] = COMPOUND_STRING("(In her final moment, through a hallucination,\nshe saw Kaiyi's silhouette\ltaking her by the hand.)"),
+    // [23] = COMPOUND_STRING("(飞奔着逃离了这个地方……)"),
+    [23] = COMPOUND_STRING("(Running desperately away from that place...)"),
+    // [24] = COMPOUND_STRING("洛汐:这个背影……"),
+    [24] = COMPOUND_STRING("Luoxi: That figure from behind..."),
+    // [25] = COMPOUND_STRING("洛曼:由你来代替我的话……\n我就不用去死了……"),
+    [25] = COMPOUND_STRING("Luoman: If you take my place...\nthen I won't have to die..."),
+    // [26] = COMPOUND_STRING("信件:晚上可以到我家附近吗？\n我有点事情想跟你说……\l我经常被我妈殴打，\l我不敢让别人看到身上的伤，\p一直以来都藏的很好，\n但是我感觉已经要忍受到极限了，\l如果我是你的启明星公主，\l你可以来拯救我吗？"),
+    [26] = COMPOUND_STRING("Letter: Could you come near my house tonight?\nThere's something I want to tell you...\lMy mom beats me all the time,\land I'm afraid to let anyone see the bruises.\pI've always hidden them well,\nbut I feel like I'm reaching my limit.\lIf I'm your Morning Star Princess,\lcould you come save me?"),
+    // [27] = COMPOUND_STRING("晓暄:凯伊……\n我一直……很喜欢你。\l你愿意……和我交往吗？"),
+    [27] = COMPOUND_STRING("Xiaoxuan: Kaiyi...\nI've always... really liked you.\lWill you... go out with me?"),
+    // [28] = COMPOUND_STRING("凯伊:晓暄，谢谢你……\n能被你这样认可。\l但是，对不起……我的心意，\l早已全部交给了洛汐……"),
+    [28] = COMPOUND_STRING("Kaiyi: Xiaoxuan, thank you...\nfor thinking so highly of me.\lBut I'm sorry... my heart\lalready belongs entirely to Luoxi..."),
+    // [29] = COMPOUND_STRING("洛汐:晓暄也喜欢凯伊么……"),
+    [29] = COMPOUND_STRING("Luoxi: Xiaoxuan liked Kaiyi too..."),
+    // [30] = COMPOUND_STRING("洛曼:犯错的孩子……\n需要好好纠正过来才行……"),
+    [30] = COMPOUND_STRING("Luoman: A child who makes mistakes...\nneeds to be properly corrected..."),
+    // [31] = COMPOUND_STRING("洛汐:这是琰星和……\n他居然背着我……"),
+    [31] = COMPOUND_STRING("Luoxi: That's Yanxing and...\nHe actually went behind my back..."),
+    // [32] = COMPOUND_STRING("琰星:怎么样？心动了没有？\n我今天约好她晚上来我家玩了，\l她一定会来的，你也过来吧，\l我可以让你玩几回哦，\l只要你对我的事情保密的话……"),
+    [32] = COMPOUND_STRING("Yanxing: Well? Tempted yet?\nI invited her over to my place tonight,\land she's definitely coming. Come over too--\lI'll let you have your fun with her,\las long as you keep quiet about my business..."),
+    // [33] = COMPOUND_STRING("琰星:(哎呀，你刚刚仅仅是\n想象了一下就一定那个了吧？\l如果她不愿意的话，来硬的也……"),
+    [33] = COMPOUND_STRING("Yanxing: (Oh come on, just picturing it\nalready got you worked up, didn't it?\lAnd if she refuses, we can always force her...)"),
+    // [34] = COMPOUND_STRING("洛汐:嗯，是我，\n所有的事情我都知道了。\l不要哭，笑起来，\l一定很痛吧。"),
+    [34] = COMPOUND_STRING("Luoxi: Yes, it's me.\nI know everything now.\lDon't cry--smile for me.\lIt must have hurt so much."),
+    // [35] = COMPOUND_STRING("洛汐:谢谢你还记得\n启明星公主的约定，\l当初要不是晓暄的阻挠，\l或许我们会很要好，\l甚至我们会……\l总之会有无限的可能吧。\l十年了，被困在这个地方，\l你一定很累了吧，\l我们的约定，还有我承诺的那部分，\l我也要将你从黑暗中拯救出来，\l让我们完成十年前未完成的祭祀，\l然后走向往生……\l希望在来生，\l我们可以拥有一个完美的结局……"),
+    [35] = COMPOUND_STRING("Luoxi: Thank you for still remembering\nthe Morning Star Princess promise.\lIf Xiaoxuan hadn't interfered back then,\lmaybe we would have grown close,\lor even...\lThere would have been endless possibilities.\lTen years trapped in this place--\lyou must be exhausted.\lFor our promise, and my side of the vow,\lI will save you from the darkness too.\lLet's finish the ritual left undone ten years ago,\land move on to the afterlife...\lI hope in our next life,\lwe can have a perfect ending..."),
+    // [36] = COMPOUND_STRING("()"),
+    [36] = COMPOUND_STRING("()"),
+    // [37] = COMPOUND_STRING("某个早晨，\n偷偷跑出去玩的少女\l在森林里邂逅了少年，\l那是自小就被称为\l恶魔怪物的少年，\l自幼父母双亡，\l独自一人在森林里生活。\l那天，他们玩耍的很开心，\l直到黄昏才回家。\l之后，少女经常跑出来找少年玩。"),
+    [37] = COMPOUND_STRING("One morning,\na girl who snuck out to play\lmet a boy in the forest--\la boy called a demon monster\lsince childhood.\lOrphaned young,\lhe lived alone in the woods.\lThat day they played happily\luntil dusk before going home.\lAfter that, the girl often snuck out to visit him."),
+    // [38] = COMPOUND_STRING("但是，有一天，\n这件事被国王知道了，\l他下令逮捕了少年，但在少女要挟下，\l国王放男孩回去了。"),
+    [38] = COMPOUND_STRING("However, one day,\nthe King found out about this.\lHe ordered the boy arrested, but under the girl's threat,\lthe King let the boy go."),
+    // [39] = COMPOUND_STRING("之后国王秘密逮捕少年\n准备流放到世外之岛。\l这件事被少女知道了，\l连夜从城堡逃出，\l躲到流放之船上。"),
+    [39] = COMPOUND_STRING("Later, the King secretly arrested the boy\nto exile him to a remote island.\lLearning of this, the girl\lfled the castle in the dead of night\land stowed away on the exile ship."),
+    // [40] = COMPOUND_STRING("一个是阿尔法王国国王的傀儡少女，\n一个是从出生就不被允许存在的怪物。\l两个孩子最后的那一段旅程:\l丑陋不堪地挣扎求生，\l疼痛逐步侵染的慢性死亡，\l在绝境中任然挣扎着想要紧握在一起的双手，\l一起浅唱的那首仅存的记忆中的童谣，\l最后遗留的是2人相偎的臂怀。"),
+    [40] = COMPOUND_STRING("One was the puppet girl of the King of Alpha,\nthe other a monster forbidden to exist since birth.\lTheir final journey together:\la desperate, ugly struggle to survive,\la slow death as pain crept through them,\lhands still straining to clasp each other in despair,\lsoftly humming the only nursery rhyme left in memory,\lleaving behind only two children curled in each other's arms."),
+    // [41] = COMPOUND_STRING("他们死后，\nGHOST席卷了整个阿尔法大陆。"),
+    [41] = COMPOUND_STRING("After their deaths,\nGHOST swept across the entire Alpha continent."),
+    // [42] = COMPOUND_STRING("仪式失败再次导致了\n大范围的灾厄事件……"),
+    [42] = COMPOUND_STRING("The failed ritual once again triggered\na widespread catastrophe..."),
+    // [43] = COMPOUND_STRING("洛汐:在这里…不好吧？\n万一有人…\p琰星:怕什么？\n就是这里…才够刺激…"),
+    [43] = COMPOUND_STRING("Luoxi: Here...? Isn't this bad?\nWhat if someone sees...\pYanxing: What are you afraid of?\nDoing it right here... makes it thrilling..."),
+    // [44] = COMPOUND_STRING("洛汐:……嗯哼…\p琰星:对，就这样…宝贝，叫出来…\n啊……啊啊……\l洛汐，你真棒……\l比我想象中的还要厉害……\l叫我的名字…\l让我听听…你有多动情…"),
+    [44] = COMPOUND_STRING("Luoxi: ...Mmh...\pYanxing: Yes, just like that... babe, let it out...\nAh... aah...\lLuoxi, you're amazing...\lEven better than I imagined...\lSay my name...\lLet me hear... how into it you are..."),
+};
+
+static const u8 sCGAnimList[][60] =
+{
+    [0] = {
+        PLAY_CG, 0,
+        PLAY_MESSAGE, 0,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 1,
+        PLAY_MESSAGE, 1,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 2,
+        PLAY_MESSAGE, 2,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 3,
+        PLAY_MESSAGE, 3,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [1] = {
+        PLAY_CG, 8,
+        PLAY_MESSAGE, 4,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 9,
+        PLAY_MESSAGE, 5,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [2] = {
+        PLAY_CG, 4,
+        PLAY_MESSAGE, 6,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 5,
+        PLAY_MESSAGE, 7,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 6,
+        PLAY_MESSAGE, 8,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 7,
+        PLAY_MESSAGE, 9,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [3] = {
+        PLAY_CG, 10,
+        PLAY_MESSAGE, 10,
+        WAIT_BUTTON, 0,
+        PLAY_MESSAGE, 32,
+        WAIT_BUTTON, 0,
+        PLAY_MESSAGE, 33,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 11,
+        PLAY_MESSAGE, 11,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 12,
+        PLAY_MESSAGE, 12,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 13,
+        PLAY_MESSAGE, 13,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 14,
+        PLAY_MESSAGE, 14,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 15,
+        PLAY_MESSAGE, 15,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [4] = {
+        PLAY_CG, 16,
+        PLAY_MESSAGE, 16,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 18,
+        PLAY_MESSAGE, 18,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 17,
+        PLAY_MESSAGE, 17,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [5] = {
+        PLAY_CG, 19,
+        PLAY_MESSAGE, 19,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 20,
+        PLAY_MESSAGE, 20,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 21,
+        PLAY_MESSAGE, 21,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 22,
+        PLAY_MESSAGE, 22,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 23,
+        PLAY_MESSAGE, 23,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [6] = {
+        PLAY_CG, 24,
+        PLAY_MESSAGE, 24,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 25,
+        PLAY_MESSAGE, 25,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [7] = {
+        PLAY_CG, 26,
+        PLAY_MESSAGE, 26,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [8] = {
+        PLAY_CG, 27,
+        PLAY_MESSAGE, 27,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 28,
+        PLAY_MESSAGE, 28,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 29,
+        PLAY_MESSAGE, 29,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [9] = {
+        PLAY_CG, 30,
+        PLAY_MESSAGE, 30,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [10] = {
+        PLAY_CG, 31,
+        PLAY_MESSAGE, 31,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [11] = {
+        PLAY_CG, 34,
+        PLAY_MESSAGE, 34,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 35,
+        PLAY_MESSAGE, 35,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [12] = {
+        PLAY_CG, 37,
+        WAIT_BUTTON, 0,
+        PAUSE_TIME, 0,
+    },
+    [13] = {
+        PLAY_CG, 38,
+        PLAY_MESSAGE, 37,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 39,
+        PLAY_MESSAGE, 38,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 40,
+        PLAY_MESSAGE, 39,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 41,
+        PLAY_MESSAGE, 40,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 42,
+        PLAY_MESSAGE, 41,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+    [14] = {
+        PLAY_CG, 42,
+        PLAY_MESSAGE, 42,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 37,
+        WAIT_BUTTON, 0,
+        PAUSE_TIME, 0,
+    },
+    [15] = {
+        PLAY_CG, 43,
+        PLAY_MESSAGE, 43,
+        WAIT_BUTTON, 0,
+        PLAY_CG, 44,
+        PLAY_MESSAGE, 44,
+        WAIT_BUTTON, 0,
+        PLAY_END
+    },
+};
+
+static void Task_ReadCMD(u8 taskId);
+
+static void VblankCB_ShowCG(void)
+{
+    LoadOam();
+    ProcessSpriteCopyRequests();
+    TransferPlttBuffer();
+}
+
+static void CB2_ShowCGWait(void)
+{
+    RunTasks();
+    DoScheduledBgTilemapCopiesToVram();
+    UpdatePaletteFade();
+}
+
+static void CB2_ShowCG(void)
+{
+    u8 cgindex;
+    u8 taskID;
+
+    SetVBlankCallback(NULL);
+
+    SetGpuReg(REG_OFFSET_DISPCNT, 0);
+    SetGpuReg(REG_OFFSET_BG3CNT, 0);
+    SetGpuReg(REG_OFFSET_BG2CNT, 0);
+    SetGpuReg(REG_OFFSET_BG1CNT, 0);
+    SetGpuReg(REG_OFFSET_BG0CNT, 0);
+
+    ChangeBgX(0, 0, BG_COORD_SET);
+    ChangeBgY(0, 0, BG_COORD_SET);
+    ChangeBgX(1, 0, BG_COORD_SET);
+    ChangeBgY(1, 0, BG_COORD_SET);
+    ChangeBgX(2, 0, BG_COORD_SET);
+    ChangeBgY(2, 0, BG_COORD_SET);
+    ChangeBgX(3, 0, BG_COORD_SET);
+    ChangeBgY(3, 0, BG_COORD_SET);
+
+    DmaFill16(3, 0, VRAM, VRAM_SIZE);
+    DmaFill32(3, 0, OAM, OAM_SIZE);
+    DmaFill16(3, 0, PLTT, PLTT_SIZE);
+
+    cgindex = sCGAnimList[gSpecialVar_0x8004][1];
+
+    DecompressDataWithHeaderVram(sDefaultCG_TileMap, (void *)(BG_SCREEN_ADDR(29)));
+    DecompressDataWithHeaderVram(sCGTable[cgindex].tiles, (void *)(BG_CHAR_ADDR(0)));
+
+    ResetBgsAndClearDma3BusyFlags(0);
+    InitBgsFromTemplates(0, sCGBgTemplates, ARRAY_COUNT(sCGBgTemplates));
+
+    ScanlineEffect_Stop();
+    ResetTasks();
+    ResetSpriteData();
+    ResetPaletteFade();
+    FreeAllSpritePalettes();
+    ResetAllPicSprites();
+
+    InitWindows(sCGWindowTemplates);
+    DeactivateAllTextPrinters();
+
+    LoadPalette(sCGTable[cgindex].pal, BG_PLTT_ID(0), 15 * 32);
+    LoadPalette(GetOverworldTextboxPalettePtr(), BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+    BeginNormalPaletteFade(PALETTES_ALL, 0, 0x10, 0, 0);
+
+    EnableInterrupts(DISPSTAT_VBLANK);
+    SetVBlankCallback(VblankCB_ShowCG);
+    SetMainCallback2(CB2_ShowCGWait);
+    taskID = CreateTask(Task_ReadCMD, 0);
+    gTasks[taskID].data[0] = 2;
+
+    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG_ALL | WININ_WIN0_OBJ | WININ_WIN0_CLR);
+    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ);
+    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(10, 230));
+    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(115, 155));
+    SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_WIN0_ON);
+    SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
+    SetGpuReg(REG_OFFSET_BLDY, 7);
+
+    ShowBg(0);
+    ShowBg(2);
+}
+
+static void Task_ChangeCG(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        DecompressDataWithHeaderVram(sDefaultCG_TileMap, (void *)(BG_SCREEN_ADDR(29)));
+        DecompressDataWithHeaderVram(sCGTable[gTasks[taskId].data[1]].tiles, (void *)(BG_CHAR_ADDR(0)));
+        LoadPalette(sCGTable[gTasks[taskId].data[1]].pal, BG_PLTT_ID(0), 15 * 32);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0x10, 0, 0);
+        gTasks[taskId].func = Task_ReadCMD;
+    }
+}
+
+static void Task_PlayMessage(u8 taskId)
+{
+    if (RunTextPrintersAndIsPrinter0Active())
+        return;
+
+    if (JOY_NEW(A_BUTTON | B_BUTTON))
+    {
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_NONE);
+        HideBg(0);
+        FillWindowPixelBuffer(0, PIXEL_FILL(0));
+        PutWindowTilemap(0);
+        CopyWindowToVram(0, COPYWIN_FULL);
+        gTasks[taskId].func = Task_ReadCMD;
+    }
+}
+
+static void Task_WaitFadeAndButton(u8 taskId)
+{
+    if (JOY_NEW(A_BUTTON | B_BUTTON))
+    {
+        gTasks[taskId].func = Task_ReadCMD;
+    }
+}
+
+static const u8 sCGText_Color[] = {0, 1, 2};
+
+static void Task_ReadCMD(u8 taskId)
+{
+    u8 animID;
+    u8 animParam;
+
+    if (gPaletteFade.active)
+        return;
+
+    animID = sCGAnimList[gSpecialVar_0x8004][gTasks[taskId].data[0]++];
+    animParam = sCGAnimList[gSpecialVar_0x8004][gTasks[taskId].data[0]++];
+
+    if (animID == PLAY_END)
+    {
+        DestroyTask(taskId);
+        SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+    }
+    else
+    {
+        if (animID == PLAY_CG)
+        {
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, 0);
+            gTasks[taskId].data[1] = animParam;
+            gTasks[taskId].func = Task_ChangeCG;
+        }
+        else if (animID == PAUSE_TIME)
+        {
+            gTasks[taskId].func = TaskDummy;
+        }
+        else if (animID == WAIT_BUTTON)
+        {
+            gTasks[taskId].func = Task_WaitFadeAndButton;
+        }
+        else
+        {
+            FillWindowPixelBuffer(0, PIXEL_FILL(0));
+            AddTextPrinterParameterized4(0, FONT_NORMAL, 0, 0, 0, 0, sCGText_Color, GetPlayerTextSpeedDelay(), sCGMessage[animParam]);
+            PutWindowTilemap(0);
+            CopyWindowToVram(0, COPYWIN_FULL);
+            ScheduleBgCopyTilemapToVram(0);
+            SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_EFFECT_DARKEN);
+            ShowBg(0);
+            gTasks[taskId].func = Task_PlayMessage;
+        }
+    }
+}
+
+void ShowCG(void)
+{
+    SetMainCallback2(CB2_ShowCG);
 }

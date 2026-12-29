@@ -16821,16 +16821,22 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EVERETT ===
-Name: EVERETT
-Class: Gentleman
-Pic: Gentleman
+Name: Yanxing /* Name: 琰星 */
+Class: Pkmn Trainer 1
+Pic: Elite Four Sidney
 Gender: Male
 Music: Rich
+Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
+AI: Basic Trainer / Risky
 
-Wobbuffet
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Glalie @ Leftovers
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Explosion
+- Earthquake
+- Double-Edge
+- Spikes
 
 === TRAINER_RED ===
 Name: RED
@@ -16879,3 +16885,107 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_MOM ===
+Name: Luoman /* Name: 洛曼 */
+Class: Pkmn Trainer 1
+Pic: Elite Four Glacia
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer / Risky
+
+Starmie @ Wise Glasses
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Hydro Pump
+- Ice Punch
+- Recover
+
+=== TRAINER_KAIYI ===
+Name: Kaiyi /* Name: 凯伊 */
+Class: Leader
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer / Risky
+
+Flutter Mane @ Booster Energy
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tera Starstorm
+- Ancient Power
+- Protect
+- Dazzling Gleam
+
+Flutter Mane @ Booster Energy
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tera Starstorm
+- Ancient Power
+- Protect
+- Dazzling Gleam
+
+Flutter Mane @ Booster Energy
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tera Starstorm
+- Ancient Power
+- Protect
+- Dazzling Gleam
+
+Flutter Mane @ Booster Energy
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tera Starstorm
+- Ancient Power
+- Protect
+- Dazzling Gleam
+
+Flutter Mane @ Booster Energy
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tera Starstorm
+- Ancient Power
+- Protect
+- Dazzling Gleam
+
+=== TRAINER_NURSE ===
+Name: ??? /* Name: ？？？ */
+Class: Pkmn Trainer 1
+Pic: Cycling Triathlete F
+Gender: Female
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer / Risky
+
+Chansey @ Leftovers
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Minimize
+- Soft-Boiled
+- Toxic
+- Seismic Toss
+
+=== TRAINER_YINLANG ===
+Name: Xiaoxuan /* Name: 晓暄 */
+Class: Pkmn Trainer 1
+Pic: Elite Four Phoebe
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer / Risky
+
+Mightyena @ Life Orb
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Play Rough
+- Shadow Sneak
+- Crunch
+- Fire Fang

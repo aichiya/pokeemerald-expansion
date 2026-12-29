@@ -210,6 +210,51 @@ const u16 gMetatileAttributes_MysteryEventsHouse[] = INCBIN_U16("data/tilesets/s
 const u16 gMetatiles_UnionRoom[] = INCBIN_U16("data/tilesets/secondary/union_room/metatiles.bin");
 const u16 gMetatileAttributes_UnionRoom[] = INCBIN_U16("data/tilesets/secondary/union_room/metatile_attributes.bin");
 
+const u16 gMetatiles_Test[] = INCBIN_U16("data/tilesets/primary/test/metatiles.bin");
+const u16 gMetatileAttributes_Test[] = INCBIN_U16("data/tilesets/primary/test/metatile_attributes.bin");
+
+const u16 gMetatiles_Test2[] = INCBIN_U16("data/tilesets/secondary/test_2/metatiles.bin");
+const u16 gMetatileAttributes_Test2[] = INCBIN_U16("data/tilesets/secondary/test_2/metatile_attributes.bin");
+
+const u16 gMetatiles_BubbleTilieset1[] = INCBIN_U16("data/tilesets/primary/bubble_tilieset_1/metatiles.bin");
+const u16 gMetatileAttributes_BubbleTilieset1[] = INCBIN_U16("data/tilesets/primary/bubble_tilieset_1/metatile_attributes.bin");
+
+const u16 gMetatiles_MAP01[] = INCBIN_U16("data/tilesets/primary/map01/metatiles.bin");
+const u16 gMetatileAttributes_MAP01[] = INCBIN_U16("data/tilesets/primary/map01/metatile_attributes.bin");
+
+const u16 gMetatiles_map01t1[] = INCBIN_U16("data/tilesets/secondary/map_01t_1/metatiles.bin");
+const u16 gMetatileAttributes_map01t1[] = INCBIN_U16("data/tilesets/secondary/map_01t_1/metatile_attributes.bin");
+
+const u16 gMetatiles_MAP02[] = INCBIN_U16("data/tilesets/primary/map02/metatiles.bin");
+const u16 gMetatileAttributes_MAP02[] = INCBIN_U16("data/tilesets/primary/map02/metatile_attributes.bin");
+
+const u16 gMetatiles_CAVE[] = INCBIN_U16("data/tilesets/primary/cave/metatiles.bin");
+const u16 gMetatileAttributes_CAVE[] = INCBIN_U16("data/tilesets/primary/cave/metatile_attributes.bin");
+
+const u16 gMetatiles_CAVET1[] = INCBIN_U16("data/tilesets/secondary/cavet1/metatiles.bin");
+const u16 gMetatileAttributes_CAVET1[] = INCBIN_U16("data/tilesets/secondary/cavet1/metatile_attributes.bin");
+
+const u16 gMetatiles_room[] = INCBIN_U16("data/tilesets/primary/room/metatiles.bin");
+const u16 gMetatileAttributes_room[] = INCBIN_U16("data/tilesets/primary/room/metatile_attributes.bin");
+
+const u16 gMetatiles_roomT1[] = INCBIN_U16("data/tilesets/secondary/room_t1/metatiles.bin");
+const u16 gMetatileAttributes_roomT1[] = INCBIN_U16("data/tilesets/secondary/room_t1/metatile_attributes.bin");
+
+const u16 gMetatiles_MAP03[] = INCBIN_U16("data/tilesets/primary/map03/metatiles.bin");
+const u16 gMetatileAttributes_MAP03[] = INCBIN_U16("data/tilesets/primary/map03/metatile_attributes.bin");
+
+const u16 gMetatiles_map03t1[] = INCBIN_U16("data/tilesets/secondary/map_03t_1/metatiles.bin");
+const u16 gMetatileAttributes_map03t1[] = INCBIN_U16("data/tilesets/secondary/map_03t_1/metatile_attributes.bin");
+
+const u16 gMetatiles_map04[] = INCBIN_U16("data/tilesets/primary/map_04/metatiles.bin");
+const u16 gMetatileAttributes_map04[] = INCBIN_U16("data/tilesets/primary/map_04/metatile_attributes.bin");
+
+const u16 gMetatiles_mapg[] = INCBIN_U16("data/tilesets/primary/mapg/metatiles.bin");
+const u16 gMetatileAttributes_mapg[] = INCBIN_U16("data/tilesets/primary/mapg/metatile_attributes.bin");
+
+const u16 gMetatiles_pokecenter[] = INCBIN_U16("data/tilesets/primary/pokecenter/metatiles.bin");
+const u16 gMetatileAttributes_pokecenter[] = INCBIN_U16("data/tilesets/primary/pokecenter/metatile_attributes.bin");
+
 #else
 
 const u16 gMetatiles_Building_Frlg[] = INCBIN_U16("data/tilesets/primary/building_frlg/metatiles.bin");

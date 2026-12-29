@@ -569,6 +569,14 @@ enum
 #define OBJ_EVENT_PAL_TAG_METEORITE               0x1131
 #define OBJ_EVENT_PAL_TAG_SEAGALLOP               0x1132
 #define OBJ_EVENT_PAL_TAG_SS_ANNE                 0x1133
+#define OBJ_EVENT_PAL_TAG_XIAOXUAN                0x1134
+#define OBJ_EVENT_PAL_TAG_LUOXI                   0x1135
+#define OBJ_EVENT_PAL_TAG_KAIYI                   0x1136
+#define OBJ_EVENT_PAL_TAG_MD                      0x1137
+#define OBJ_EVENT_PAL_TAG_KAIYI_2                 0x1138
+#define OBJ_EVENT_PAL_TAG_LUOMAN                  0x1139
+#define OBJ_EVENT_PAL_TAG_BLACK                   0x113A
+#define OBJ_EVENT_PAL_TAG_BLACK_2                 0x113B
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

@@ -60,5 +60,20 @@ extern const struct Tileset gTileset_SilphCo;
 extern const struct Tileset gTileset_SSAnne;
 extern const struct Tileset gTileset_SeaCottage;
 extern const struct Tileset gTileset_TrainerTower;
+extern const struct Tileset gTileset_Test;
+extern const struct Tileset gTileset_Test2;
+extern const struct Tileset gTileset_BubbleTilieset1;
+extern const struct Tileset gTileset_MAP01;
+extern const struct Tileset gTileset_map01t1;
+extern const struct Tileset gTileset_MAP02;
+extern const struct Tileset gTileset_CAVE;
+extern const struct Tileset gTileset_CAVET1;
+extern const struct Tileset gTileset_room;
+extern const struct Tileset gTileset_roomT1;
+extern const struct Tileset gTileset_MAP03;
+extern const struct Tileset gTileset_map03t1;
+extern const struct Tileset gTileset_map04;
+extern const struct Tileset gTileset_mapg;
+extern const struct Tileset gTileset_pokecenter;
 
 #endif //GUARD_tilesets_H

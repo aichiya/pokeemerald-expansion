@@ -981,10 +981,59 @@ static void Task_PokemonPicWindow(u8 taskId)
         task->tState++;
         break;
     case 3:
-        ClearToTransparentAndRemoveWindow(task->tWindowId);
+        if (!task->data[7])
+            ClearToTransparentAndRemoveWindow(task->tWindowId);
         DestroyTask(taskId);
         break;
     }
+}
+
+static void Task_PokemonPicWindowSlot2(u8 taskId)
+{
+    Task_PokemonPicWindow(taskId);
+}
+
+bool8 ScriptMenu_ShowPokemonPicSlot2(u16 species, u8 x, u8 y, u8 isleft)
+{
+    u8 taskId;
+    u8 spriteId;
+
+    if (FindTaskIdByFunc(Task_PokemonPicWindowSlot2) != TASK_NONE)
+    {
+        return FALSE;
+    }
+    else
+    {
+        spriteId = CreateMonSprite_PicBox(species, x, y, 0);
+        taskId = CreateTask(Task_PokemonPicWindowSlot2, 0x50);
+        gTasks[taskId].tState = 0;
+        gTasks[taskId].tMonSpecies = species;
+        gTasks[taskId].tMonSpriteId = spriteId;
+        gTasks[taskId].data[7] = FlagGet(FLAG_SHOW_NPC_PICTURE);
+        gSprites[spriteId].callback = SpriteCallbackDummy;
+        gSprites[spriteId].oam.priority = 0;
+        gSprites[spriteId].hFlip = isleft;
+        FlagClear(FLAG_SHOW_NPC_PICTURE);
+        return TRUE;
+    }
+}
+
+static bool8 IsPicboxClosedSlot2(void)
+{
+    if (FindTaskIdByFunc(Task_PokemonPicWindowSlot2) == TASK_NONE)
+        return TRUE;
+    else
+        return FALSE;
+}
+
+bool8 (*ScriptMenu_HidePokemonPicSlot2(void))(void)
+{
+    u8 taskId = FindTaskIdByFunc(Task_PokemonPicWindowSlot2);
+
+    if (taskId == TASK_NONE)
+        return NULL;
+    gTasks[taskId].tState++;
+    return IsPicboxClosedSlot2;
 }
 
 bool8 ScriptMenu_ShowPokemonPic(enum Species species, u8 x, u8 y)
@@ -998,15 +1047,24 @@ bool8 ScriptMenu_ShowPokemonPic(enum Species species, u8 x, u8 y)
     }
     else
     {
-        spriteId = CreateMonSprite_PicBox(species, x * 8 + 40, y * 8 + 40, 0);
+        bool8 isNpcPic = FlagGet(FLAG_SHOW_NPC_PICTURE);
+        if (isNpcPic)
+            spriteId = CreateMonSprite_PicBox(species, x, y, 0);
+        else
+            spriteId = CreateMonSprite_PicBox(species, x * 8 + 40, y * 8 + 40, 0);
         taskId = CreateTask(Task_PokemonPicWindow, 0x50);
-        gTasks[taskId].tWindowId = CreateWindowFromRect(x, y, 8, 8);
+        if (!isNpcPic)
+            gTasks[taskId].tWindowId = CreateWindowFromRect(x, y, 8, 8);
         gTasks[taskId].tState = 0;
         gTasks[taskId].tMonSpecies = species;
         gTasks[taskId].tMonSpriteId = spriteId;
+        gTasks[taskId].data[7] = isNpcPic;
         gSprites[spriteId].callback = SpriteCallbackDummy;
         gSprites[spriteId].oam.priority = 0;
-        SetStandardWindowBorderStyle(gTasks[taskId].tWindowId, TRUE);
+        if (isNpcPic)
+            FlagClear(FLAG_SHOW_NPC_PICTURE);
+        else
+            SetStandardWindowBorderStyle(gTasks[taskId].tWindowId, TRUE);
         ScheduleBgCopyTilemapToVram(0);
         return TRUE;
     }

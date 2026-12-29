@@ -84,9 +84,9 @@ struct AiCalcValues
     uq4_12_t typeEffectiveness;
     u32 weather;
     enum Move move:16;
-    enum BattleTerrain terrain:3;
+    enum BattleTerrain terrain:4;
     u32 considerZMove:4;
-    u32 padding:9;
+    u32 padding:8;
 };
 
 static inline bool32 IsMoveUnusable(enum MoveSlot moveIndex, enum Move move, u32 moveLimitations)

@@ -28102,6 +28102,34 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_SpiralHeart,
     },
 
+    [MOVE_UNLIMITED_BLADE_WORKS] = // to do anim
+    {
+        .name = COMPOUND_STRING("Blade Works"),
+        .description = COMPOUND_STRING(
+            "Hits the target using a lot of\n"
+            "swords. Deploys reality marble."),
+        .effect = EFFECT_HIT,
+        .power = 80,
+        .type = TYPE_NEW_REASON,
+        .accuracy = 0,
+        .pp = 10,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .slicingMove = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_UBW,
+            .chance = 100,
+            .timing = TIMING_EFFECT_SECOND_BLOCK,
+            .self = TRUE,
+        }),
+        .contestEffect = CONTEST_EFFECT_STARTLE_MONS_SAME_TYPE_APPEAL,
+        .contestCategory = CONTEST_CATEGORY_BEAUTIFUL,
+        .contestComboStarterId = COMBO_STARTER_THOUSAND_ARROWS,
+        .contestComboMoves = {COMBO_STARTER_THOUSAND_WAVES},
+        .battleAnimScript = gBattleAnimMove_UnlimitedBladeWorks,
+    },
+
     [MOVE_CLASSIC_ICE_BEAM] =
     {
         .name = COMPOUND_STRING("Ice Laser"),

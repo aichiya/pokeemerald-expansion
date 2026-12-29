@@ -29501,7 +29501,10 @@ static const struct LevelUpMove sEtcIllyasvielNormalLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sEtcChloeNormalLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 1, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE( 1, MOVE_SLASH),
+    LEVEL_UP_MOVE( 1, MOVE_RAIN_OF_ARROWS),
+    LEVEL_UP_MOVE( 1, MOVE_PROTECT),
+    LEVEL_UP_MOVE( 1, MOVE_BEHEMOTH_BLADE),
     LEVEL_UP_END
 };
 

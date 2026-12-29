@@ -634,6 +634,9 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_MOE_MEW:
         CreateBattleStartTask(B_TRANSITION_GRID_SQUARES, MUS_VS_MEW_WITH_CRIES);
         break;
+    case SPECIES_ETC_CHLOE_NORMAL:
+        CreateBattleStartTask(B_TRANSITION_GRID_SQUARES, MUS_ILLYA_SHOUJO_YO_HOSHI_NI_NARE);
+        break;
     case SPECIES_PC_CURE_ECHO_NORMAL:
     case SPECIES_PC_CURE_ECHO_UNTRANSFORMED:
     case SPECIES_ETC_DECADE_NORMAL:

@@ -6863,6 +6863,8 @@ u16 GetBattleBGM(void)
                 return MUS_PKMN_PL_VS_GIRATINA;
             else if (GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES) == SPECIES_ETC_ARCEUS_TH)
                 return MUS_HG_VS_ARCEUS;
+            else if (GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES) == SPECIES_ETC_CHLOE_NORMAL)
+                return MUS_ILLYA_SHOUJO_YO_HOSHI_NI_NARE;
             else
                 return MUS_PKMN_GSC_VS_WILD1;
         case FRANCHISE_ORIGIN_YUYUYUI:      // BODY_COLOR_YELLOW

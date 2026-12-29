@@ -226,10 +226,10 @@ Debug_EventScript_Script_3::
 
 Debug_EventScript_Script_4::
 	lock
-	setflag FLAG_ENABLE_SHADOW_FLAG_WHEN_CATCHING
-	seteventmon SPECIES_MOE_MEW, 5
+@	setflag FLAG_ENABLE_SHADOW_FLAG_WHEN_CATCHING
+	seteventmon SPECIES_ETC_CHLOE_NORMAL, 120
 	special BattleSetup_StartLegendaryBattle
-	clearflag FLAG_ENABLE_SHADOW_FLAG_WHEN_CATCHING
+@	clearflag FLAG_ENABLE_SHADOW_FLAG_WHEN_CATCHING
 	release
 	end
 

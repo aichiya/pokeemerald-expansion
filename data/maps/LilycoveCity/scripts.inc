@@ -19,13 +19,13 @@ LilycoveCity_Scripts_4_2:
 	end
 
 LilycoveCity_Scripts_5::
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox OldaleTown_MSG_8, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	fadescreen FADE_TO_BLACK
 	removeobject 5
 	removeobject 6
@@ -52,25 +52,22 @@ LilycoveCity_Scripts_1::
 	addobject 1, MAP_LILYCOVE_CITY
 	setobjectxy 1, 18, 25
 	fadescreen FADE_FROM_BLACK
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_WHITE
@@ -79,11 +76,10 @@ LilycoveCity_Scripts_1::
 	setflag FLAG_UNUSED_0x03C
 	setvar VAR_ROUTE113_STATE, 1
 	fadescreen FADE_FROM_WHITE
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_8, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -105,28 +101,25 @@ LilycoveCity_MSG_3:
 	.string "Oh yeah? Then let's have a battle!\nSee you at our secret base.$"
 
 LilycoveCity_Scripts_2::
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, LilycoveCity_Move_1
 	waitmovement LOCALID_PLAYER
 	delay 60
-	namebox Yanxing_MSG
+	setspeaker SP_NAME_YAN_XING
 	shownpc 3, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_5, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -136,11 +129,10 @@ LilycoveCity_Scripts_2::
 	setvar 0x8004, 3
 	special ShowCG
 	waitstate
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	addvar VAR_EVENT_COUNTER, 1
@@ -170,26 +162,23 @@ LilycoveCity_MSG_7:
 	.string "That's Kai Yi… Who's the other person?$"
 
 LilycoveCity_Scripts_3::
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	delay 60
-	namebox Yanxing_MSG
+	setspeaker SP_NAME_YAN_XING
 	shownpc 3, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_5, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -199,11 +188,10 @@ LilycoveCity_Scripts_3::
 	setvar 0x8004, 3
 	special ShowCG
 	waitstate
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	addvar VAR_EVENT_COUNTER, 1
@@ -215,11 +203,10 @@ LilycoveCity_Scripts_6::
 	call_if TRUE, LilycoveCity_Scripts_8
 	applymovement LOCALID_PLAYER, LilycoveCity_Move_3
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_11, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -237,11 +224,10 @@ LilycoveCity_MSG_11:
 	.string "Let's check somewhere else first.$"
 
 LilycoveCity_Scripts_7::
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_9, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement 9, LilycoveCity_Move_4
@@ -293,11 +279,11 @@ LilycoveCity_MSG_10:
 	.string "So you already knew about all of this…\nYou stood up for me,\land that's why…$"
 
 LilycoveCity_Scripts_9::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_MSG_12, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 10
 	setflag FLAG_UNUSED_0x26C
 	end
@@ -318,9 +304,8 @@ LilycoveCity_MSG_13:
 
 LilycoveCity_Scripts_11::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox LilycoveCity_MSG_14, MSGBOX_AUTOCLOSE
-	hidenamebox
 	closemessage
 	hidenpc2
 	removeobject 11
@@ -334,9 +319,8 @@ LilycoveCity_MSG_14:
 LilycoveCity_HealPlayerParty_Scripts::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Rest_MSG, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic

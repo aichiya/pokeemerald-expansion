@@ -3,9 +3,8 @@ SlateportCity_NameRatersHouse_MapScripts::
 
 SlateportCity_NameRatersHouse_EventScript_1::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox SlateportCity_MSG_1, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	removeobject 1

@@ -2,11 +2,10 @@ Route107_MapScripts::
 	.byte 0
 
 Route107_EventScript_1::
-	namebox xiaoxuan_MSG
+	setspeaker SP_NAME_XIAO_XUAN
 	shownpc 2, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox Route107_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 1
@@ -19,10 +18,9 @@ Route107_MSG_1:
 	.string "I will avenge you…$"
 
 Route107_EventScript_2::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox Route107_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	removeobject 2
 	setflag FLAG_UNUSED_0x273
@@ -33,10 +31,9 @@ Route107_MSG_2:
 	.string "That child was still so young…$"
 
 Route107_EventScript_3::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox Route107_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	removeobject 3
 	setflag FLAG_UNUSED_0x274

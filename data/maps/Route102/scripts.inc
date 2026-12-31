@@ -15,9 +15,8 @@ Route102_Tig::
 	applymovement LOCALID_PLAYER, Route102_Tig_1
 	waitmovement LOCALID_PLAYER
 	shownpcpic2 4, 208, 127, 0
-	namebox Wenhao
+	setspeaker SP_NAME_UNKNOWN
 	msgbox Route102_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	playmoncry 92, CRY_MODE_NORMAL
 	waitmoncry
@@ -26,15 +25,13 @@ Route102_Tig::
 	applymovement LOCALID_PLAYER, MapEventScript102_1
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route102_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	setflag FLAG_102ROUTE_NPC
 	removeobject 1
 	delay 60
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route102_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	setvar VAR_ROUTE102_STATE, 1
@@ -67,9 +64,9 @@ Wild_Battle01::
 	waitmoncry
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route102_MSG_4, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	hidemonpic
 	closemessage
@@ -85,11 +82,11 @@ Route102_MSG_4:
 	.string "Something is approaching…$"
 
 Route102_Scripts_1::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox Route102_MSG_5, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	setflag FLAG_UNUSED_0x1DA
 	removeobject 2
 	end

@@ -6,11 +6,10 @@ Yanxing_Battle::
 	end
 
 LilycoveCity_CoveLilyMotel_1F_Scripts_1:
-	namebox Yanxing_MSG
+	setspeaker SP_NAME_YAN_XING
 	shownpc 3, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_CoveLilyMotel_1F_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 1

@@ -24,25 +24,25 @@ PlayersHouse_2F_Scripts_6:
 	return
 
 PlayersHouse_2F_Scripts_7::
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_2F_MSG_2, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	fadescreen FADE_TO_BLACK
 	playbgm MUS_GSC_PEWTER, FALSE
 	setvar 0x8004, 6
 	special ShowCG
 	waitstate
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_2F_MSG_3, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	setflag FLAG_UNUSED_0x043
 	setflag FLAG_UNUSED_0x044
 	addvar VAR_EVENT_COUNTER, 1
@@ -393,12 +393,12 @@ PlayersHouse_2F_Text_ItsAGameCube:
 
 PlayersHouse_2F_Scripts_1::
 	call_if_set FLAG_UNUSED_0x040, PlayersHouse_2F_Scripts_2
-	namebox Note_MSG_BIJI
+	setspeaker SP_NAME_NOTE
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_2F_Note, MSGBOX_AUTOCLOSE
 	setflag FLAG_UNUSED_0x032
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	setvar VAR_ROUTE115_STATE, 0
 	end
 
@@ -407,25 +407,25 @@ PlayersHouse_2F_Note:
 	.string "Luo Xi: You even ignored\nmy cry for help…$"
 
 PlayersHouse_2F_Scripts_2:
-	namebox Note_MSG_BIJI
+	setspeaker SP_NAME_NOTE
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_2F_Note, MSGBOX_AUTOCLOSE
 	setflag FLAG_UNUSED_0x032
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	end
 
 PlayersHouse_2F_Scripts_3::
 	delay 30
 	applymovement LOCALID_PLAYER, SootopolisCity_Player_Movement
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_2F_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	setvar VAR_ROUTE117_STATE, 1
 	end
 

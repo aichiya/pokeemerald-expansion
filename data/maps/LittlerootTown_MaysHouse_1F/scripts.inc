@@ -405,11 +405,11 @@ RivalsHouse_1F_Text_DoYouHavePokemon:
 	.string "own POKéMON?$"
 
 LittlerootTown_MaysHouse_1F_1::
-	namebox Note_MSG_BIJI
+	setspeaker SP_NAME_NOTE
 	shownpcpic2 4, 208, 127, 0
 	msgbox LittlerootTown_MaysHouse_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	end
 
 LittlerootTown_MaysHouse_MSG_1:
@@ -417,11 +417,11 @@ LittlerootTown_MaysHouse_MSG_1:
 	.string "It is said that what the Dark Ancient Altar seals away\nis something called GHOST,\land it does not belong to this world.$"
 
 LittlerootTown_MaysHouse_1F_2::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox LittlerootTown_MaysHouse_MSG_2, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 1
 	setflag FLAG_UNUSED_0x1E0
 	end

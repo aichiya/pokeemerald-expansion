@@ -2904,15 +2904,6 @@
 	.byte SCR_OP_HIDENPC2
 	.endm
 
-	.macro namebox name:req
-	.byte SCR_OP_NAMEBOX
-	.4byte \name
-	.endm
-
-	.macro hidenamebox
-	.byte SCR_OP_HIDENAMEBOX
-	.endm
-
 	@ Gives a random berry between the index ranges
 	.macro giverandomberry loBerry:req, hiBerry:req
 	.if \loBerry == 0 || \loBerry > NUM_BERRIES

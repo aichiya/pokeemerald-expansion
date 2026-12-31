@@ -5,27 +5,24 @@ NewMap1_1::
 	delay 60
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox NewMap1_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	faceplayer
 	delay 60
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	msgbox NewMap1_MSG_5, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	compare VAR_EVENT_COUNTER, 15
 	goto_if_eq EventScript_AllEventsComplete
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox NewMap1_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK

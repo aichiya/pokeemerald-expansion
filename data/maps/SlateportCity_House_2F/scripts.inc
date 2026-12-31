@@ -17,11 +17,11 @@ SlateportCity_Guanzhu_Trigger_2:
 	end
 
 SlateportCity_Guanzhu_Event::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox SlateportCity_Guanzhu_MSG, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	setflag FLAG_UNUSED_0x02D
 	setflag FLAG_UNUSED_0x1DE
 	addvar VAR_EVENT_COUNTER, 1

@@ -18,27 +18,25 @@ SlateportCity_House_Scripts_3:
 	end
 
 SlateportCity_House_Scripts_4::
-	namebox xiaoxuan_MSG
+	setspeaker SP_NAME_XIAO_XUAN
 	shownpc 2, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox SlateportCity_House_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	delay 60
-	namebox Zhenzhang_MSG
+	setspeaker SP_NAME_MAYOR
 	shownpcpic2 4, 208, 127, 0
 	msgbox SlateportCity_House_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 2
 	removeobject 3
 	delay 60
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox SlateportCity_House_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -83,9 +81,8 @@ Hide_Guanzhu:
 ChunYu_GuanZhu_2::
 	delay 60
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox ChunYu_MSG_5, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	removeobject 1
 	setflag FLAG_GUANZHU_02

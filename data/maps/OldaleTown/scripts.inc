@@ -24,24 +24,23 @@ OldaleTown_Scripts_4::
 	delay 60
 	applymovement 3, Player_Movement_4
 	waitmovement 3
-	namebox LuoMan_MSG
+	setspeaker SP_NAME_LUO_MAN
 	shownpc 5, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox OldaleTown_MSG_5, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement 3, OldaleTown_Move_1
 	waitmovement 3
 	removeobject 3
 	delay 60
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox OldaleTown_MSG_6, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	setflag FLAG_UNUSED_0x049
 	setflag FLAG_UNUSED_0x04A
 	setvar VAR_ROUTE123_STATE, 1
@@ -102,9 +101,9 @@ OldaleTown_EventScript_NPC_2::
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox OldaleTown_MSG_3, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	hidemonpic
 	closemessage
@@ -114,9 +113,9 @@ OldaleTown_EventScript_NPC_2::
 	waitmoncry
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox OldaleTown_MSG_4, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	hidemonpic
 	closemessage

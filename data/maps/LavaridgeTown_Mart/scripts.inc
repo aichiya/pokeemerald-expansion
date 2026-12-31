@@ -2,11 +2,11 @@ LavaridgeTown_Mart_MapScripts::
 	.byte 0
 
 LavaridgeTown_Mart_1::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox LavaridgeTown_Mart_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 1
 	setflag FLAG_UNUSED_0x1E1
 	end
@@ -16,11 +16,11 @@ LavaridgeTown_Mart_MSG_1:
 	.string "Why can't GHOST be suppressed every ten years…\nDid something go wrong in one of the steps?$"
 
 LavaridgeTown_Mart_2::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox LavaridgeTown_Mart_MSG_2, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 2
 	setflag FLAG_UNUSED_0x1E2
 	end

@@ -18,12 +18,21 @@
 #include "constants/rgb.h"
 
 static EWRAM_DATA u8 sFieldMessageBoxMode = 0;
-static EWRAM_DATA u8 sFieldMessageClearBox = 0;
+static EWRAM_INIT u8 sBoxBoardSpriteId = SPRITE_NONE;
+static EWRAM_INIT u8 sBoxBoardWindowSpriteId = SPRITE_NONE;
+static EWRAM_DATA bool8 sMsgBoxRegsSaved = FALSE;
+static EWRAM_DATA u16 sSavedBldCnt = 0;
+static EWRAM_DATA u16 sSavedBldY = 0;
+static EWRAM_DATA u16 sSavedWinIn = 0;
+static EWRAM_DATA u16 sSavedWinOut = 0;
+static EWRAM_DATA u16 sSavedDispCnt = 0;
 EWRAM_DATA u8 gWalkAwayFromSignpostTimer = 0;
 
 static void ExpandStringAndStartDrawFieldMessage(const u8 *, bool32);
 static void StartDrawFieldMessage(void);
 static void SpriteCb_ClearBox(struct Sprite *sprite);
+static void DestroyBoxBoardSprites(void);
+static void RestoreDialogueGpuRegs(void);
 
 static const u16 gWhiteMsgBoxPalette[] =
 {
@@ -148,42 +157,85 @@ static const struct SubspriteTable sMsgBoard_SubspriteTables[] =
 
 static void SpriteCb_ClearBox(struct Sprite *sprite)
 {
-    if (sFieldMessageClearBox == TRUE)
+}
+
+static void DestroyBoxBoardSprites(void)
+{
+    if (sBoxBoardSpriteId < MAX_SPRITES
+     && gSprites[sBoxBoardSpriteId].inUse
+     && gSprites[sBoxBoardSpriteId].callback == SpriteCb_ClearBox)
     {
-        DestroySpriteAndFreeResources(sprite);
+        DestroySpriteAndFreeResources(&gSprites[sBoxBoardSpriteId]);
+    }
+    sBoxBoardSpriteId = SPRITE_NONE;
+
+    if (sBoxBoardWindowSpriteId < MAX_SPRITES
+     && gSprites[sBoxBoardWindowSpriteId].inUse
+     && gSprites[sBoxBoardWindowSpriteId].callback == SpriteCb_ClearBox)
+    {
+        DestroySpriteAndFreeResources(&gSprites[sBoxBoardWindowSpriteId]);
+    }
+    sBoxBoardWindowSpriteId = SPRITE_NONE;
+}
+
+static void RestoreDialogueGpuRegs(void)
+{
+    if (sMsgBoxRegsSaved)
+    {
+        u16 dispCntMask = DISPCNT_OBJWIN_ON | DISPCNT_WIN0_ON | DISPCNT_WIN1_ON;
+        SetGpuReg(REG_OFFSET_BLDCNT, sSavedBldCnt);
+        SetGpuReg(REG_OFFSET_BLDY, sSavedBldY);
+        SetGpuReg(REG_OFFSET_WININ, sSavedWinIn);
+        SetGpuReg(REG_OFFSET_WINOUT, sSavedWinOut);
+        SetGpuReg(REG_OFFSET_DISPCNT, (GetGpuReg(REG_OFFSET_DISPCNT) & ~dispCntMask) | (sSavedDispCnt & dispCntMask));
+        sMsgBoxRegsSaved = FALSE;
     }
 }
 
 static void DrawDialogueFrameNoBoard(u8 windowId, bool8 copyToVram)
 {
-    u8 spriteID;
-
-    sFieldMessageClearBox = FALSE;
-
     LoadPalette(gTransMsgBoxPalette, BG_PLTT_ID(15) + 1, 2 * 3);
 
-    SetGpuRegBits(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_DARKEN);
-    SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
-    ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON);
-
-    SetGpuReg(REG_OFFSET_BLDY, 5);
-    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL);
-    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WINOBJ_ALL);
-
-    LoadCompressedSpriteSheet(&gTextBoradSpriteSheet[0]);
-    LoadCompressedSpriteSheet(&gTextBoradSpriteSheet[1]);
-    LoadSpritePalette(&gTextBoradSpritePalette);
-    spriteID = CreateSprite(&gSpriteTemplate_BoxBorad, 64, 114, 0);
-    SetSubspriteTables(&gSprites[spriteID], sMsgBoard_SubspriteTables);
     if (FlagGet(FLAG_SHOW_BLACK_TEXT))
     {
-        gSprites[spriteID].invisible = TRUE;
+        DestroyBoxBoardSprites();
+        RestoreDialogueGpuRegs();
     }
-    spriteID = CreateSprite(&gSpriteTemplate_BoxBoradWindows, 64, 114, 0);
-    SetSubspriteTables(&gSprites[spriteID], sMsgBoard_SubspriteTables);
-    if (FlagGet(FLAG_SHOW_BLACK_TEXT))
+    else
     {
-        gSprites[spriteID].invisible = TRUE;
+        bool32 boardAlive = (sBoxBoardSpriteId < MAX_SPRITES
+                          && gSprites[sBoxBoardSpriteId].inUse
+                          && gSprites[sBoxBoardSpriteId].callback == SpriteCb_ClearBox);
+
+        if (!sMsgBoxRegsSaved)
+        {
+            sSavedBldCnt = GetGpuReg(REG_OFFSET_BLDCNT);
+            sSavedBldY = GetGpuReg(REG_OFFSET_BLDY);
+            sSavedWinIn = GetGpuReg(REG_OFFSET_WININ);
+            sSavedWinOut = GetGpuReg(REG_OFFSET_WINOUT);
+            sSavedDispCnt = GetGpuReg(REG_OFFSET_DISPCNT);
+            sMsgBoxRegsSaved = TRUE;
+        }
+
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_DARKEN);
+        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
+        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON);
+
+        SetGpuReg(REG_OFFSET_BLDY, 5);
+        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WINOBJ_ALL);
+
+        if (!boardAlive)
+        {
+            DestroyBoxBoardSprites();
+            LoadCompressedSpriteSheet(&gTextBoradSpriteSheet[0]);
+            LoadCompressedSpriteSheet(&gTextBoradSpriteSheet[1]);
+            LoadSpritePalette(&gTextBoradSpritePalette);
+            sBoxBoardSpriteId = CreateSprite(&gSpriteTemplate_BoxBorad, 64, 114, 0);
+            SetSubspriteTables(&gSprites[sBoxBoardSpriteId], sMsgBoard_SubspriteTables);
+            sBoxBoardWindowSpriteId = CreateSprite(&gSpriteTemplate_BoxBoradWindows, 64, 114, 0);
+            SetSubspriteTables(&gSprites[sBoxBoardWindowSpriteId], sMsgBoard_SubspriteTables);
+        }
     }
     FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
     PutWindowTilemap(windowId);
@@ -194,6 +246,9 @@ static void DrawDialogueFrameNoBoard(u8 windowId, bool8 copyToVram)
 void InitFieldMessageBox(void)
 {
     sFieldMessageBoxMode = FIELD_MESSAGE_BOX_HIDDEN;
+    sBoxBoardSpriteId = SPRITE_NONE;
+    sBoxBoardWindowSpriteId = SPRITE_NONE;
+    sMsgBoxRegsSaved = FALSE;
     gTextFlags.canABSpeedUpPrint = FALSE;
     gTextFlags.useAlternateDownArrow = FALSE;
     gTextFlags.autoScroll = FALSE;
@@ -326,7 +381,8 @@ void HideFieldMessageBox(void)
     DestroyTask_DrawFieldMessage();
     ClearDialogWindowAndFrame(0, TRUE);
     DestroyNamebox();
-    sFieldMessageClearBox = TRUE;
+    DestroyBoxBoardSprites();
+    RestoreDialogueGpuRegs();
     sFieldMessageBoxMode = FIELD_MESSAGE_BOX_HIDDEN;
 }
 

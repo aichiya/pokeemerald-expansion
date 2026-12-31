@@ -2,11 +2,11 @@ LilycoveCity_House2_MapScripts::
 	.byte 0
 
 LilycoveCity_House2_EventScript_FatMan::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox LilycoveCity_House2_1, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 1
 	setflag FLAG_UNUSED_0x26D
 	end

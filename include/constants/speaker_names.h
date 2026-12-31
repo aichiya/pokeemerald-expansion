@@ -5,6 +5,17 @@ enum SpeakerNames {
     SP_NAME_NONE = 0,
     SP_NAME_MOM,
     SP_NAME_PLAYER,
+    SP_NAME_LUO_XI,
+    SP_NAME_KAI_YI,
+    SP_NAME_YAN_XING,
+    SP_NAME_XIAO_XUAN,
+    SP_NAME_LUO_MAN,
+    SP_NAME_MD,
+    SP_NAME_ELDER,
+    SP_NAME_MAYOR,
+    SP_NAME_SOUL,
+    SP_NAME_UNKNOWN,
+    SP_NAME_NOTE,
     SP_NAME_COUNT
 };
 

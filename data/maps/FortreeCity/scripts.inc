@@ -44,9 +44,8 @@ FortreeCity_Scripts_3::
 	setflag FLAG_UNUSED_0x04D
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, FortreeCity_Move_1
@@ -59,9 +58,8 @@ FortreeCity_Scripts_3::
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -70,9 +68,8 @@ FortreeCity_Scripts_3::
 	setobjectxy 2, 18, 18
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 4
@@ -86,18 +83,17 @@ FortreeCity_Scripts_3::
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement 3, FortreeCity_Move_2
 	waitmovement 3
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox FortreeCity_MSG_5, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 3
 	setflag FLAG_UNUSED_0x042
 	setvar VAR_ROUTE120_STATE, 1
@@ -154,9 +150,8 @@ FortreeCity_Scripts_4::
 	setflag FLAG_UNUSED_0x04D
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, FortreeCity_Move_5
@@ -169,9 +164,8 @@ FortreeCity_Scripts_4::
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -180,9 +174,8 @@ FortreeCity_Scripts_4::
 	setobjectxy 2, 18, 18
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 4
@@ -196,18 +189,17 @@ FortreeCity_Scripts_4::
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement 3, FortreeCity_Move_2
 	waitmovement 3
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox FortreeCity_MSG_5, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 3
 	setflag FLAG_UNUSED_0x042
 	setvar VAR_ROUTE120_STATE, 1
@@ -223,11 +215,10 @@ FortreeCity_Move_5:
 	step_end
 
 FortreeCity_Scripts_6::
-	namebox xiaoxuan_MSG
+	setspeaker SP_NAME_XIAO_XUAN
 	shownpc 2, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox FortreeCity_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -241,11 +232,10 @@ FortreeCity_Scripts_7::
 	goto_if TRUE, FortreeCity_Scripts_8
 	applymovement LOCALID_PLAYER, LilycoveCity_Move_3
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox FortreeCity_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -265,79 +255,68 @@ FortreeCity_Scripts_12::
 	waitmovement 7
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_8, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_9, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_10, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_11, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_12, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_13, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_14, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_15, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_16, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox FortreeCity_MSG_17, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_18, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	setflag FLAG_UNUSED_0x269
@@ -347,9 +326,8 @@ FortreeCity_Scripts_13:
 	faceplayer
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox FortreeCity_MSG_19, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -427,9 +405,8 @@ FortreeCity_Move_7:
 
 FortreeCity_Scripts_16::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG_ZL
+	setspeaker SP_NAME_ELDER
 	msgbox FortreeCity_MSG_20, MSGBOX_AUTOCLOSE
-	hidenamebox
 	closemessage
 	hidenpc2
 	removeobject 8

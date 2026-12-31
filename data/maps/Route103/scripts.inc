@@ -5,9 +5,8 @@ Route103_1::
 	setrespawn HEAL_LOCATION_ROUTE103
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	setvar VAR_ROUTE133_STATE, 1
@@ -22,9 +21,8 @@ Route103_2::
 	waitmovement 2
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 2
@@ -49,9 +47,8 @@ Route103_3::
 	delay 60
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	addobject 3, MAP_ROUTE103
@@ -69,9 +66,8 @@ Route103_3::
 	fadescreen FADE_FROM_BLACK
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -98,9 +94,8 @@ Route103_4::
 	faceplayer
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	msgbox Route103_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	trainerbattle_single TRAINER_KAIYI, Route103_MSG_6, Route103_MSG_7, Route103_Kaiyi_AfterBattle
@@ -134,9 +129,8 @@ Route103_3_2::
 	delay 60
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	addobject 3, MAP_ROUTE103
@@ -154,9 +148,8 @@ Route103_3_2::
 	fadescreen FADE_FROM_BLACK
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -178,9 +171,8 @@ Route103_3_3::
 	delay 60
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	addobject 3, MAP_ROUTE103
@@ -198,9 +190,8 @@ Route103_3_3::
 	fadescreen FADE_FROM_BLACK
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route103_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	end
@@ -219,9 +210,8 @@ Route103_Move_4:
 Route103_Scripts::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Rest_MSG, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic

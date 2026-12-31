@@ -814,18 +814,26 @@ void RequestSpriteFrameImageCopy(u16 index, u16 tileNum, const struct SpriteFram
     {
         if (compressedFast)
         {
+            const u8 *src;
+            u16 size;
             if (!images[0].relativeFrames)
             {
-                sSpriteCopyRequests[sSpriteCopyRequestCount].src = images[index].data;
+                src = images[index].data;
                 sSpriteCopyRequests[sSpriteCopyRequestCount].index = 0;
-                sSpriteCopyRequests[sSpriteCopyRequestCount].size = images[index].size;
+                size = images[index].size;
             }
             else
             {
-                sSpriteCopyRequests[sSpriteCopyRequestCount].src = images[0].data;
+                src = images[0].data;
                 sSpriteCopyRequests[sSpriteCopyRequestCount].index = index;
-                sSpriteCopyRequests[sSpriteCopyRequestCount].size = images[0].size;
+                size = images[0].size;
             }
+            assertf(size == GetRlFastUncompSize(src), "Sprite req bad rlfast: idx=%d sz=%d act=%d img=%x", index, size, GetRlFastUncompSize(src), (u32)images)
+            {
+                return;
+            }
+            sSpriteCopyRequests[sSpriteCopyRequestCount].src = src;
+            sSpriteCopyRequests[sSpriteCopyRequestCount].size = size;
         }
         else
         {
@@ -848,6 +856,13 @@ void RequestSpriteFrameImageCopy(u16 index, u16 tileNum, const struct SpriteFram
 
 void RequestSpriteCopy(const u8 *src, u8 *dest, u16 size, bool8 compressedFast, u16 index)
 {
+    if (compressedFast)
+    {
+        assertf(size == GetRlFastUncompSize(src), "Copy req bad rlfast: idx=%d sz=%d act=%d src=%x", index, size, GetRlFastUncompSize(src), (u32)src)
+        {
+            return;
+        }
+    }
     if (sSpriteCopyRequestCount < MAX_SPRITE_COPY_REQUESTS)
     {
         sSpriteCopyRequests[sSpriteCopyRequestCount].src = src;

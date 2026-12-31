@@ -5,9 +5,8 @@ LilycoveCity_PokemonCenter_1F_MapScripts::
 
 LilycoveCity_PokemonCenter_1F_1::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG_BIJI
+	setspeaker SP_NAME_NOTE
 	msgbox LilycoveCity_PokemonCenter_1F_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	closemessage
 	hidenpc2
 	end
@@ -18,9 +17,8 @@ LilycoveCity_PokemonCenter_1F_MSG_1:
 
 LilycoveCity_PokemonCenter_1F_2::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox LilycoveCity_PokemonCenter_1F_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	closemessage
 	hidenpc2
 	removeobject 1

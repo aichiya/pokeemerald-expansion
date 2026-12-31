@@ -13,9 +13,8 @@ Route108_01:
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	setvar VAR_DEWFORD_TOWN_STATE, 1
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route108_Text_FADE_TO_BLACK, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	setrespawn HEAL_LOCATION_ROUTE108
@@ -25,15 +24,15 @@ EventScript_Note_TrainerCard::
 	lock
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Text_TrainerBag, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	fadescreen FADE_TO_BLACK
 	msgbox Text_TrainerCard, MSGBOX_DEFAULT
 	fadescreen FADE_FROM_BLACK
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Text_TrainerResult, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	hidemonpic
 	removeobject 8
@@ -157,9 +156,8 @@ Route108_EventScript_2:
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route108_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, Player_Movement_6
@@ -173,9 +171,8 @@ Route108_EventScript_2:
 	setobjectxy 9, 13, 9
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Route108_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK

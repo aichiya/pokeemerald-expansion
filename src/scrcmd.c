@@ -40,7 +40,6 @@
 #include "move.h"
 #include "move_relearner.h"
 #include "mystery_event_script.h"
-#include "name_box.h"
 #include "palette.h"
 #include "party_menu.h"
 #include "pokedex.h"
@@ -3525,28 +3524,6 @@ bool8 ScrCmd_closeblacktext(struct ScriptContext *ctx)
     ChangeBgX(0, 0, BG_COORD_SET);
     ChangeBgY(0, 0, BG_COORD_SET);
     FlagClear(FLAG_SHOW_BLACK_TEXT);
-    return FALSE;
-}
-
-bool8 ScrCmd_namebox(struct ScriptContext *ctx)
-{
-    const u8 *name = (const u8 *)ScriptReadWord(ctx);
-
-    Script_RequestEffects(SCREFF_V1);
-
-    if (name == NULL)
-        return FALSE;
-
-    ShowHiganbanaNamebox(name);
-    return FALSE;
-}
-
-bool8 ScrCmd_hidenamebox(struct ScriptContext *ctx)
-{
-    Script_RequestEffects(SCREFF_V1);
-
-    if (IsHiganbanaNameboxDisplayed())
-        ClearHiganbanaNamebox();
     return FALSE;
 }
 

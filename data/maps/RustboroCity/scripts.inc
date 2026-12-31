@@ -62,9 +62,9 @@ RustboroCity_EventScript_01_Movement_2:
 RustboroCity_EventScript_ShiTi::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox RustboroCity_MissonGuest_TEXT_ShiTi, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	fadescreen FADE_TO_BLACK
 	blacktext 0xe0, 50, RustboroCity_MissonGuest_TEXT_ShiTi_3
 	closeblacktext
@@ -73,9 +73,8 @@ RustboroCity_EventScript_ShiTi::
 	playse SE_PIN
 	applymovement LOCALID_PLAYER, RustboroCity_EventScript_ShiTi_Movement
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox RustboroCity_MissonGuest_TEXT_ShiTi_2, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic

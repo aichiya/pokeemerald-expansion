@@ -1000,6 +1000,7 @@ bool8 ScriptMenu_ShowPokemonPicSlot2(u16 species, u8 x, u8 y, u8 isleft)
 
     if (FindTaskIdByFunc(Task_PokemonPicWindowSlot2) != TASK_NONE)
     {
+        FlagClear(FLAG_SHOW_NPC_PICTURE);
         return FALSE;
     }
     else
@@ -1043,6 +1044,7 @@ bool8 ScriptMenu_ShowPokemonPic(enum Species species, u8 x, u8 y)
 
     if (FindTaskIdByFunc(Task_PokemonPicWindow) != TASK_NONE)
     {
+        FlagClear(FLAG_SHOW_NPC_PICTURE);
         return FALSE;
     }
     else

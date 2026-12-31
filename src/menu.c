@@ -260,21 +260,10 @@ void DrawDialogueFrame(u8 windowId, bool8 copyToVram)
         CopyWindowToVram(windowId, COPYWIN_FULL);
 }
 
-static void WindowFunc_RedrawDialogueFrame(u8 bg, u8 left, u8 top, u8 width, u8 height, u8 paletteNum)
-{
-    FillMenuTilemapBufferRect(bg,  1, left - 2,         top - 1,         1, 1);
-    FillMenuTilemapBufferRect(bg,  3, left - 1,         top - 1,         1, 1);
-    FillMenuTilemapBufferRect(bg,  4, left,             top - 1, width - 1, 1);
-    FillMenuTilemapBufferRect(bg,  5, left + width - 1, top - 1,         1, 1);
-    FillMenuTilemapBufferRect(bg,  6, left + width,     top - 1,         1, 1);
-}
-
 void RedrawDialogueFrame(void)
 {
     if (IsMatchCallTaskActive())
         RedrawMatchCallTextBoxBorder();
-    else
-        CallWindowFunction(0, WindowFunc_RedrawDialogueFrame);
 }
 
 void DrawStdWindowFrame(u8 windowId, bool8 copyToVram)

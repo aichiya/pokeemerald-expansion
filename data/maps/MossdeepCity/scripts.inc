@@ -40,16 +40,14 @@ MossdeepCity_Move_4:
 MossdeepCity_Kaiyi:
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	msgbox MossdeepCity_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	playbgm MUS_SLATEPORT, TRUE
@@ -59,23 +57,20 @@ MossdeepCity_Kaiyi:
 	waitstate
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	msgbox MossdeepCity_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_5, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -107,9 +102,8 @@ MossdeepCity_MSG_5:
 MossdeepCity_1::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	setvar VAR_ROUTE132_STATE, 1
@@ -122,9 +116,8 @@ MossdeepCity_MSG_6:
 MossdeepCity_2::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, MossdeepCity_Move_2
@@ -134,9 +127,8 @@ MossdeepCity_2::
 MossdeepCity_3::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, MossdeepCity_Move_1
@@ -158,9 +150,8 @@ MossdeepCity_Move_1:
 MossdeepCity_4::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox MossdeepCity_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement LOCALID_PLAYER, MossdeepCity_Move_3

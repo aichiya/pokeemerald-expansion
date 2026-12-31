@@ -15,9 +15,9 @@ SlateportCity_PokemonCenter_1F_Memories_event:
 	setobjectxy 1, 8, 9
 	fadescreen FADE_FROM_BLACK
 	shownpcpic2 4, 208, 127, 0
-	namebox Wenhao
+	setspeaker SP_NAME_UNKNOWN
 	msgbox SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	fadescreen FADE_TO_BLACK
 	delay 60
@@ -28,9 +28,8 @@ SlateportCity_PokemonCenter_1F_Memories_event:
 	fadescreen FADE_FROM_BLACK
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox SlateportCity_PokemonCenter_1F_Memories_Text_2, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic
@@ -55,9 +54,8 @@ SlateportCity_PokemonCenter_1F_Sign_1::
 
 SlateportCity_PokemonCenter_1F_Sign_2::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG_BIJI
+	setspeaker SP_NAME_NOTE
 	msgbox SlateportCity_PokemonCenter_1F_Sign_2_Text, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	end

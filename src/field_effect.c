@@ -987,7 +987,7 @@ bool8 FieldEffectActiveListContains(u8 id)
 u8 CreateTrainerSprite(enum TrainerPicID trainerPicId, s16 x, s16 y, u8 subpriority, u8 *buffer)
 {
     struct CompressedSpriteSheet spriteSheet;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     bool32 alloced = FALSE;
 
     // Allocate memory for buffer

@@ -17,11 +17,10 @@ LittlerootTown_BrendansHouse_1F_3:
 	end
 
 LittlerootTown_BrendansHouse_1F_4::
-	namebox LuoMan_MSG
+	setspeaker SP_NAME_LUO_MAN
 	shownpc 5, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_1F_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	fadescreen FADE_TO_BLACK
@@ -35,11 +34,10 @@ LittlerootTown_BrendansHouse_1F_4::
 
 Mom_AfterBattle:
 	removeobject 1
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_1F_MSG_8, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	givemon SPECIES_STARMIE, 20, ITEM_WISE_GLASSES, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31, MOVE_PSYCHIC, MOVE_HYDRO_PUMP, MOVE_ICE_PUNCH, MOVE_RECOVER, FALSE
@@ -509,13 +507,13 @@ PlayersHouse_1F_Script_1:
 	playse SE_PIN
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Move_3
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_1F_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Move_1
 	waitmovement LOCALID_PLAYER
 	delay 60
@@ -531,13 +529,13 @@ PlayersHouse_1F_Script_1:
 	blacktext 0xe0, 50, PlayersHouse_1F_MSG_2
 	closeblacktext
 	fadescreen FADE_FROM_BLACK
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox PlayersHouse_1F_MSG_3, MSGBOX_AUTOCLOSE
 	hidenpc2
 	hidemonpic
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	fadescreen FADE_TO_BLACK
 	blacktext 0xe0, 50, PlayersHouse_1F_MSG_4
 	closeblacktext

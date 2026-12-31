@@ -21,11 +21,10 @@ Yinlang_battle::
 	end
 
 LittlerootTown_ProfessorBirchsLab_Scripts_4:
-	namebox xiaoxuan_MSG
+	setspeaker SP_NAME_XIAO_XUAN
 	shownpc 2, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LittlerootTown_ProfessorBirchsLab_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 2
@@ -1043,9 +1042,8 @@ LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
 XiaoXuan_01::
 	shownpc 2, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox xiaoxuan_MSG
+	setspeaker SP_NAME_XIAO_XUAN
 	msgbox LittlerootTown_XiaoXuan_1, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic

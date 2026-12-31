@@ -17,11 +17,10 @@ FortreeCity_DecorationShop_Scripts_2:
 	end
 
 FortreeCity_DecorationShop_Scripts_3::
-	namebox Kaiyi_MSG
+	setspeaker SP_NAME_KAI_YI
 	shownpc 1, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox FortreeCity_DecorationShop_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 1

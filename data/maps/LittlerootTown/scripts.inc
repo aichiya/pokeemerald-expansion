@@ -28,9 +28,8 @@ LittlerootTown_Text_CanUsePCToStoreItems:
 
 LittlerootTown_Guanzhu_Event::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox LittlerootTown_Guanzhu_Text, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	removeobject 2
@@ -62,9 +61,8 @@ Rest_MSG:
 HealPlayerParty_Scripts::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Rest_MSG, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic

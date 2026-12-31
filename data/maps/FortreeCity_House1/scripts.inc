@@ -3,9 +3,8 @@ FortreeCity_House1_MapScripts::
 
 FortreeCity_House1_EventScript_Trader::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG_ZL
+	setspeaker SP_NAME_ELDER
 	msgbox FortreeCity_House1_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	closemessage
 	hidenpc2
 	removeobject 1

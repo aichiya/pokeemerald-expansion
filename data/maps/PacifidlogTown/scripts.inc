@@ -7,55 +7,48 @@ PacifidlogTown_Scripts_1::
 	waitmovement 1
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox PacifidlogTown_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox PacifidlogTown_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox PacifidlogTown_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox PacifidlogTown_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox PacifidlogTown_MSG_5, MSGBOX_AUTOCLOSE
 	applymovement 1, PacifidlogTown_Move_2
 	waitmovement 1
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox PacifidlogTown_MSG_6, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox PacifidlogTown_MSG_7, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox PacifidlogTown_MSG_8, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	addobject 2, MAP_PACIFIDLOG_TOWN
@@ -65,9 +58,8 @@ PacifidlogTown_Scripts_1::
 	waitmovement 1
 	shownpc 6, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox MD_MSG
+	setspeaker SP_NAME_MD
 	msgbox PacifidlogTown_MSG_9, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	setflag FLAG_UNUSED_0x266

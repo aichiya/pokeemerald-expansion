@@ -11,11 +11,11 @@ Chansey_battle::
 	end
 
 Chansey_AfterBattle:
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox Chansey_gText_BrawlyDefeat_2, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 1
 	setflag FLAG_UNUSED_0x1E3
 	fadescreen FADE_TO_BLACK

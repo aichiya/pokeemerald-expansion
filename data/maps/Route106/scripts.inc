@@ -12,10 +12,10 @@ Route106_Scripts_2:
 
 Route106_Scripts_3::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox Route106_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	end
 
 Route106_MSG_1:

@@ -52,9 +52,8 @@ LavaridgeTown_Xiaoxuan_4::
 	removeobject 3
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox LavaridgeTown_Xiaoxuan_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	delay 60
@@ -63,32 +62,29 @@ LavaridgeTown_Xiaoxuan_4::
 	playse SE_PIN
 	applymovement LOCALID_PLAYER, LavaridgeTown_Xiaoxuan_Move_4
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LavaridgeTown_Xiaoxuan_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	applymovement 2, LavaridgeTown_Xiaoxuan_Move_5
 	waitmovement 2
 	applymovement LOCALID_PLAYER, LavaridgeTown_Xiaoxuan_Move_6
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LavaridgeTown_Xiaoxuan_MSG_3, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 2
 	applymovement LOCALID_PLAYER, LavaridgeTown_Xiaoxuan_Move_7
 	waitmovement LOCALID_PLAYER
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
 	msgbox LavaridgeTown_Xiaoxuan_MSG_4, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 2
@@ -192,9 +188,8 @@ LavaridgeTown_Kaiyi_Script::
 	waitmovement 1
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox LavaridgeTown_Kaiyi_Script_MSG_1, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	hidemonpic
 	removeobject 1
@@ -227,9 +222,9 @@ LavaridgeTown_LXHouse_T::
 	waitmovement LOCALID_PLAYER
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox LavaridgeTown_Text_1, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	hidemonpic
 	closemessage
@@ -254,9 +249,9 @@ LavaridgeTown_Movement_2:
 LavaridgeTown_LXHouse_T_2:
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox LavaridgeTown_Text_2, MSGBOX_DEFAULT
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	hidenpc2
 	hidemonpic
 	closemessage
@@ -317,9 +312,8 @@ LavaridgeTown_Text_6:
 LavaridgeTown_HealPlayerParty_Scripts::
 	shownpc 0, 208, 127
 	shownpcpic2 4, 208, 127, 0
-	namebox Route108_LuoXi
+	setspeaker SP_NAME_LUO_XI
 	msgbox Rest_MSG, MSGBOX_DEFAULT
-	hidenamebox
 	closemessage
 	hidenpc2
 	hidemonpic

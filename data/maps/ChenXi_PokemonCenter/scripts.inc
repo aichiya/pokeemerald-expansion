@@ -3,9 +3,8 @@ ChenXi_PokemonCenter_MapScripts::
 
 ChenXi_PokemonCenter_2::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	msgbox gText_BrawlyDefeat_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	removeobject 1
 	setflag FLAG_UNUSED_0x02E
@@ -17,9 +16,8 @@ gText_BrawlyDefeat_2:
 
 ChenXi_PokemonCenter_1::
 	shownpcpic2 4, 208, 127, 0
-	namebox Note_MSG_BIJI
+	setspeaker SP_NAME_NOTE
 	msgbox ChenXi_PokemonCenter_MSG_2, MSGBOX_AUTOCLOSE
-	hidenamebox
 	hidenpc2
 	end
 

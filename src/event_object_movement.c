@@ -1897,8 +1897,8 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
 u8 TrySpawnObjectEventTemplate(const struct ObjectEventTemplate *objectEventTemplate, u8 mapNum, u8 mapGroup, s16 cameraX, s16 cameraY)
 {
     u8 objectEventId;
-    struct SpriteTemplate spriteTemplate;
-    struct SpriteFrameImage spriteFrameImage;
+    struct SpriteTemplate spriteTemplate = {0};
+    struct SpriteFrameImage spriteFrameImage = {0};
     const struct ObjectEventGraphicsInfo *graphicsInfo;
     const struct SubspriteTable *subspriteTables = NULL;
     const struct ObjectEventTemplate objectEventTemplateLocal = TryGetObjectEventTemplateForOWE(objectEventTemplate);
@@ -1974,6 +1974,9 @@ void CopyObjectGraphicsInfoToSpriteTemplate(u16 graphicsId, void (*callback)(str
     spriteTemplate->images = graphicsInfo->images;
     spriteTemplate->affineAnims = graphicsInfo->affineAnims;
     spriteTemplate->callback = callback;
+    spriteTemplate->compressedFast = (graphicsInfo->compressionMode == OBJECT_EVENT_COMPRESSION_FAST);
+    spriteTemplate->freeable = FALSE;
+    spriteTemplate->freeFunction = NULL;
     *subspriteTables = graphicsInfo->subspriteTables;
 }
 
@@ -2066,7 +2069,7 @@ u8 CreateVirtualObject(u16 graphicsId, u8 virtualObjId, s16 x, s16 y, u8 elevati
 {
     u8 spriteId;
     struct Sprite *sprite;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     const struct SubspriteTable *subspriteTables;
     const struct ObjectEventGraphicsInfo *graphicsInfo;
 
@@ -3001,8 +3004,8 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
     u32 i;
     struct Sprite *sprite;
     struct ObjectEvent *objectEvent;
-    struct SpriteTemplate spriteTemplate;
-    struct SpriteFrameImage spriteFrameImage;
+    struct SpriteTemplate spriteTemplate = {0};
+    struct SpriteFrameImage spriteFrameImage = {0};
     const struct SubspriteTable *subspriteTables;
     const struct ObjectEventGraphicsInfo *graphicsInfo;
 

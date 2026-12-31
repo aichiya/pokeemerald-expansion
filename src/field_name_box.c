@@ -191,6 +191,12 @@ void SetSpeaker(struct ScriptContext *ctx)
         speaker = (const u8 *)arg;
 
     gSpeakerName = speaker;
+    if (gSpeakerName == NULL && sNameboxWindowId != WINDOW_NONE)
+    {
+        ClearNamebox(sNameboxWindowId, TRUE);
+        DestroyNamebox();
+        RedrawDialogueFrame();
+    }
 }
 
 // useful for other context e.g. match call

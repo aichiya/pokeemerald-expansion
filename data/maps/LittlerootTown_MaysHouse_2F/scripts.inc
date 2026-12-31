@@ -396,11 +396,11 @@ RivalsHouse_2F_Text_BrendanWhereShouldIGoNext:
 	.string "battle if you'd like.$"
 
 LittlerootTown_MaysHouse_2F_Scripts_1::
-	namebox Note_MSG
+	setspeaker SP_NAME_SOUL
 	shownpcpic2 4, 208, 127, 0
 	msgbox LittlerootTown_MaysHouse_2F_MSG_1, MSGBOX_AUTOCLOSE
 	hidenpc2
-	hidenamebox
+	setspeaker SP_NAME_NONE
 	removeobject 1
 	setflag FLAG_UNUSED_0x1DF
 	end

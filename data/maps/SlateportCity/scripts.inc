@@ -120,11 +120,11 @@ ChunYu_GuanZhu_1::
 
 ChunYu_MSG_4:
 	@ .string "请问……?\l(伸出手触摸他的后背)$"
-	.string "Excuse me...?\l(Reaches out and touches his back.)$"
+	.string "Excuse me…?\l(Reaches out and touches his back.)$"
 
 ChunYu_MSG_3:
 	@ .string "已经无法挽回了，\n这是对我的惩罚……$"
-	.string "It's already beyond saving.\nThis is my punishment...$"
+	.string "It's already beyond saving.\nThis is my punishment…$"
 
 GuanZhu_1_Movement_1:
 	walk_up
@@ -145,7 +145,7 @@ GuanZhu_1_Movement_2:
 
 ChunYu_MSG_6:
 	@ .string "消失了?\n他好像是\l刚刚在森林里看到的……$"
-	.string "He vanished?\nHe looked like the person\lI just saw in the forest...$"
+	.string "He vanished?\nHe looked like the person\lI just saw in the forest…$"
 
 ChunYu_NPC_1::
 	shownpcpic2 4, 208, 127, 0

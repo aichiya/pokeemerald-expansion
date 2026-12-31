@@ -164,23 +164,23 @@ LavaridgeTown_Xiaoxuan_Move_7:
 
 LavaridgeTown_Xiaoxuan_MSG_5:
 	@ .string "我怄气同意了琰星的表白……\n甚至跟他后来的事情也……$"
-	.string "Out of spite, I accepted Yanxing's confession...\nAnd even everything that happened with him afterward...$"
+	.string "Out of spite, I accepted Yan Xing's confession…\nAnd even everything that happened with him afterward…$"
 
 LavaridgeTown_Xiaoxuan_MSG_4:
 	@ .string "凯伊……\n是我误会你了……$"
-	.string "Kaiyi...\nI misunderstood you all along...$"
+	.string "Kai Yi…\nI misunderstood you all along…$"
 
 LavaridgeTown_Xiaoxuan_MSG_3:
 	@ .string "焚烧炉？\n等等，\l她手里拿的是我给凯伊写的信？\p为什么你要这么做……\n难道说我和凯伊从始至终\l都是一场蒙在鼓里的误会么？\p这封信当时在我房间写了好久……$"
-	.string "An incinerator?\nWait--\lis she holding the letter I wrote to Kaiyi?!\pWhy would you do that...\nDoes that mean Kaiyi and I were kept in the dark\lby a misunderstanding from start to finish?\pI spent so long writing that letter in my room back then...$"
+	.string "An incinerator?\nWait--\lis she holding the letter I wrote to Kai Yi?!\pWhy would you do that…\nDoes that mean Kai Yi and I were kept in the dark\lby a misunderstanding from start to finish?\pI spent so long writing that letter in my room back then…$"
 
 LavaridgeTown_Xiaoxuan_MSG_1:
 	@ .string "这好像是我给凯伊送信的时候……\n那天他家里没有人，\l我就把信塞在了他家的门缝里了。$"
-	.string "This looks like the day I delivered my letter to Kaiyi...\nNobody was home that day,\lso I slipped the letter through the crack of his door.$"
+	.string "This looks like the day I delivered my letter to Kai Yi…\nNobody was home that day,\lso I slipped the letter through the crack of his door.$"
 
 LavaridgeTown_Xiaoxuan_MSG_2:
 	@ .string "晓暄怎么也在……她在干什么？$"
-	.string "Why is Xiaoxuan here too... What is she doing?$"
+	.string "Why is Xiao Xuan here too… What is she doing?$"
 
 LavaridgeTown_Kaiyi_Script::
 	applymovement LOCALID_PLAYER, LavaridgeTown_Kaiyi_Script_Move_1
@@ -218,7 +218,7 @@ LavaridgeTown_Kaiyi_Script_Move_2:
 
 LavaridgeTown_Kaiyi_Script_MSG_1:
 	@ .string "刚刚那个是凯伊？$"
-	.string "Was that Kaiyi just now?$"
+	.string "Was that Kai Yi just now?$"
 
 LavaridgeTown_LXHouse_T::
 	call_if_set 0x3F, LavaridgeTown_LXHouse_T_2
@@ -239,7 +239,7 @@ LavaridgeTown_LXHouse_T::
 
 LavaridgeTown_Text_1:
 	@ .string "门被锁了，进不去……$"
-	.string "The door is locked; I can't go inside...$"
+	.string "The door is locked; I can't go inside…$"
 
 LavaridgeTown_Movement_1:
 	walk_down
@@ -300,19 +300,19 @@ LavaridgeTown_LXHouse_T_3::
 
 LavaridgeTown_Text_3:
 	@ .string "还记得启明星公主的约定吗？\n这可能是我临走前\l最后能做的事情了……$"
-	.string "Do you still remember the Morning Star Princess promise?\nThis might be the last thing\lI can do before I leave...$"
+	.string "Do you still remember the Morning Star Princess promise?\nThis might be the last thing\lI can do before I leave…$"
 
 LavaridgeTown_Text_4:
 	@ .string "你是谁……那个约定……\n我想不起来了……\l头好痛……$"
-	.string "Who are you... That promise...\nI can't remember...\lMy head hurts so much...$"
+	.string "Who are you… That promise…\nI can't remember…\lMy head hurts so much…$"
 
 LavaridgeTown_Text_5:
 	@ .string "你是谁……我想不起来了……$"
-	.string "Who are you... I can't remember...$"
+	.string "Who are you…? I can't remember…$"
 
 LavaridgeTown_Text_6:
 	@ .string "先进去看看吧……$"
-	.string "Let's go inside and take a look first...$"
+	.string "Let's go inside and take a look first…$"
 
 LavaridgeTown_HealPlayerParty_Scripts::
 	shownpc 0, 208, 127

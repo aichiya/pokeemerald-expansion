@@ -58,11 +58,11 @@ OldaleTown_Move_1:
 
 OldaleTown_MSG_6:
 	@ .string "她说的藏起来的\n地方不会就是……\l最开始我回过神来的地方吧……$"
-	.string "Could the hiding place she's talking about\nactually be...\lthe place where I first came to my senses...$"
+	.string "Could the hiding place she's talking about\nactually be…\lthe place where I first came to my senses…$"
 
 OldaleTown_MSG_5:
 	@ .string "得想个办法……\n把尸体藏起来……\l最好是一个没人能察觉到的……$"
-	.string "I have to find a way...\nto hide the body...\lSomewhere nobody will ever notice...$"
+	.string "I have to find a way…\nto hide the body…\lSomewhere nobody will ever notice…$"
 
 OldaleTown_OnEnter:
 	call_if_set 0x30, OldaleTown_True_Tile
@@ -138,7 +138,7 @@ OldaleTown_Movement_NPC1:
 
 OldaleTown_MSG_2:
 	@ .string "A:你有没有感觉到\n附近好像有什么人在盯着……\pB:你在说什么东西，\n别吓我啊！$"
-	.string "A: Do you get the feeling\nsomeone nearby is staring at us...\pB: What are you talking about?\nDon't scare me like that!$"
+	.string "A: Do you get the feeling\nsomeone nearby is staring at us…\pB: What are you talking about?\nDon't scare me like that!$"
 
 OldaleTown_Movement_NPC2:
 	emote_exclamation_mark
@@ -155,12 +155,12 @@ OldaleTown_Movement_NPC3:
 
 OldaleTown_MSG_3:
 	@ .string "人呢？\n跟之前那个人一样消失了……$"
-	.string "Where did they go?\nThey disappeared just like that person before...$"
+	.string "Where did they go?\nThey disappeared just like that person before…$"
 
 OldaleTown_MSG_4:
 	@ .string "有什么东西在靠近……$"
-	.string "Something is approaching...$"
+	.string "Something is approaching…$"
 
 OldaleTown_MSG_7:
 	@ .string "血影鬼斯加入了队伍。$"
-	.string "Bloodshadow Gastly joined the party.$"
+	.string "Shadowgast joined the party.$"

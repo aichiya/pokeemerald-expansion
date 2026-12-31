@@ -1295,7 +1295,7 @@ static void HighlightSelectedMainMenuItem(enum PartyMenuType menuType, u8 select
 #define tMaySpriteId data[11]
 
 // static const u8 sFemalePlayerName[] = _("洛汐");
-static const u8 sFemalePlayerName[] = _("Luoxi");
+static const u8 sFemalePlayerName[] = _("Luo Xi");
 static void Task_NewGameBirchSpeech_Init(u8 taskId)
 {
     SetGpuReg(REG_OFFSET_DISPCNT, 0);

@@ -39,19 +39,19 @@ NewMap1_1::
 
 NewMap1_MSG_1:
 	@ .string "好久不见……凯伊……$"
-	.string "Long time no see... Kaiyi...$"
+	.string "Long time no see… Kai Yi…$"
 
 NewMap1_MSG_5:
 	@ .string "洛汐……是你么……$"
-	.string "Luoxi... is that really you...$"
+	.string "Luo Xi… is that really you…$"
 
 NewMap1_MSG_6:
 	@ .string "就这样吧……大家都累了，\n完成十年前没完成的祭祀吧……$"
-	.string "Let's end this... Everyone is exhausted.\nLet's finish the ritual left undone ten years ago...$"
+	.string "Let's end this… Everyone is exhausted.\nLet's finish the ritual left undone ten years ago…$"
 
 NewMap1_MSG_7:
 	@ .string "洛汐将凯伊推下了\n暗古神坛的深渊……\l随后自己也跳了下去……$"
-	.string "Luoxi pushed Kaiyi into\nthe abyss of the Dark Ancient Altar...\land then jumped in after him...$"
+	.string "Luo Xi pushed Kai Yi into\nthe abyss of the Dark Ancient Altar…\land then jumped in after him…$"
 
 EventScript_AllEventsComplete:
 	playbgm MUS_RG_BERRY_PICK, TRUE
@@ -67,4 +67,4 @@ EventScript_AllEventsComplete:
 
 NewMap1_MSG_8:
 	@ .string "洛汐抱起凯伊，\n纵身一跃，\l跳入了暗古神坛的深渊之中……$"
-	.string "Luoxi held Kaiyi in her arms,\nleaped forward,\land plunged into the abyss of the Dark Ancient Altar...$"
+	.string "Luo Xi held Kai Yi in her arms,\nleaped forward,\land plunged into the abyss of the Dark Ancient Altar…$"

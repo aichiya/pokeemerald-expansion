@@ -42,7 +42,7 @@ Route102_Tig::
 
 Route102_MSG_1:
 	@ .string "眨眼间就走散了，\n刚刚他们是往哪儿……$"
-	.string "We got separated in the blink of an eye.\nWhere did they just go...$"
+	.string "We got separated in the blink of an eye.\nWhere did they just go…$"
 
 Route102_MSG_2:
 	@ .string "什么声音?$"
@@ -82,7 +82,7 @@ Wild_Battle01::
 
 Route102_MSG_4:
 	@ .string "有什么东西在靠近……$"
-	.string "Something is approaching...$"
+	.string "Something is approaching…$"
 
 Route102_Scripts_1::
 	namebox Note_MSG

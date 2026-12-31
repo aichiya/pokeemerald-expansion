@@ -51,11 +51,11 @@ PlayersHouse_2F_Scripts_7::
 
 PlayersHouse_2F_MSG_2:
 	@ .string "……妈妈$"
-	.string "...Mom.$"
+	.string "…Mom.$"
 
 PlayersHouse_2F_MSG_3:
 	@ .string "我看到的是妈妈的回忆……\n那到底是什么意思……$"
-	.string "What I saw was Mom's memory...\nWhat on earth did it mean...$"
+	.string "What I saw was Mom's memory…\nWhat on earth did it mean…$"
 
 PlayersHouse_2F_Scripts_9:
 	checkflag FLAG_UNUSED_0x046
@@ -92,7 +92,7 @@ PlayersHouse_2F_Scripts_12::
 
 PlayersHouse_2F_MSG_4:
 	@ .string "这是我当初写的信……\n凯伊……\p其实，如果那天我们\n按照信上所说的见面的话，\l我会跟你说，我们一起私奔吧……\l如此一来，也不会再有\l后面那么悲伤的事情了……$"
-	.string "This is the letter I wrote back then...\nKaiyi...\pIn truth, if we had met that day\njust as I wrote in the letter,\lI would have asked you to run away with me...\lThen none of the tragedies that followed\lwould ever have happened...$"
+	.string "This is the letter I wrote back then…\nKai Yi…\pIn truth, if we had met that day\njust as I wrote in the letter,\lI would have asked you to run away with me…\lThen none of the tragedies that followed\lwould ever have happened…$"
 
 LittlerootTown_BrendansHouse_2F_OnTransition:
 	call_if_lt VAR_LITTLEROOT_RIVAL_STATE, 2, LittlerootTown_BrendansHouse_2F_EventScript_CheckSetReadyToMeetBrendan
@@ -404,7 +404,7 @@ PlayersHouse_2F_Scripts_1::
 
 PlayersHouse_2F_Note:
 	@ .string "洛汐:你明明\n连我的求救都忽视了……$"
-	.string "Luoxi: You even ignored\nmy cry for help...$"
+	.string "Luo Xi: You even ignored\nmy cry for help…$"
 
 PlayersHouse_2F_Scripts_2:
 	namebox Note_MSG_BIJI
@@ -431,4 +431,4 @@ PlayersHouse_2F_Scripts_3::
 
 PlayersHouse_2F_MSG_1:
 	@ .string "这是我的房间……$"
-	.string "This is my room...$"
+	.string "This is my room…$"

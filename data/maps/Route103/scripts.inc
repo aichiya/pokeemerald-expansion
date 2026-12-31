@@ -34,7 +34,7 @@ Route103_2::
 
 Route103_MSG_2:
 	@ .string "凯伊……$"
-	.string "Kaiyi...$"
+	.string "Kai Yi…$"
 
 Route103_Move_1:
 	walk_right
@@ -78,7 +78,7 @@ Route103_3::
 
 Route103_MSG_3::
 	@ .string "这里究竟是……$"
-	.string "Where on earth is this...$"
+	.string "Where on earth is this…$"
 
 Route103_Move_2:
 	emote_exclamation_mark
@@ -91,7 +91,7 @@ Route103_Move_2:
 
 Route103_MSG_4:
 	@ .string "凯伊:启明星……\n……………………\l约定…………$"
-	.string "Kaiyi: Morning Star...\n........\lOur promise......$"
+	.string "Kai Yi: Morning Star…\n… … …\lOur promise…$"
 
 Route103_4::
 	delay 60
@@ -108,11 +108,11 @@ Route103_4::
 
 Route103_MSG_6:
 	@ .string "……………………\n……………………$"
-	.string "........\n........$"
+	.string "… … …\n… … …$"
 
 Route103_MSG_7:
 	@ .string "我这是怎么了……$"
-	.string "What happened to me...$"
+	.string "What happened to me…$"
 
 Route103_Kaiyi_AfterBattle:
 	fadescreen FADE_TO_BLACK
@@ -126,7 +126,7 @@ Route103_Kaiyi_AfterBattle:
 
 Route103_MSG_8:
 	@ .string "周围的景象渐渐消失了……$"
-	.string "The scenery around you gradually faded away...$"
+	.string "The scenery around you gradually faded away…$"
 
 Route103_3_2::
 	applymovement LOCALID_PLAYER, Player_Movement_4

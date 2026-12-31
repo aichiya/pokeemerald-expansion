@@ -428,4 +428,4 @@ LittlerootTown_MaysHouse_1F_2::
 
 LittlerootTown_MaysHouse_MSG_2:
 	@ .string "为镇压GHOST做出的牺牲，\n是一种荣耀……$"
-	.string "Sacrificing oneself to suppress GHOST\nis considered an honor...$"
+	.string "Sacrificing oneself to suppress GHOST\nis considered an honor…$"

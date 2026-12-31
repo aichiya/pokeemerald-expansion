@@ -17,7 +17,7 @@ SootopolisCity_FuckThisTrigger:
 
 SootopolisCity_MSG_4:
 	@ .string "这是哪儿？\n我刚刚好像进的是屋子……$"
-	.string "Where am I?\nDidn't I just walk into a house...$"
+	.string "Where am I?\nDidn't I just walk into a house…$"
 
 SootopolisCity_Player_Movement:
 	face_left
@@ -71,8 +71,8 @@ SootopolisCity_MSG:
 
 SootopolisCity_MSG_2:
 	@ .string "凯伊?头好疼……$"
-	.string "Kaiyi? My head hurts so much...$"
+	.string "Kaiyi? My head hurts so much…$"
 
 SootopolisCity_MSG_3:
 	@ .string "刚刚看到的是凯伊的记忆么……\n他是被那个人杀害的么，\l但是为什么谈到我……$"
-	.string "Was that Kaiyi's memory I just saw...\nWas he murdered by that man?\lWait--why were they talking about me...$"
+	.string "Was that Kaiyi's memory I just saw…\nWas he murdered by that man?\lWait--why were they talking about me…$"

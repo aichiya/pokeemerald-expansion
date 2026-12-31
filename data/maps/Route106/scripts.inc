@@ -20,4 +20,4 @@ Route106_Scripts_3::
 
 Route106_MSG_1:
 	@ .string "祭祀失败了，\n我躲在这里应该安全了吧……$"
-	.string "The ritual failed.\nI should be safe hiding in here, right...$"
+	.string "The ritual failed.\nI should be safe hiding in here, right…$"

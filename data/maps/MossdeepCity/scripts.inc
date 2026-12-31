@@ -86,15 +86,15 @@ MossdeepCity_Kaiyi:
 
 MossdeepCity_MSG_1:
 	@ .string "凯伊……这是哪儿？$"
-	.string "Kaiyi... where are we?$"
+	.string "Kai Yi… where are we?$"
 
 MossdeepCity_MSG_2:
 	@ .string "我也不清楚，\n或许是死后的世界吧……\l你看这个,\l触摸它就能看到画面……\l那是关于GHOST的起源……$"
-	.string "I'm not sure either--\nmaybe it's the world after death...\lLook at this.\lIf you touch it, you can see visions...\lThey're about the origin of GHOST...$"
+	.string "I'm not sure either--\nmaybe it's the world after death…\lLook at this.\lIf you touch it, you can see visions…\lThey're about the origin of GHOST…$"
 
 MossdeepCity_MSG_3:
 	@ .string "那个少年……\n看起来好像一个人……\l也是银白色的头发，\l在我与你见面之前，\l但我记不清了，\l他是谁来着……$"
-	.string "That boy...\nhe looks like someone I know...\lSilver-white hair too,\lfrom before I met you,\lbut I can't remember\lwho he was...$"
+	.string "That boy…\nhe looks like someone I know…\lSilver-white hair too,\lfrom before I met you,\lbut I can't remember\lwho he was…$"
 
 MossdeepCity_MSG_4:
 	@ .string "不管怎么说，\n这不重要了。\l你之前在暗古神坛\l说的话我都听到了，\l我们来世一定要在一起啊！$"
@@ -117,7 +117,7 @@ MossdeepCity_1::
 
 MossdeepCity_MSG_6:
 	@ .string "这是哪儿……\n我记得我应该是跟凯伊跳下了……$"
-	.string "Where is this...\nI remember jumping down with Kaiyi...$"
+	.string "Where is this…\nI remember jumping down with Kai Yi…$"
 
 MossdeepCity_2::
 	shownpc 0, 208, 127
@@ -145,7 +145,7 @@ MossdeepCity_3::
 
 MossdeepCity_MSG_7:
 	@ .string "好像不是往这边走的……$"
-	.string "It doesn't feel like I should go this way...$"
+	.string "It doesn't feel like I should go this way…$"
 
 MossdeepCity_Move_2:
 	walk_right

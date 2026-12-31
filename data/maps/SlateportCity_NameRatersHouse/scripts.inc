@@ -14,4 +14,4 @@ SlateportCity_NameRatersHouse_EventScript_1::
 
 SlateportCity_MSG_1:
 	@ .string "还好选中的不是我……$"
-	.string "Thank goodness I wasn't the one chosen...$"
+	.string "Thank goodness I wasn't the one chosen…$"

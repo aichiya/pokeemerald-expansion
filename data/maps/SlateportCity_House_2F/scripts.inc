@@ -30,4 +30,4 @@ SlateportCity_Guanzhu_Event::
 
 SlateportCity_Guanzhu_MSG:
 	@ .string "没找到洛汐人……\n当初就不该告诉晓暄\l十年前的那件事……\l要来不及了……$"
-	.string "I couldn't find Luoxi anywhere...\nI never should have told Xiaoxuan\labout what happened ten years ago...\lIt's going to be too late...$"
+	.string "I couldn't find Luo Xi anywhere…\nI never should have told Xiao Xuan\labout what happened ten years ago…\lIt's going to be too late…$"

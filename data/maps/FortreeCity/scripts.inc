@@ -107,11 +107,11 @@ FortreeCity_Scripts_3::
 
 FortreeCity_MSG_1:
 	@ .string "怎么这么多人？\n发生了什么事情……$"
-	.string "Why are there so many people?\nWhat happened...$"
+	.string "Why are there so many people?\nWhat happened…$"
 
 FortreeCity_MSG_2:
 	@ .string "站在山崖上的是晓暄？$"
-	.string "Is that Xiaoxuan standing on the cliff?$"
+	.string "Is that Xiao Xuan standing on the cliff?$"
 
 FortreeCity_Move_1:
 	walk_right
@@ -125,7 +125,7 @@ FortreeCity_MSG_3:
 
 FortreeCity_MSG_4:
 	@ .string "这个人是之前遇到多次的\n……镇长。\l到底是发生了什么……$"
-	.string "That's the person I ran into several times before...\nThe Mayor.\lWhat on earth happened...$"
+	.string "That's the person I ran into several times before…\nThe Mayor.\lWhat on earth happened…$"
 
 FortreeCity_Move_2:
 	walk_left
@@ -142,7 +142,7 @@ FortreeCity_Move_4:
 
 FortreeCity_MSG_5:
 	@ .string "错的不是你，也不是洛汐，\n而是我……$"
-	.string "The one at fault isn't you, nor Luoxi--\nit's me...$"
+	.string "The one at fault isn't you, nor Luo Xi.\nIt's me actually…$"
 
 FortreeCity_Move_3:
 	walk_up
@@ -234,7 +234,7 @@ FortreeCity_Scripts_6::
 
 FortreeCity_MSG_6:
 	@ .string "不要怪我……\n我没有错……\l我没有错……$"
-	.string "Don't blame me...\nI did nothing wrong...\lI did nothing wrong...$"
+	.string "Don't blame me…\nI did nothing wrong…\lI did nothing wrong…$"
 
 FortreeCity_Scripts_7::
 	checkflag FLAG_UNUSED_0x265
@@ -252,7 +252,7 @@ FortreeCity_Scripts_7::
 
 FortreeCity_MSG_7:
 	@ .string "现在还不是去这里的时候……$"
-	.string "It isn't time to go here yet...$"
+	.string "It isn't time to go here yet…$"
 
 FortreeCity_Scripts_8:
 	setvar VAR_ROUTE131_STATE, 1
@@ -356,19 +356,20 @@ FortreeCity_Scripts_13:
 
 FortreeCity_MSG_8:
 	@ .string "我早该想到那个就是GHOST，\n看来最近旅人失踪事件\l肯定也跟他有关了。$"
+	@ .string "I should have realized that was GHOST.\nIt looks like the recent disappearances of travelers\lmust be connected to it too.$"
 	.string "I should have realized that was GHOST.\nIt looks like the recent disappearances of travelers\lmust be connected to it too.$"
 
 FortreeCity_MSG_9:
 	@ .string "刚才那个人影……\n是凯伊……$"
-	.string "That silhouette just now...\nwas Kaiyi...$"
+	.string "That silhouette just now…\nwas Kai Yi…$"
 
 FortreeCity_MSG_10:
 	@ .string "凯伊？\n这不是另一个\l祭品的名字么？$"
-	.string "Kaiyi?\nIsn't that the name of\lthe other sacrifice?$"
+	.string "Kai Yi?\nIsn't that the name of\lthe other sacrifice?$"
 
 FortreeCity_MSG_11:
 	@ .string "冥帝，\n封印ghost的仪式是什么？\l只需要一男一女即可完成么？$"
-	.string "Mingdi,\nwhat is the ritual to seal GHOST?\lDoes it only require one man and one woman to complete?$"
+	.string "M.D.,\nwhat is the ritual to seal GHOST?\lDoes it only require one man and one woman to complete?$"
 
 FortreeCity_MSG_12:
 	@ .string "按照从未失败过的传说来说，\n在祭坛由女方结束男方的生命，\l然后抱着他的遗体\l跃入深渊。$"
@@ -376,27 +377,27 @@ FortreeCity_MSG_12:
 
 FortreeCity_MSG_13:
 	@ .string "那么……这个仪式，\n由亡魂来完成也可以吗？$"
-	.string "Then... can this ritual\nbe completed by spirits of the dead too?$"
+	.string "Then… can this ritual\nbe completed by spirits of the dead too?$"
 
 FortreeCity_MSG_14:
 	@ .string "呃，这倒是闻所未闻，\n难道你想和凯伊……$"
-	.string "Uh, I've never heard of anything like that.\nWait--are you planning to do it with Kaiyi...?$"
+	.string "Uh, I've never heard of anything like that.\nWait--are you planning to do it with Kai Yi…?$"
 
 FortreeCity_MSG_15:
 	@ .string "嗯……\n虽然原本名单上不是我，\l但现在就让我和他去完成\l十年前没完成的事情吧……$"
-	.string "Yes...\nEven though my name wasn't originally on the list,\llet me and him finish\lwhat was left undone ten years ago...$"
+	.string "Yes…\nEven though my name wasn't originally on the list,\llet me and him finish\lwhat was left undone ten years ago…$"
 
 FortreeCity_MSG_16:
 	@ .string "也行，死马当活马医了，\n眼下也没别的办法，\l但是那个凯伊看起来有点奇怪，\l我看到的那团烟雾\l好像是GHOST的化身。$"
-	.string "Alright, it's worth a desperate shot--\nwe have no other choice right now.\lStill, that Kaiyi seemed strange.\lThat mass of dark mist I saw\llooked like an incarnation of GHOST.$"
+	.string "Alright, it's worth a desperate shot--\nwe have no other choice right now.\lStill, that Kai Yi seemed strange.\lThat mass of dark mist I saw\llooked like an incarnation of GHOST.$"
 
 FortreeCity_MSG_17:
 	@ .string "我知道的，\n我想我或许知道为什么\l他会变成那样。\l我有办法……\l冥帝，\l这里对你来说才是最危险的，\l离开这里吧，\l后面的事就交给我。$"
-	.string "I know.\nI think I might understand why\lhe ended up like that.\lI have a way...\lMingdi,\lthis place is most dangerous for you.\lPlease leave here,\land leave the rest to me.$"
+	.string "I know.\nI think I might understand why\lhe ended up like that.\lI have a way…\lM.D.,\lthis place is most dangerous for you.\lPlease leave here,\land leave the rest to me.$"
 
 FortreeCity_MSG_18:
 	@ .string "好，那暗古神坛的\n事情就拜托你了，\l为了不再有新的悲剧与灾难……$"
-	.string "Okay, then I'll leave the Dark Ancient Altar\nin your hands,\lso that no more tragedies or disasters happen again...$"
+	.string "Okay, then I'll leave the Dark Ancient Altar\nin your hands,\lso that no more tragedies or disasters happen again…$"
 
 FortreeCity_MSG_19:
 	@ .string "我会在这里停留一段时间，\n祝你好运。$"

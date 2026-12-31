@@ -41,15 +41,15 @@ LittlerootTown_ProfessorBirchsLab_Scripts_4:
 
 gText_BrawlyDefeat:
 	@ .string "……$"
-	.string "...$"
+	.string "… … …$"
 
 ChenXi_PokemonCenter_MSG_1:
 	@ .string "血祭银狼加入了队伍。$"
-	.string "Bloodsacrificial Silver Wolf joined the party.$"
+	.string "Sacriwolfe joined the party.$"
 
 LittlerootTown_ProfessorBirchsLab_MSG_1:
 	@ .string "凭什么被选中的是我，\n该死的是洛汐……\l我没有做错……\l没有做错……\p我把名字偷偷改成洛汐了，\n这下子我不仅报仇了，\l说不定凯伊也会重新考虑我……\l哈哈哈哈……$"
-	.string "Why should I be the one chosen?!\nThe one who deserves to die is Luoxi...\lI did nothing wrong...\lNothing wrong...\pI secretly changed the name to Luoxi!\nNow not only did I get my revenge,\lmaybe Kaiyi will even reconsider me...\lHahaha...$"
+	.string "Why should I be the one chosen?!\nThe one who deserves to die is Luo Xi…\lI did nothing wrong…\lNothing wrong…\pI secretly changed the name to Luo Xi!\nNow not only did I get my revenge,\lmaybe Kai Yi will even reconsider me…\lHahaha…$"
 
 	@ State descriptions for VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
 	@ 1: Beat Elite Four, Dex upgrade ready
@@ -1055,4 +1055,4 @@ XiaoXuan_01::
 
 LittlerootTown_XiaoXuan_1:
 	@ .string "灵魂记录:\n不要怪我……\l不要怪我……\l不要怪我……\l不要怪我……$"
-	.string "Soul Record:\nDon't blame me...\lDon't blame me...\lDon't blame me...\lDon't blame me...$"
+	.string "Soul Record:\nDon't blame me…\lDon't blame me…\lDon't blame me…\lDon't blame me…$"

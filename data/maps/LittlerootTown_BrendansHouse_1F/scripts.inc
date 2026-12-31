@@ -54,19 +54,19 @@ Mom_AfterBattle:
 
 PlayersHouse_1F_MSG_6:
 	@ .string "改好了……名单改好了！\n洛汐，你看到了吗？\l妈妈不用死了……\l妈妈可以活下去了！$"
-	.string "It's changed... The list is changed!\nLuoxi, do you see?\lMom doesn't have to die...\lMom gets to live!$"
+	.string "It's changed… The list is changed!\nLuo Xi, do you see?\lMom doesn't have to die…\lMom gets to live!$"
 
 PlayersHouse_1F_MSG_7:
 	@ .string "你那是什么眼神？\n别用那种眼神看着我！\l不许那样看我！\p……………………\n是名单搞错了，\l一开始就错了,本来就不该是我,\l我只是……只是把它纠正过来而已。\p………………\n洛汐……妈妈做这一切，\l都是为了能留在你身边啊……\l你明白的，对不对？\p都是为了你！\n都是因为你我才不得不这么做！\l是你的错！不是我的错！$"
-	.string "What is that look in your eyes?\nDon't look at me like that!\lDon't you dare look at me like that!\p........\nThe list was wrong--\lit was wrong from the start! It was never supposed to be me!\lI only... I only fixed the mistake!\p......\nLuoxi... Mom did all of this\lso I could stay by your side...\lYou understand, don't you?\pIt was all for you!\nIt's because of you I had no choice!\lIt's your fault! Not mine!$"
+	.string "What is that look in your eyes?\nDon't look at me like that!\lDon't you dare look at me like that!\p… … …\nThe list was wrong--\lit was wrong from the start! It was never supposed to be me!\lI only… I only fixed the mistake!\p… … …\nLuo Xi… Mom did all of this\lso I could stay by your side…\lYou understand, don't you?\pIt was all for you!\nIt's because of you I had no choice!\lIt's your fault! Not mine!$"
 
 PlayersHouse_1F_MSG_8:
 	@ .string "都是我不想回忆起来的事情……$"
-	.string "These are all memories I never wanted to recall...$"
+	.string "These are all memories I never wanted to recall…$"
 
 PlayersHouse_1F_MSG_9:
 	@ .string "血瞳海星加入了队伍。$"
-	.string "Bloodeye Starmie joined the party.$"
+	.string "Hemoeyestar joined the party.$"
 
 LittlerootTown_BrendansHouse_1F_OnLoad:
 	call_if_lt VAR_LITTLEROOT_INTRO_STATE, 6, LittlerootTown_BrendansHouse_1F_EventScript_SetMovingBoxes
@@ -572,15 +572,15 @@ PlayersHouse_1F_Move_1:
 
 PlayersHouse_1F_MSG_2:
 	@ .string "我想起来了……\n我是迷失的灵魂……\l是早已死去的亡魂……\l那天，我一直在等……\l等你来救我……凯伊……$"
-	.string "I remember now...\nI'm a lost soul...\la spirit who died long ago...\lThat day, I waited and waited...\lwaiting for you to come save me... Kaiyi...$"
+	.string "I remember now…\nI'm a lost soul…\la spirit who died long ago…\lThat day, I waited and waited…\lwaiting for you to come save me… Kai Yi…$"
 
 PlayersHouse_1F_MSG_3:
 	@ .string "你明明连我的求救都忽视了……\n你以为后来所做的事情\l可以获得我的原谅吗？$"
-	.string "You ignored my cry for help back then...\nDo you really think what you did afterward\lcould earn my forgiveness?$"
+	.string "You ignored my cry for help back then…\nDo you really think what you did afterward\lcould earn my forgiveness?$"
 
 PlayersHouse_1F_MSG_4:
 	@ .string "是你答应过我，\n会从黑暗中将我拯救出来的……\l以前我担心被你知道，\l所以我会将身上的伤隐藏的很好……\l但是渐渐的我受不了了……\l当我知道我被选为祭品的时候，\l我知道我要解脱了，\l甚至我的死可以帮助更多人，\l我很高兴。\l但，我没能去到暗古神坛现场，\l因为……$"
-	.string "You were the one who promised me\nyou would save me from the darkness...\lBefore, I was afraid you'd find out,\lso I hid my bruises carefully...\lBut little by little, I couldn't bear it anymore...\lWhen I learned I was chosen as the sacrifice,\lI knew I would finally be free--\land even glad my death could help so many others.\lYet I never made it to the Dark Ancient Altar,\lbecause...$"
+	.string "You were the one who promised me\nyou would save me from the darkness…\lBefore, I was afraid you'd find out,\lso I hid my bruises carefully…\lBut little by little, I couldn't bear it anymore…\lWhen I learned I was chosen as the sacrifice,\lI knew I would finally be free--\land even glad my death could help so many others.\lYet I never made it to the Dark Ancient Altar,\lbecause…$"
 
 PlayersHouse_1F_Move_2:
 	walk_right
@@ -600,4 +600,4 @@ PlayersHouse_1F_Move_4:
 
 PlayersHouse_1F_MSG_5:
 	@ .string "???:洛汐……$"
-	.string "???: Luoxi...$"
+	.string "???: Luo Xi…$"

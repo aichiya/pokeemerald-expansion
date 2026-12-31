@@ -34,8 +34,8 @@ FortreeCity_DecorationShop_Scripts_3::
 
 FortreeCity_DecorationShop_MSG_1:
 	@ .string "可恶，是我被选上了，\n我该怎么办，洛汐……$"
-	.string "Damn it, I'm the one who was chosen.\nWhat should I do, Luoxi...$"
+	.string "Damn it, I'm the one who was chosen.\nWhat should I do, Luo Xi…$"
 
 FortreeCity_DecorationShop_MSG_2:
 	@ .string "在他消失的地方有一把钥匙\n或许能开某个门的锁……$"
-	.string "Where he vanished, there's a key.\nMaybe it can unlock a certain door...$"
+	.string "Where he vanished, there's a key.\nMaybe it can unlock a certain door…$"

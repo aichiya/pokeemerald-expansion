@@ -25,7 +25,7 @@ LavaridgeTown_House_EventScript_SIGN::
 
 LavaridgeTown_House_MSG:
 	@ .string "凯伊的笔记:\n我不能原谅琰星\l对洛汐的所作所为……$"
-	.string "Kaiyi's Note:\nI can't forgive Yanxing\lfor what he did to Luoxi...$"
+	.string "Kai Yi's Note:\nI can't forgive Yan Xing\lfor what he did to Luo Xi…$"
 
 LavaridgeTown_House_EventScript_2::
 	shownpcpic2 4, 208, 127, 0
@@ -37,4 +37,4 @@ LavaridgeTown_House_EventScript_2::
 
 LavaridgeTown_House_MSG_2:
 	@ .string "为什么我的孙子会被选中……$"
-	.string "Why was my grandson chosen...$"
+	.string "Why was my grandson chosen…$"

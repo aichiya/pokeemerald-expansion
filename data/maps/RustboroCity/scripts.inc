@@ -32,7 +32,7 @@ RustboroCity_MissonGuest_Movement:
 
 RustboroCity_MissonGuest_TEXT_1:
 	@ .string "有一股力量阻止我继续往前走……$"
-	.string "Some kind of force is stopping me from going any further...$"
+	.string "Some kind of force is stopping me from going any further…$"
 
 BADGE05_TEXT:
 	@ .string "捡到了一枚徽章。$"
@@ -84,15 +84,15 @@ RustboroCity_EventScript_ShiTi::
 
 RustboroCity_MissonGuest_TEXT_ShiTi:
 	@ .string "这是人的骨头么……$"
-	.string "Are these human bones...$"
+	.string "Are these human bones…$"
 
 RustboroCity_MissonGuest_TEXT_ShiTi_2:
 	@ .string "诶？从我眼前消失了……\n刚刚听到的是谁的声音？$"
-	.string "Huh? They disappeared right before my eyes...\nWhose voice did I just hear?$"
+	.string "Huh? They disappeared right before my eyes…\nWhose voice did I just hear?$"
 
 RustboroCity_MissonGuest_TEXT_ShiTi_3:
 	@ .string "???:杀人灭口么……\n没想到你会这样……$"
-	.string "???: Silencing a witness by killing them...\nI never thought you'd go that far...$"
+	.string "???: Silencing a witness by killing them…\nI never thought you'd go that far…$"
 
 RustboroCity_EventScript_ShiTi_Movement:
 	emote_exclamation_mark
@@ -109,4 +109,4 @@ RustboroCity_NPC_1::
 
 RustboroCity_NPCMSG_1:
 	@ .string "宝宝乖，看，\n雨停了就有彩虹了……\l我们回家好不好？$"
-	.string "There, there, sweetie, look--\nonce the rain stops there'll be a rainbow...\lLet's go home, okay?$"
+	.string "There, there, sweetie, look--\nonce the rain stops there'll be a rainbow…\lLet's go home, okay?$"

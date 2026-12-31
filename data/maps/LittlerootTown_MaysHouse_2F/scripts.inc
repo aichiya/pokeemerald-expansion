@@ -407,4 +407,4 @@ LittlerootTown_MaysHouse_2F_Scripts_1::
 
 LittlerootTown_MaysHouse_2F_MSG_1:
 	@ .string "为什么一定要一男一女呢……\n不管怎么样，\l千万别选中我……$"
-	.string "Why does it have to be a boy and a girl...\nNo matter what,\lplease don't choose me...$"
+	.string "Why does it have to be a boy and a girl…\nNo matter what,\lplease don't choose me…$"

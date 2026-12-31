@@ -53,15 +53,15 @@ Player_Movement:
 
 blackscreentext:
 	@ .string "“有些约定，\n比死亡更沉重，\l比记忆更锋利，\l比遗忘更疼痛\p当启明星坠落时，\n我们终将明白，\l最深的黑暗，\l往往来自最明亮的地方。$"
-	.string "“Some promises\nare heavier than death,\lsharper than memory,\land more painful than forgetting.\pWhen the Morning Star falls,\nwe will finally understand\lthat the deepest darkness\loften comes from the brightest place.”$"
+	.string "“Some promises\nare heavier than death,\lsharper than memory,\land more painful than forgetting.\pWhen the Morning Star falls,\nwe will finally understand\lthat the deepest darkness\loften comes from\lthe brightest place.”$"
 
 NewGame_Text_FADE_TO_BLACK:
 	@ .string "好黑……$"
-	.string "It's so dark...$"
+	.string "It's so dark…$"
 
 NewGame_Text_SeaFullOfLife:
 	@ .string "这是哪儿？\n我的名字……\p什么都想不起来……$"
-	.string "Where am I?\nMy name...\pI can't remember anything...$"
+	.string "Where am I?\nMy name…\pI can't remember anything…$"
 
 Event_NewGame::
 	fadescreen FADE_TO_WHITE
@@ -73,4 +73,5 @@ Event_NewGame::
 	delay 60
 	playse SE_M_DIVE
 	warpsilent MAP_ROUTE108, 14, 9
+	waitstate
 	end

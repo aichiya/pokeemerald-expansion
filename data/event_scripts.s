@@ -1771,27 +1771,27 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 @ Higanbana custom namebox speaker labels
 Route108_LuoXi::
 	@ .string "洛汐$"
-	.string "Luoxi$"
+	.string "Luo Xi$"
 
 Kaiyi_MSG::
 	@ .string "凯伊$"
-	.string "Kaiyi$"
+	.string "Kai Yi$"
 
 Yanxing_MSG::
 	@ .string "琰星$"
-	.string "Yanxing$"
+	.string "Yan Xing$"
 
 xiaoxuan_MSG::
 	@ .string "晓暄$"
-	.string "Xiaoxuan$"
+	.string "Xiao Xuan$"
 
 LuoMan_MSG::
 	@ .string "洛曼$"
-	.string "Luoman$"
+	.string "Luo Man$"
 
 MD_MSG::
 	@ .string "冥帝$"
-	.string "Mingdi$"
+	.string "M.D.$"
 
 Note_MSG_ZL::
 	@ .string "长老$"

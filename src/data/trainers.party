@@ -16821,7 +16821,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EVERETT ===
-Name: Yanxing /* Name: 琰星 */
+Name: Yan Xing /* Name: 琰星 */
 Class: Pkmn Trainer 1
 Pic: Elite Four Sidney
 Gender: Male
@@ -16887,7 +16887,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MOM ===
-Name: Luoman /* Name: 洛曼 */
+Name: Luo Man /* Name: 洛曼 */
 Class: Pkmn Trainer 1
 Pic: Elite Four Glacia
 Gender: Male
@@ -16905,7 +16905,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Recover
 
 === TRAINER_KAIYI ===
-Name: Kaiyi /* Name: 凯伊 */
+Name: Kai Yi /* Name: 凯伊 */
 Class: Leader
 Pic: Champion Wallace
 Gender: Male
@@ -16973,7 +16973,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Seismic Toss
 
 === TRAINER_YINLANG ===
-Name: Xiaoxuan /* Name: 晓暄 */
+Name: Xiao Xuan /* Name: 晓暄 */
 Class: Pkmn Trainer 1
 Pic: Elite Four Phoebe
 Gender: Female

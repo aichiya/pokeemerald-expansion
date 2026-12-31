@@ -20,7 +20,7 @@ New_Route_001_001:
 
 Route104_001_text:
 	@ .string "这……是哪儿?$"
-	.string "Where... is this?$"
+	.string "Where… is this?$"
 
 Route104_OnFrame:
 	map_script_2 VAR_ROUTE104_001, 0, New_Route_001_001
@@ -47,7 +47,7 @@ Route104_002_trigger::
 
 Route104_002_text:
 	@ .string "大海的外面有什么呢?\n我想出去看看，但我父亲说我太小了……$"
-	.string "What lies beyond the sea?\nI want to go see, but my father says I'm too young...$"
+	.string "What lies beyond the sea?\nI want to go see, but my father says I'm too young…$"
 
 Route104_002_movement:
 	walk_down

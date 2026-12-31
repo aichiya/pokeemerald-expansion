@@ -47,19 +47,19 @@ EventScript_Note_TrainerCard::
 
 Route108_Text_FADE_TO_BLACK:
 	@ .string "这是哪儿，一转眼就……\n嘶！头好痛，\l……喉咙里……有一股血腥味……$"
-	.string "Where am I? In the blink of an eye...\nNgh! My head hurts so much...\l...There's the taste of blood... in my throat...$"
+	.string "Where am I? In a flash…\nNgh! My head hurts so much…\l…There's the taste of\lblood… in my throat…$"
 
 Text_TrainerBag:
 	@ .string "这是什么？\n上面有暗红色的痕迹……$"
-	.string "What is this?\nThere are dark red stains on it...$"
+	.string "What is this?\nThere are dark red\lstains on it…$"
 
 Text_TrainerCard:
 	@ .string "(找到了一张带有名字的卡片)$"
-	.string "(Found a card with a name written on it.)$"
+	.string "(Found a card.)$"
 
 Text_TrainerResult:
 	@ .string "上面有我的照片，写着洛汐的名\n字……$"
-	.string "It has my photo on it, with the name\nLuoxi written underneath...$"
+	.string "It has my photo on it,\nwith the name\lLuo Xi written in the back…$"
 
 Trigger_Bag_1::
 	applymovement LOCALID_PLAYER, Player_Movement_2
@@ -193,7 +193,7 @@ Player_Movement_5:
 
 Route108_MSG_1:
 	@ .string "应该是这里了……\n难道在河里？\l我下去看看……$"
-	.string "This should be the spot...\nCould it be in the river?\lLet me go down and take a look...$"
+	.string "This should be the spot…\nCould it be in the river?\lLet me go down and take a look…$"
 
 Player_Movement_6:
 	jump_down
@@ -206,8 +206,8 @@ Player_Movement_7:
 
 Route108_MSG_2:
 	@ .string "…………………………\n这就是我人生最终的模样吗……$"
-	.string "..........\nSo this is how my life ended...$"
+	.string "… … …\nSo this is how my life ended…$"
 
 Route108_MSG_3:
 	@ .string "声音:去暗古神坛……去那里可以……$"
-	.string "Voice: Go to the Dark Ancient Altar... Going there, you can...$"
+	.string "Voice: Go to the Dark Ancient Altar… Going there, you can…$"

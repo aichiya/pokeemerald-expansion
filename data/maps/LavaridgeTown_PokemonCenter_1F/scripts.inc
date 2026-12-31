@@ -27,12 +27,12 @@ Chansey_AfterBattle:
 
 Chansey_gText_BrawlyDefeat:
 	@ .string "……$"
-	.string "...$"
+	.string "… … …$"
 
 Chansey_gText_BrawlyDefeat_2:
 	@ .string "吉利蛋无法治愈\n暗古神坛带来的瘴气……$"
-	.string "Chansey cannot cure\nthe miasma brought by the Dark Ancient Altar...$"
+	.string "Chansey cannot cure\nthe miasma brought by the Dark Ancient Altar…$"
 
 Chansey_PokemonCenter_MSG_1:
 	@ .string "猩红厄运蛋加入了队伍。$"
-	.string "Crimson Doom Egg joined the party.$"
+	.string "Calamisey joined the party.$"

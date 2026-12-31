@@ -40,7 +40,7 @@ LittlerootTown_Guanzhu_Event::
 
 LittlerootTown_Guanzhu_Text:
 	@ .string "晓暄的精神状态不太对劲，\n嘴里念叨着告诉我\l她把祭品的名字换掉了，\l如果我没猜错的话，\l她为了报仇居然做出了\l和当年一摸一样的事情，\l趁仪式还没开始，\l我要先回一趟春雨镇……$"
-	.string "Xiaoxuan didn't seem right in the head.\nShe kept muttering to me that\lshe swapped the names of the sacrifices.\lIf I'm not mistaken,\lfor revenge she actually did\lthe exact same thing that happened back then.\lBefore the ritual starts,\lI have to head back to Spring Rain Town first...$"
+	.string "Xiao Xuan didn't seem right in the head.\nShe kept muttering to me that\lshe swapped the names of the sacrifices.\lIf I'm not mistaken,\lfor revenge she actually did\lthe exact same thing that happened back then.\lBefore the ritual starts,\lI have to head back to Spring Rain Town first…$"
 
 LittlerootTown_NPC_1::
 	shownpcpic2 4, 208, 127, 0
@@ -53,7 +53,7 @@ LittlerootTown_NPC_1::
 
 LittlerootTown_NPCMSG_1:
 	@ .string "晓暄她，以前总是带着笑。\n可那天从春雨镇回来，\l脸白得像纸一样……$"
-	.string "Xiaoxuan used to always have a smile on her face.\nBut the day she came back from Spring Rain Town,\lher face was as pale as paper...$"
+	.string "Xiao Xuan used to always have a smile on her face.\nBut the day she came back from Spring Rain Town,\lher face was as pale as paper…$"
 
 Rest_MSG:
 	@ .string "有点累了，休息一下吧。$"

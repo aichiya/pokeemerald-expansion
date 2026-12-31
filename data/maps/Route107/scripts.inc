@@ -16,7 +16,7 @@ Route107_EventScript_1::
 
 Route107_MSG_1:
 	@ .string "我会为你报仇的……$"
-	.string "I will avenge you...$"
+	.string "I will avenge you…$"
 
 Route107_EventScript_2::
 	namebox Note_MSG
@@ -30,7 +30,7 @@ Route107_EventScript_2::
 
 Route107_MSG_2:
 	@ .string "那孩子还那么年轻……$"
-	.string "That child was still so young...$"
+	.string "That child was still so young…$"
 
 Route107_EventScript_3::
 	namebox Note_MSG

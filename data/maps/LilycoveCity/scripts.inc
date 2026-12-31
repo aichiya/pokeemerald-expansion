@@ -40,7 +40,7 @@ LilycoveCity_Scripts_5::
 
 OldaleTown_MSG_8:
 	@ .string "晓暄和凯伊？$"
-	.string "Xiaoxuan and Kaiyi?$"
+	.string "Xiao Xuan and Kai Yi?$"
 
 LilycoveCity_Scripts_1::
 	lockall
@@ -90,7 +90,7 @@ LilycoveCity_Scripts_1::
 
 LilycoveCity_MSG_8:
 	@ .string "他说的秘密基地是哪儿……\n好像是暗古神坛附近？\l头好痛……$"
-	.string "Where is the secret base he mentioned...\nSomewhere near the Dark Ancient Altar?\lMy head hurts so much...$"
+	.string "Where is the secret base he mentioned…\nSomewhere near the Dark Ancient Altar?\lMy head hurts so much…$"
 
 LilycoveCity_MSG_1:
 	@ .string "我的皮卡丘学会十万伏特了！$"
@@ -155,7 +155,7 @@ LilycoveCity_Move_1:
 
 LilycoveCity_MSG_4:
 	@ .string "我知道你想的什么，\n看她那诱人的身材\l是不是非常心动呢，\l只要你想的话，\l也可以爽一爽哦，\l跟我混以后机会多的是啊。\l而且不仅仅是她，\l还有更多的……$"
-	.string "I know what you're thinking.\nLooking at that tempting body of hers,\lgets your heart racing, doesn't it?\lIf you want,\lyou can have your fun too.\lStick with me and there'll be plenty more chances.\lAnd not just her--\lplenty of others too...$"
+	.string "I know what you're thinking.\nLooking at that tempting body of hers,\lgets your heart racing, doesn't it?\lIf you want,\lyou can have your fun too.\lStick with me and there'll be plenty more chances.\lAnd not just her--\lplenty of others too…$"
 
 LilycoveCity_MSG_5:
 	@ .string "你什么意思？$"
@@ -163,11 +163,11 @@ LilycoveCity_MSG_5:
 
 LilycoveCity_MSG_6:
 	@ .string "唔…\n这也是曾经发生过的事情么……$"
-	.string "Ugh...\nIs this something that happened in the past too...$"
+	.string "Ugh…\nIs this something that happened in the past too…$"
 
 LilycoveCity_MSG_7:
 	@ .string "是凯伊……还有个人是谁？$"
-	.string "That's Kaiyi... Who's the other person?$"
+	.string "That's Kai Yi… Who's the other person?$"
 
 LilycoveCity_Scripts_3::
 	namebox Route108_LuoXi
@@ -269,7 +269,7 @@ LilycoveCity_Scripts_7::
 
 LilycoveCity_MSG_9:
 	@ .string "凯伊在这里做什么？$"
-	.string "What is Kaiyi doing here?$"
+	.string "What is Kai Yi doing here?$"
 
 LilycoveCity_Move_2:
 	walk_right
@@ -290,7 +290,7 @@ LilycoveCity_Move_4:
 
 LilycoveCity_MSG_10:
 	@ .string "原来这些事情，\n你早就知道么……\l为了我打抱不平，\l所以才……$"
-	.string "So you already knew about all of this...\nYou stood up for me,\land that's why...$"
+	.string "So you already knew about all of this…\nYou stood up for me,\land that's why…$"
 
 LilycoveCity_Scripts_9::
 	namebox Note_MSG
@@ -304,7 +304,7 @@ LilycoveCity_Scripts_9::
 
 LilycoveCity_MSG_12:
 	@ .string "十年了……又快到了。\n昨晚我又听见神坛深处传来哭声，\l是GHOST醒来了……\l它在提醒我们，\l时候快到了。$"
-	.string "Ten years... It's almost time again.\nLast night I heard crying from deep within the altar.\lGHOST is waking up...\lIt's reminding us that\lthe time is almost here.$"
+	.string "Ten years… It's almost time again.\nLast night I heard crying from deep within the altar.\lGHOST is waking up…\lIt's reminding us that\lthe time is almost here.$"
 
 LilycoveCity_Scripts_10::
 	shownpcpic2 4, 208, 127, 0
@@ -314,7 +314,7 @@ LilycoveCity_Scripts_10::
 
 LilycoveCity_MSG_13:
 	@ .string "这个房间进不去……$"
-	.string "I can't get into this room...$"
+	.string "I can't get into this room…$"
 
 LilycoveCity_Scripts_11::
 	shownpcpic2 4, 208, 127, 0
@@ -329,7 +329,7 @@ LilycoveCity_Scripts_11::
 
 LilycoveCity_MSG_14:
 	@ .string "镇压？嘿嘿……\n你们真以为\l那是什么‘神灵’吗？\l我爷爷跟我说过，\l那根本就是无数\l失败祭品的怨念集合体！\l每一次失败的祭祀，\l不是在安抚它，\l而是在喂饱它，\l让它变得更强大！$"
-	.string "Suppress it? Heh...\nDo you really think\lthat thing is some kind of 'god'?\lMy grandfather told me\lit's just a mass of resentment from countless\lfailed sacrifices!\lEvery failed ritual\ldoesn't appease it--\lit feeds it\land makes it even stronger!$"
+	.string "Suppress it? Heh…\nDo you really think\lthat thing is some kind of 'god'?\lMy grandfather told me\lit's just a mass of resentment from countless\lfailed sacrifices!\lEvery failed ritual\ldoesn't appease it--\lit feeds it\land makes it even stronger!$"
 
 LilycoveCity_HealPlayerParty_Scripts::
 	shownpc 0, 208, 127

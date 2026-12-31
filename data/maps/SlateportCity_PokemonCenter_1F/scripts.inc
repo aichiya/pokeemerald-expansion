@@ -40,7 +40,7 @@ SlateportCity_PokemonCenter_1F_Memories_event:
 
 SlateportCity_PokemonCenter_1F_Memories_Text_2:
 	@ .string "刚刚是谁的声音……\n好像回忆起了什么事情……$"
-	.string "Whose voice was that just now...\nIt feels like I almost remembered something...$"
+	.string "Whose voice was that just now…\nIt feels like I almost remembered something…$"
 
 SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon:
 	@ .string "想要我指点一下怎么战斗吗？\p你应该用较平衡的方式\n培养多种宝可梦。\p仅仅培养一只强大的\n宝可梦并不够，\p如果它的类型被克制，\n战斗会处于相当被动的局面。$"
@@ -64,8 +64,8 @@ SlateportCity_PokemonCenter_1F_Sign_2::
 
 SlateportCity_PokemonCenter_1F_Sign_1_Text:
 	@ .string "一个奇怪的画像，\n看起来像是什么幽灵……$"
-	.string "A strange portrait--\nit looks like some kind of ghost...$"
+	.string "A strange portrait--\nit looks like some kind of ghost…$"
 
 SlateportCity_PokemonCenter_1F_Sign_2_Text:
 	@ .string "从悠久的历史上流传下来\n的祭祀仪式……\l那是一个每隔十年就需要\l加强封印某个东西的仪式……$"
-	.string "A sacrificial ritual passed down\nthrough ancient history...\lA ritual that must be performed every ten years\lto reinforce the seal on something...$"
+	.string "A sacrificial ritual passed down\nthrough ancient history…\lA ritual that must be performed every ten years\lto reinforce the seal on something…$"

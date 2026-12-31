@@ -25,8 +25,8 @@ LilycoveCity_CoveLilyMotel_1F_Scripts_1:
 
 LilycoveCity_CoveLilyMotel_1F_MSG_1:
 	@ .string "那家伙居然在调查我的事情……\n得想想办法……$"
-	.string "That guy is actually investigating my business...\nI need to figure out a way to deal with him...$"
+	.string "That guy is actually investigating my business…\nI need to figure out a way to deal with him…$"
 
 LilycoveCity_CoveLilyMotel_1F_MSG_2:
 	@ .string "血核冰鬼加入了队伍。$"
-	.string "Bloodcore Glalie joined the party.$"
+	.string "Demonicore joined the party.$"

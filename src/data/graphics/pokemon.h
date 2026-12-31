@@ -26930,9 +26930,9 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 
 #if P_FAMILY_FLUTTER_MANE
     const u32 gMonFrontPic_FlutterMane[] = INCGFX_U32("graphics/pokemon/flutter_mane/front.png", ".4bpp.smol");
-    const u16 gMonPalette_FlutterMane[] = INCGFX_U16("graphics/pokemon/flutter_mane/normal.pal", ".gbapal");
+    const u16 gMonPalette_FlutterMane[] = INCGFX_U16("graphics/pokemon/flutter_mane/front.png", ".gbapal");
     const u32 gMonBackPic_FlutterMane[] = INCGFX_U32("graphics/pokemon/flutter_mane/back.png", ".4bpp.smol");
-    const u16 gMonShinyPalette_FlutterMane[] = INCGFX_U16("graphics/pokemon/flutter_mane/shiny.pal", ".gbapal");
+    const u16 gMonShinyPalette_FlutterMane[] = INCGFX_U16("graphics/pokemon/flutter_mane/back.png", ".gbapal");
     const u8 gMonIcon_FlutterMane[] = INCGFX_U8("graphics/pokemon/flutter_mane/icon.png", ".4bpp.rlfast");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_FlutterMane[] = INCGFX_U8("graphics/pokemon/flutter_mane/footprint.png", ".1bpp");

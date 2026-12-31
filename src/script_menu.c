@@ -2,6 +2,7 @@
 #include "main.h"
 #include "event_data.h"
 #include "field_effect.h"
+#include "field_message_box.h"
 #include "field_specials.h"
 #include "item.h"
 #include "menu.h"
@@ -93,12 +94,14 @@ static const struct DynamicListMenuEventCollection sDynamicListMenuEventCollecti
     }
 };
 
+static const u8 sTransparentMultichoiceTextColors[] = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY };
+
 static const struct ListMenuTemplate sScriptableListMenuTemplate =
 {
     .item_X = 8,
     .upText_Y = 1,
     .cursorPal = 2,
-    .fillValue = 1,
+    .fillValue = TEXT_COLOR_TRANSPARENT,
     .cursorShadowPal = 3,
     .lettersSpacing = 1,
     .scrollMultiple = LIST_NO_MULTIPLE_SCROLL,
@@ -393,7 +396,7 @@ static void DrawMultichoiceMenuDynamic(u8 left, u8 top, u8 argc, struct ListMenu
     newWidth = ConvertPixelWidthToTileWidth(width);
     left = ScriptMenu_AdjustLeftCoordFromWidth(left, newWidth);
     windowId = CreateWindowFromRect(left, top, newWidth, windowHeight);
-    SetStandardWindowBorderStyle(windowId, FALSE);
+    DrawBloodyMultichoiceFrame(windowId, FALSE);
     CopyWindowToVram(windowId, COPYWIN_FULL);
 
     // I don't like this being global either, but I could not come up with another solution that
@@ -464,7 +467,7 @@ void DrawMultichoiceMenuInternal(u8 left, u8 top, u8 multichoiceId, bool8 ignore
     newWidth = ConvertPixelWidthToTileWidth(width);
     left = ScriptMenu_AdjustLeftCoordFromWidth(left, newWidth);
     windowId = CreateWindowFromRect(left, top, newWidth, count * 2);
-    SetStandardWindowBorderStyle(windowId, FALSE);
+    DrawBloodyMultichoiceFrame(windowId, FALSE);
     PrintMenuTable(windowId, count, actions);
     InitMenuInUpperLeftCornerNormal(windowId, count, cursorPos);
     ScheduleBgCopyTilemapToVram(0);
@@ -560,7 +563,7 @@ static void Task_HandleScrollingMultichoiceInput(u8 taskId)
         FreeListMenuItems(items, gTasks[taskId].data[5]);
         TRY_FREE_AND_SET_NULL(sDynamicMenuEventScratchPad);
         DestroyListMenuTask(gTasks[taskId].data[0], NULL, NULL);
-        ClearStdWindowAndFrame(gTasks[taskId].data[2], TRUE);
+        ClearBloodyMultichoiceFrame(gTasks[taskId].data[2], TRUE);
         RemoveWindow(gTasks[taskId].data[2]);
         ScriptContext_Enable();
         DestroyTask(taskId);
@@ -620,7 +623,7 @@ bool8 ScriptMenu_YesNo(u8 left, u8 top)
     else
     {
         gSpecialVar_Result = 0xFF;
-        DisplayYesNoMenuDefaultYes();
+        DisplayFieldYesNoMenu(0);
         CreateTask(Task_HandleYesNoInput, 0x50);
         return TRUE;
     }
@@ -681,7 +684,7 @@ bool8 ScriptMenu_MultichoiceGrid(u8 left, u8 top, u8 multichoiceId, bool8 ignore
 
         gTasks[taskId].tIgnoreBPress = ignoreBPress;
         gTasks[taskId].tWindowId = CreateWindowFromRect(left, top, columnCount * newWidth, rowCount * 2);
-        SetStandardWindowBorderStyle(gTasks[taskId].tWindowId, FALSE);
+        DrawBloodyMultichoiceFrame(gTasks[taskId].tWindowId, FALSE);
         PrintMenuGridTable(gTasks[taskId].tWindowId, newWidth * 8, columnCount, rowCount, sMultichoiceLists[multichoiceId].list);
         InitMenuActionGrid(gTasks[taskId].tWindowId, newWidth * 8, columnCount, rowCount, 0);
         CopyWindowToVram(gTasks[taskId].tWindowId, COPYWIN_FULL);
@@ -756,33 +759,33 @@ static void CreatePCMultichoice(void)
     {
         numChoices = 4;
         windowId = CreateWindowFromRect(0, 0, width, 8);
-        SetStandardWindowBorderStyle(windowId, FALSE);
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_HallOfFame, x, 33, TEXT_SKIP_DRAW, NULL);
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_LogOff, x, 49, TEXT_SKIP_DRAW, NULL);
+        DrawBloodyMultichoiceFrame(windowId, FALSE);
+        AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 33, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_HallOfFame);
+        AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 49, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_LogOff);
     }
     else
     {
         numChoices = 3;
         windowId = CreateWindowFromRect(0, 0, width, 6);
-        SetStandardWindowBorderStyle(windowId, FALSE);
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_LogOff, x, 33, TEXT_SKIP_DRAW, NULL);
+        DrawBloodyMultichoiceFrame(windowId, FALSE);
+        AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 33, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_LogOff);
     }
 
     // Change PC name if player has met Lanette
     if (FlagGet(FLAG_SYS_PC_LANETTE))
     {
         if (IS_FRLG)
-            AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_BillsPc, x, 1, TEXT_SKIP_DRAW, NULL);
+            AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 1, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_BillsPc);
         else
-            AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_LanettesPC, x, 1, TEXT_SKIP_DRAW, NULL);
+            AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 1, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_LanettesPC);
     }
     else
     {
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_SomeonesPC, x, 1, TEXT_SKIP_DRAW, NULL);
+        AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 1, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_SomeonesPC);
     }
 
     StringExpandPlaceholders(gStringVar4, gText_PlayersPC);
-    PrintPlayerNameOnWindow(windowId, gStringVar4, x, 17);
+    AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 17, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gStringVar4);
     InitMenuInUpperLeftCornerNormal(windowId, numChoices, 0);
     CopyWindowToVram(windowId, COPYWIN_FULL);
     InitMultichoiceCheckWrap(FALSE, numChoices, windowId, MULTI_PC);
@@ -932,13 +935,13 @@ static void CreateLilycoveSSTidalMultichoice(void)
 
         width = ConvertPixelWidthToTileWidth(pixelWidth);
         windowId = CreateWindowFromRect(MAX_MULTICHOICE_WIDTH - width, (6 - count) * 2, width, count * 2);
-        SetStandardWindowBorderStyle(windowId, FALSE);
+        DrawBloodyMultichoiceFrame(windowId, FALSE);
 
         for (selectionCount = 0, i = 0; i < SSTIDAL_SELECTION_COUNT; i++)
         {
             if (sLilycoveSSTidalSelections[i] != 0xFF)
             {
-                AddTextPrinterParameterized(windowId, FONT_NORMAL, sLilycoveSSTidalDestinations[sLilycoveSSTidalSelections[i]], 8, selectionCount * 16 + 1, TEXT_SKIP_DRAW, NULL);
+                AddTextPrinterParameterized3(windowId, FONT_NORMAL, 8, selectionCount * 16 + 1, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, sLilycoveSSTidalDestinations[sLilycoveSSTidalSelections[i]]);
                 selectionCount++;
             }
         }
@@ -1107,7 +1110,10 @@ u8 CreateWindowFromRect(u8 x, u8 y, u8 width, u8 height)
 
 void ClearToTransparentAndRemoveWindow(u8 windowId)
 {
-    ClearStdWindowAndFrameToTransparent(windowId, TRUE);
+    if (IsBloodyMultichoiceWindow(windowId))
+        ClearBloodyMultichoiceFrame(windowId, TRUE);
+    else
+        ClearStdWindowAndFrameToTransparent(windowId, TRUE);
     RemoveWindow(windowId);
 }
 
@@ -1312,13 +1318,13 @@ void DrawSeagallopDestinationMenu(void)
     }
     cursorWidth = GetMenuCursorDimensionByFont(FONT_NORMAL, 0);
     windowId = CreateWindowFromRect(17, top, 11, numItems * 2);
-    SetStandardWindowBorderStyle(windowId, FALSE);
+    DrawBloodyMultichoiceFrame(windowId, FALSE);
 
     // -2 excludes "Other" and "Exit", appended after the loop
     for (i = 0; i < numItems - 2; i++)
     {
         if (destinationId != gSpecialVar_0x8004)
-            AddTextPrinterParameterized(windowId, FONT_NORMAL, sSeagallopDestStrings[destinationId], cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
+            AddTextPrinterParameterized3(windowId, FONT_NORMAL, cursorWidth, i * 16 + 2, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, sSeagallopDestStrings[destinationId]);
         else
             i--;
         destinationId++;
@@ -1327,9 +1333,9 @@ void DrawSeagallopDestinationMenu(void)
         if (destinationId == SEAGALLOP_SEVEN_ISLAND + 1)
             destinationId = SEAGALLOP_VERMILION_CITY;
     }
-    AddTextPrinterParameterized(windowId, FONT_NORMAL, sText_Other, cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized3(windowId, FONT_NORMAL, cursorWidth, i * 16 + 2, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, sText_Other);
     i++;
-    AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_Exit, cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized3(windowId, FONT_NORMAL, cursorWidth, i * 16 + 2, sTransparentMultichoiceTextColors, TEXT_SKIP_DRAW, gText_Exit);
     InitMenuNormal(windowId, FONT_NORMAL, 0, 2, 16, numItems, 0);
     InitMultichoiceCheckWrap(FALSE, numItems, windowId, MULTI_NONE);
     ScheduleBgCopyTilemapToVram(0);

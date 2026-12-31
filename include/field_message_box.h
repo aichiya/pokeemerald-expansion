@@ -18,6 +18,10 @@ bool8 IsFieldMessageBoxHidden(void);
 u8 GetFieldMessageBoxMode(void);
 void StopFieldMessage(void);
 void InitFieldMessageBox(void);
+bool8 IsFieldMessageBoxBoardActive(void);
+bool8 IsBloodyMultichoiceWindow(u8 windowId);
+void DrawBloodyMultichoiceFrame(u8 windowId, bool8 copyToVram);
+void ClearBloodyMultichoiceFrame(u8 windowId, bool8 copyToVram);
 
 extern u8 gWalkAwayFromSignpostTimer;
 

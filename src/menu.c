@@ -4,6 +4,7 @@
 #include "decompress.h"
 #include "dma3.h"
 #include "event_data.h"
+#include "field_message_box.h"
 #include "field_name_box.h"
 #include "field_weather.h"
 #include "gpu_regs.h"
@@ -48,6 +49,7 @@ struct Menu
     u8 columns;
     u8 rows;
     bool8 APressMuted;
+    bool8 transparentBg;
 };
 
 static u16 AddWindowParameterized(u8, u8, u8, u8, u8, u8, u16);
@@ -104,6 +106,7 @@ static const struct WindowTemplate sYesNo_WindowTemplates =
 
 static const u16 sHofPC_TopBar_Pal[] = INCGFX_U16("graphics/interface/hof_pc_topbar.pal", ".gbapal");
 static const u8 sTextColors[] = { TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY };
+static const u8 sTransparentMenuTextColors[] = { TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY };
 
 // Table of move info icon offsets in graphics/interface/menu_info.png
 static const struct MenuInfoIcon sMenuInfoIcons[] =
@@ -375,14 +378,51 @@ void DisplayItemMessageOnField(u8 taskId, const u8 *string, TaskFunc callback)
     CopyWindowToVram(0, COPYWIN_FULL);
 }
 
+static void CreateBloodyYesNoMenu(const struct WindowTemplate *window, u8 initialCursorPos)
+{
+    struct TextPrinterTemplate printer;
+
+    sYesNoWindowId = AddWindow(window);
+    DrawBloodyMultichoiceFrame(sYesNoWindowId, TRUE);
+
+    printer.currentChar = gText_YesNo;
+    printer.type = WINDOW_TEXT_PRINTER;
+    printer.windowId = sYesNoWindowId;
+    printer.fontId = FONT_NORMAL;
+    printer.x = 8;
+    printer.y = 1;
+    printer.currentX = printer.x;
+    printer.currentY = printer.y;
+    printer.color.foreground = TEXT_COLOR_DARK_GRAY;
+    printer.color.background = TEXT_COLOR_TRANSPARENT;
+    printer.color.shadow = TEXT_COLOR_LIGHT_GRAY;
+    printer.color.accent = TEXT_COLOR_TRANSPARENT;
+    printer.letterSpacing = 0;
+    printer.lineSpacing = 0;
+
+    AddTextPrinter(&printer, TEXT_SKIP_DRAW, NULL);
+    InitMenuInUpperLeftCornerNormal(sYesNoWindowId, 2, initialCursorPos);
+}
+
+void DisplayFieldYesNoMenu(u8 initialCursorPos)
+{
+    CreateBloodyYesNoMenu(&sYesNo_WindowTemplates, initialCursorPos);
+}
+
 void DisplayYesNoMenuDefaultYes(void)
 {
-    CreateYesNoMenu(&sYesNo_WindowTemplates, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, 0);
+    if (IsFieldMessageBoxBoardActive())
+        CreateBloodyYesNoMenu(&sYesNo_WindowTemplates, 0);
+    else
+        CreateYesNoMenu(&sYesNo_WindowTemplates, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, 0);
 }
 
 void DisplayYesNoMenuWithDefault(u8 initialCursorPos)
 {
-    CreateYesNoMenu(&sYesNo_WindowTemplates, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, initialCursorPos);
+    if (IsFieldMessageBoxBoardActive())
+        CreateBloodyYesNoMenu(&sYesNo_WindowTemplates, initialCursorPos);
+    else
+        CreateYesNoMenu(&sYesNo_WindowTemplates, STD_WINDOW_BASE_TILE_NUM, STD_WINDOW_PALETTE_NUM, initialCursorPos);
 }
 
 u8 AddStartMenuWindow(u8 numActions)
@@ -640,6 +680,7 @@ static u8 InitMenu(u8 windowId, u8 fontId, u8 left, u8 top, u8 cursorHeight, u8 
     sMenu.fontId = fontId;
     sMenu.optionHeight = cursorHeight;
     sMenu.APressMuted = muteAPress;
+    sMenu.transparentBg = IsBloodyMultichoiceWindow(windowId);
 
     pos = initialCursorPos;
 
@@ -670,8 +711,16 @@ void RedrawMenuCursor(u8 oldPos, u8 newPos)
 
     width = GetMenuCursorDimensionByFont(sMenu.fontId, 0);
     height = GetMenuCursorDimensionByFont(sMenu.fontId, 1);
-    FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(1), sMenu.left, sMenu.optionHeight * oldPos + sMenu.top, width, height);
-    AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, sMenu.left, sMenu.optionHeight * newPos + sMenu.top, 0, 0);
+    if (sMenu.transparentBg)
+    {
+        FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(0), sMenu.left, sMenu.optionHeight * oldPos + sMenu.top, width, height);
+        AddTextPrinterParameterized3(sMenu.windowId, sMenu.fontId, sMenu.left, sMenu.optionHeight * newPos + sMenu.top, sTransparentMenuTextColors, 0, gText_SelectorArrow3);
+    }
+    else
+    {
+        FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(1), sMenu.left, sMenu.optionHeight * oldPos + sMenu.top, width, height);
+        AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, sMenu.left, sMenu.optionHeight * newPos + sMenu.top, 0, 0);
+    }
 }
 
 u8 Menu_MoveCursor(s8 cursorDelta)
@@ -949,7 +998,10 @@ s8 Menu_ProcessInputNoWrapClearOnChoose(void)
 
 void EraseYesNoWindow(void)
 {
-    ClearStdWindowAndFrameToTransparent(sYesNoWindowId, TRUE);
+    if (IsBloodyMultichoiceWindow(sYesNoWindowId))
+        ClearBloodyMultichoiceFrame(sYesNoWindowId, TRUE);
+    else
+        ClearStdWindowAndFrameToTransparent(sYesNoWindowId, TRUE);
     RemoveWindow(sYesNoWindowId);
 }
 
@@ -1021,6 +1073,7 @@ static u8 InitMenuGrid(u8 windowId, u8 fontId, u8 left, u8 top, u8 optionWidth, 
     sMenu.optionHeight = optionHeight;
     sMenu.columns = columns;
     sMenu.rows = rows;
+    sMenu.transparentBg = IsBloodyMultichoiceWindow(windowId);
 
     pos = cursorPos;
 
@@ -1049,11 +1102,22 @@ static void MoveMenuGridCursor(u8 oldCursorPos, u8 newCursorPos)
 
     u8 xPos = (oldCursorPos % sMenu.columns) * sMenu.optionWidth + sMenu.left;
     u8 yPos = (oldCursorPos / sMenu.columns) * sMenu.optionHeight + sMenu.top;
-    FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(1), xPos, yPos, cursorWidth, cursorHeight);
+    if (sMenu.transparentBg)
+    {
+        FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(0), xPos, yPos, cursorWidth, cursorHeight);
 
-    xPos = (newCursorPos % sMenu.columns) * sMenu.optionWidth + sMenu.left;
-    yPos = (newCursorPos / sMenu.columns) * sMenu.optionHeight + sMenu.top;
-    AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, xPos, yPos, 0, 0);
+        xPos = (newCursorPos % sMenu.columns) * sMenu.optionWidth + sMenu.left;
+        yPos = (newCursorPos / sMenu.columns) * sMenu.optionHeight + sMenu.top;
+        AddTextPrinterParameterized3(sMenu.windowId, sMenu.fontId, xPos, yPos, sTransparentMenuTextColors, 0, gText_SelectorArrow3);
+    }
+    else
+    {
+        FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(1), xPos, yPos, cursorWidth, cursorHeight);
+
+        xPos = (newCursorPos % sMenu.columns) * sMenu.optionWidth + sMenu.left;
+        yPos = (newCursorPos / sMenu.columns) * sMenu.optionHeight + sMenu.top;
+        AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, xPos, yPos, 0, 0);
+    }
 }
 
 u8 ChangeMenuGridCursorPosition(s8 deltaX, s8 deltaY)
@@ -1298,6 +1362,7 @@ u8 InitMenuInUpperLeftCorner(u8 windowId, u8 itemCount, u8 initialCursorPos, boo
     sMenu.fontId = FONT_NORMAL;
     sMenu.optionHeight = 16;
     sMenu.APressMuted = APressMuted;
+    sMenu.transparentBg = IsBloodyMultichoiceWindow(windowId);
 
     pos = initialCursorPos;
 
@@ -1318,9 +1383,15 @@ u8 InitMenuInUpperLeftCornerNormal(u8 windowId, u8 itemCount, u8 initialCursorPo
 void PrintMenuTable(u8 windowId, u8 itemCount, const struct MenuAction *menuActions)
 {
     u32 i;
+    bool8 isTransparent = IsBloodyMultichoiceWindow(windowId);
 
     for (i = 0; i < itemCount; i++)
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, menuActions[i].text, 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
+    {
+        if (isTransparent)
+            AddTextPrinterParameterized3(windowId, FONT_NORMAL, 8, (i * 16) + 1, sTransparentMenuTextColors, TEXT_SKIP_DRAW, menuActions[i].text);
+        else
+            AddTextPrinterParameterized(windowId, FONT_NORMAL, menuActions[i].text, 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
+    }
 
     CopyWindowToVram(windowId, COPYWIN_GFX);
 }
@@ -1382,11 +1453,17 @@ void CreateYesNoMenu(const struct WindowTemplate *window, u16 baseTileNum, u8 pa
 void PrintMenuGridTable(u8 windowId, u8 optionWidth, u8 columns, u8 rows, const struct MenuAction *menuActions)
 {
     u32 i, j;
+    bool8 isTransparent = IsBloodyMultichoiceWindow(windowId);
 
     for (i = 0; i < rows; i++)
     {
         for (j = 0; j < columns; j++)
-            AddTextPrinterParameterized(windowId, FONT_NORMAL, menuActions[(i * columns) + j].text, (optionWidth * j) + 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
+        {
+            if (isTransparent)
+                AddTextPrinterParameterized3(windowId, FONT_NORMAL, (optionWidth * j) + 8, (i * 16) + 1, sTransparentMenuTextColors, TEXT_SKIP_DRAW, menuActions[(i * columns) + j].text);
+            else
+                AddTextPrinterParameterized(windowId, FONT_NORMAL, menuActions[(i * columns) + j].text, (optionWidth * j) + 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
+        }
     }
     CopyWindowToVram(windowId, COPYWIN_GFX);
 }
@@ -1437,6 +1514,7 @@ u8 InitMenuActionGrid(u8 windowId, u8 optionWidth, u8 columns, u8 rows, u8 initi
     sMenu.optionHeight = 16;
     sMenu.columns = columns;
     sMenu.rows = rows;
+    sMenu.transparentBg = IsBloodyMultichoiceWindow(windowId);
 
     pos = initialCursorPos;
 

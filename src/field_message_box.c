@@ -17,14 +17,21 @@
 #include "constants/flags.h"
 #include "constants/rgb.h"
 
+#define BLOODY_MULTICHOICE_BASE_TILE_NUM 0x230
+
 static EWRAM_DATA u8 sFieldMessageBoxMode = 0;
 static EWRAM_INIT u8 sBoxBoardSpriteId = SPRITE_NONE;
 static EWRAM_INIT u8 sBoxBoardWindowSpriteId = SPRITE_NONE;
+static EWRAM_DATA bool8 sDialogueBlendActive = FALSE;
+static EWRAM_DATA bool8 sMultichoiceBlendActive = FALSE;
+static EWRAM_INIT u8 sMultichoiceWindowId = WINDOW_NONE;
 static EWRAM_DATA bool8 sMsgBoxRegsSaved = FALSE;
 static EWRAM_DATA u16 sSavedBldCnt = 0;
 static EWRAM_DATA u16 sSavedBldY = 0;
 static EWRAM_DATA u16 sSavedWinIn = 0;
 static EWRAM_DATA u16 sSavedWinOut = 0;
+static EWRAM_DATA u16 sSavedWin0H = 0;
+static EWRAM_DATA u16 sSavedWin0V = 0;
 static EWRAM_DATA u16 sSavedDispCnt = 0;
 EWRAM_DATA u8 gWalkAwayFromSignpostTimer = 0;
 
@@ -32,7 +39,9 @@ static void ExpandStringAndStartDrawFieldMessage(const u8 *, bool32);
 static void StartDrawFieldMessage(void);
 static void SpriteCb_ClearBox(struct Sprite *sprite);
 static void DestroyBoxBoardSprites(void);
-static void RestoreDialogueGpuRegs(void);
+static void SaveDialogueGpuRegsIfNeeded(void);
+static void ApplyFieldBoxBlendRegs(void);
+static void RestoreDialogueGpuRegsIfUnused(void);
 
 static const u16 gWhiteMsgBoxPalette[] =
 {
@@ -64,6 +73,8 @@ static const u16 gTransMsgBoxPalette[] =
 static const u32 gTextBoradGfx[] = INCGFX_U32("graphics/text_window/text_borad.png", ".4bpp.lz");
 static const u16 gTextBoradPal[] = INCGFX_U16("graphics/text_window/text_borad.png", ".gbapal");
 static const u32 gTextBorad_WindowGfx[] = INCGFX_U32("graphics/text_window/obj_windows.png", ".4bpp.lz");
+static const u8 sBloodyMultichoiceFrame_Gfx[] = INCGFX_U8("graphics/text_window/multichoice_frame.png", ".4bpp");
+static const u16 sBloodyMultichoiceFrame_Pal[] = INCGFX_U16("graphics/text_window/multichoice_frame.png", ".gbapal");
 
 static const struct CompressedSpriteSheet gTextBoradSpriteSheet[] =
 {
@@ -178,8 +189,48 @@ static void DestroyBoxBoardSprites(void)
     sBoxBoardWindowSpriteId = SPRITE_NONE;
 }
 
-static void RestoreDialogueGpuRegs(void)
+static void SaveDialogueGpuRegsIfNeeded(void)
 {
+    if (!sMsgBoxRegsSaved)
+    {
+        sSavedBldCnt = GetGpuReg(REG_OFFSET_BLDCNT);
+        sSavedBldY = GetGpuReg(REG_OFFSET_BLDY);
+        sSavedWinIn = GetGpuReg(REG_OFFSET_WININ);
+        sSavedWinOut = GetGpuReg(REG_OFFSET_WINOUT);
+        sSavedWin0H = GetGpuReg(REG_OFFSET_WIN0H);
+        sSavedWin0V = GetGpuReg(REG_OFFSET_WIN0V);
+        sSavedDispCnt = GetGpuReg(REG_OFFSET_DISPCNT);
+        sMsgBoxRegsSaved = TRUE;
+    }
+}
+
+static void ApplyFieldBoxBlendRegs(void)
+{
+    SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_DARKEN);
+    SetGpuReg(REG_OFFSET_BLDY, 5);
+    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL);
+    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WINOBJ_ALL);
+    ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN1_ON);
+
+    if (sDialogueBlendActive)
+        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
+    else
+        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
+
+    if (sMultichoiceBlendActive)
+        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
+    else
+        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
+}
+
+static void RestoreDialogueGpuRegsIfUnused(void)
+{
+    if (sDialogueBlendActive || sMultichoiceBlendActive)
+    {
+        ApplyFieldBoxBlendRegs();
+        return;
+    }
+
     if (sMsgBoxRegsSaved)
     {
         u16 dispCntMask = DISPCNT_OBJWIN_ON | DISPCNT_WIN0_ON | DISPCNT_WIN1_ON;
@@ -187,8 +238,114 @@ static void RestoreDialogueGpuRegs(void)
         SetGpuReg(REG_OFFSET_BLDY, sSavedBldY);
         SetGpuReg(REG_OFFSET_WININ, sSavedWinIn);
         SetGpuReg(REG_OFFSET_WINOUT, sSavedWinOut);
+        SetGpuReg(REG_OFFSET_WIN0H, sSavedWin0H);
+        SetGpuReg(REG_OFFSET_WIN0V, sSavedWin0V);
         SetGpuReg(REG_OFFSET_DISPCNT, (GetGpuReg(REG_OFFSET_DISPCNT) & ~dispCntMask) | (sSavedDispCnt & dispCntMask));
         sMsgBoxRegsSaved = FALSE;
+    }
+}
+
+bool8 IsFieldMessageBoxBoardActive(void)
+{
+    return sDialogueBlendActive;
+}
+
+bool8 IsBloodyMultichoiceWindow(u8 windowId)
+{
+    return sMultichoiceBlendActive && sMultichoiceWindowId == windowId;
+}
+
+void DrawBloodyMultichoiceFrame(u8 windowId, bool8 copyToVram)
+{
+    u8 bgLayer = GetWindowAttribute(windowId, WINDOW_BG);
+    u16 left = GetWindowAttribute(windowId, WINDOW_TILEMAP_LEFT);
+    u16 top = GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP);
+    u16 width = GetWindowAttribute(windowId, WINDOW_WIDTH);
+    u16 height = GetWindowAttribute(windowId, WINDOW_HEIGHT);
+    u16 tileNum = BLOODY_MULTICHOICE_BASE_TILE_NUM;
+    u8 palNum = STD_WINDOW_PALETTE_NUM;
+    u16 winLeft, winRight, winTop, winBottom;
+
+    LoadPalette(gTransMsgBoxPalette, BG_PLTT_ID(DLG_WINDOW_PALETTE_NUM) + 1, sizeof(gTransMsgBoxPalette));
+    LoadBgTiles(bgLayer, sBloodyMultichoiceFrame_Gfx, sizeof(sBloodyMultichoiceFrame_Gfx), tileNum);
+    LoadPalette(sBloodyMultichoiceFrame_Pal, BG_PLTT_ID(palNum), PLTT_SIZE_4BPP);
+
+    // Top border
+    FillBgTilemapBufferRect(bgLayer, tileNum + 0, left - 1, top - 1, 1, 1, palNum);
+    if (width >= 2)
+    {
+        FillBgTilemapBufferRect(bgLayer, tileNum + 1, left, top - 1, 1, 1, palNum);
+        if (width > 2)
+            FillBgTilemapBufferRect(bgLayer, tileNum + 2, left + 1, top - 1, width - 2, 1, palNum);
+        FillBgTilemapBufferRect(bgLayer, tileNum + 3, left + width - 1, top - 1, 1, 1, palNum);
+    }
+    else
+    {
+        FillBgTilemapBufferRect(bgLayer, tileNum + 2, left, top - 1, 1, 1, palNum);
+    }
+    FillBgTilemapBufferRect(bgLayer, tileNum + 4, left + width, top - 1, 1, 1, palNum);
+
+    // Left border
+    FillBgTilemapBufferRect(bgLayer, tileNum + 5, left - 1, top, 1, 1, palNum);
+    if (height > 1)
+        FillBgTilemapBufferRect(bgLayer, tileNum + 6, left - 1, top + 1, 1, height - 1, palNum);
+
+    // Right border
+    if (height >= 2)
+    {
+        FillBgTilemapBufferRect(bgLayer, tileNum + 7, left + width, top, 1, 1, palNum);
+        if (height > 2)
+            FillBgTilemapBufferRect(bgLayer, tileNum + 8, left + width, top + 1, 1, height - 2, palNum);
+        FillBgTilemapBufferRect(bgLayer, tileNum + 9, left + width, top + height - 1, 1, 1, palNum);
+    }
+    else
+    {
+        FillBgTilemapBufferRect(bgLayer, tileNum + 8, left + width, top, 1, 1, palNum);
+    }
+
+    // Bottom border
+    FillBgTilemapBufferRect(bgLayer, tileNum + 10, left - 1, top + height, 1, 1, palNum);
+    if (width >= 2)
+    {
+        FillBgTilemapBufferRect(bgLayer, tileNum + 11, left, top + height, width - 1, 1, palNum);
+        FillBgTilemapBufferRect(bgLayer, tileNum + 12, left + width - 1, top + height, 1, 1, palNum);
+    }
+    else
+    {
+        FillBgTilemapBufferRect(bgLayer, tileNum + 11, left, top + height, 1, 1, palNum);
+    }
+    FillBgTilemapBufferRect(bgLayer, tileNum + 13, left + width, top + height, 1, 1, palNum);
+
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+    PutWindowTilemap(windowId);
+    if (copyToVram == TRUE)
+        CopyWindowToVram(windowId, COPYWIN_FULL);
+
+    winLeft = (left > 0) ? (left - 1) * 8 + 4 : 0;
+    winRight = (left + width) * 8 + 4;
+    if (winRight > DISPLAY_WIDTH)
+        winRight = DISPLAY_WIDTH;
+    winTop = (top > 0) ? (top - 1) * 8 + 4 : 0;
+    winBottom = (top + height) * 8 + 4;
+    if (winBottom > DISPLAY_HEIGHT)
+        winBottom = DISPLAY_HEIGHT;
+
+    SaveDialogueGpuRegsIfNeeded();
+    sMultichoiceBlendActive = TRUE;
+    sMultichoiceWindowId = windowId;
+    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(winLeft, winRight));
+    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(winTop, winBottom));
+    ApplyFieldBoxBlendRegs();
+}
+
+void ClearBloodyMultichoiceFrame(u8 windowId, bool8 copyToVram)
+{
+    ClearStdWindowAndFrameToTransparent(windowId, copyToVram);
+    if (sMultichoiceBlendActive && sMultichoiceWindowId == windowId)
+    {
+        sMultichoiceBlendActive = FALSE;
+        sMultichoiceWindowId = WINDOW_NONE;
+        RestoreDialogueGpuRegsIfUnused();
     }
 }
 
@@ -199,7 +356,8 @@ static void DrawDialogueFrameNoBoard(u8 windowId, bool8 copyToVram)
     if (FlagGet(FLAG_SHOW_BLACK_TEXT))
     {
         DestroyBoxBoardSprites();
-        RestoreDialogueGpuRegs();
+        sDialogueBlendActive = FALSE;
+        RestoreDialogueGpuRegsIfUnused();
     }
     else
     {
@@ -207,23 +365,9 @@ static void DrawDialogueFrameNoBoard(u8 windowId, bool8 copyToVram)
                           && gSprites[sBoxBoardSpriteId].inUse
                           && gSprites[sBoxBoardSpriteId].callback == SpriteCb_ClearBox);
 
-        if (!sMsgBoxRegsSaved)
-        {
-            sSavedBldCnt = GetGpuReg(REG_OFFSET_BLDCNT);
-            sSavedBldY = GetGpuReg(REG_OFFSET_BLDY);
-            sSavedWinIn = GetGpuReg(REG_OFFSET_WININ);
-            sSavedWinOut = GetGpuReg(REG_OFFSET_WINOUT);
-            sSavedDispCnt = GetGpuReg(REG_OFFSET_DISPCNT);
-            sMsgBoxRegsSaved = TRUE;
-        }
-
-        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_TGT1_BG2 | BLDCNT_TGT1_BG3 | BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_DARKEN);
-        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
-        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON);
-
-        SetGpuReg(REG_OFFSET_BLDY, 5);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WINOBJ_ALL);
+        SaveDialogueGpuRegsIfNeeded();
+        sDialogueBlendActive = TRUE;
+        ApplyFieldBoxBlendRegs();
 
         if (!boardAlive)
         {
@@ -248,6 +392,9 @@ void InitFieldMessageBox(void)
     sFieldMessageBoxMode = FIELD_MESSAGE_BOX_HIDDEN;
     sBoxBoardSpriteId = SPRITE_NONE;
     sBoxBoardWindowSpriteId = SPRITE_NONE;
+    sDialogueBlendActive = FALSE;
+    sMultichoiceBlendActive = FALSE;
+    sMultichoiceWindowId = WINDOW_NONE;
     sMsgBoxRegsSaved = FALSE;
     gTextFlags.canABSpeedUpPrint = FALSE;
     gTextFlags.useAlternateDownArrow = FALSE;
@@ -382,7 +529,8 @@ void HideFieldMessageBox(void)
     ClearDialogWindowAndFrame(0, TRUE);
     DestroyNamebox();
     DestroyBoxBoardSprites();
-    RestoreDialogueGpuRegs();
+    sDialogueBlendActive = FALSE;
+    RestoreDialogueGpuRegsIfUnused();
     sFieldMessageBoxMode = FIELD_MESSAGE_BOX_HIDDEN;
 }
 
